@@ -91,8 +91,8 @@
     <title>NBA：活塞 vs 魔术</title>
     <category>体育</category>
   </programme>
-  <programme start="20261129060000 +0800" stop="20261129070000 +0800" channel="赛程预告">
-    <title>NBA：奇才 vs 魔术</title>
+  <programme start="20261201080000 +0800" stop="20261201104012 +0800" channel="活塞">
+    <title>NBA：活塞 vs 掘金</title>
     <category>体育</category>
   </programme>
   <programme start="20261129070000 +0800" stop="20261129090000 +0800" channel="赛程预告">
@@ -263,8 +263,12 @@
     <title>西甲：西班牙人 vs 赫塔费</title>
     <category>体育</category>
   </programme>
-  <programme start="20261201041500 +0800" stop="20261201061500 +0800" channel="赛程预告">
+  <programme start="20261201041500 +0800" stop="20261201080000 +0800" channel="赛程预告">
     <title>葡超：卡萨皮亚 vs 布拉加；本菲卡 vs 法马利康</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261201080000 +0800" stop="20261201100000 +0800" channel="赛程预告">
+    <title>NBA：黄蜂 vs 奇才；活塞 vs 掘金</title>
     <category>体育</category>
   </programme>
 </tv>
