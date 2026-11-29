@@ -48,7 +48,7 @@
     <title>Buffalo Bills at New England Patriots（NFL）</title>
     <category>体育</category>
   </programme>
-  <programme start="20261129202834 +0800" stop="20261130002834 +0800" channel="Dota2中文·TI赛事">
+  <programme start="20261129203318 +0800" stop="20261130003318 +0800" channel="Dota2中文·TI赛事">
     <title>【直播】PGL新加坡Major B舞台</title>
     <category>体育</category>
   </programme>
@@ -268,8 +268,12 @@
     <title>中国女足：中国女足 vs 阿尔巴尼亚女足</title>
     <category>体育</category>
   </programme>
-  <programme start="20261201201500 +0800" stop="20261201221500 +0800" channel="赛程预告">
+  <programme start="20261201201500 +0800" stop="20261201203000 +0800" channel="赛程预告">
     <title>亚冠精英：北京国安 vs 拉查武里；武里南联 vs 京都不死鸟；柔佛新山 vs 大田市民</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261201203000 +0800" stop="20261201223000 +0800" channel="赛程预告">
+    <title>足球：澳大利亚U17 vs 塞内加尔U17；马里U17 vs 多米尼加U17</title>
     <category>体育</category>
   </programme>
 </tv>
