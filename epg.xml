@@ -95,10 +95,6 @@
     <title>NBA：活塞 vs 掘金</title>
     <category>体育</category>
   </programme>
-  <programme start="20261130100000 +0800" stop="20261130143000 +0800" channel="赛程预告">
-    <title>NBA：国王 vs 森林狼</title>
-    <category>体育</category>
-  </programme>
   <programme start="20261130143000 +0800" stop="20261130203000 +0800" channel="赛程预告">
     <title>足球：中国女足U15 vs 中国香港女足U15</title>
     <category>体育</category>
@@ -180,7 +176,7 @@
     <category>体育</category>
   </programme>
   <programme start="20261201201500 +0800" stop="20261201203000 +0800" channel="赛程预告">
-    <title>亚冠精英：北京国安 vs 拉查武里；武里南联 vs 京都不死鸟；柔佛新山 vs 大田市民</title>
+    <title>亚冠精英：柔佛新山 vs 大田市民；武里南联 vs 京都不死鸟；北京国安 vs 拉查武里</title>
     <category>体育</category>
   </programme>
   <programme start="20261201203000 +0800" stop="20261201210000 +0800" channel="赛程预告">
@@ -208,7 +204,7 @@
     <category>体育</category>
   </programme>
   <programme start="20261202010000 +0800" stop="20261202020000 +0800" channel="赛程预告">
-    <title>科隆：荷尔斯泰因基尔 vs 科隆；斯图加特：斯图加特 vs 德累斯顿迪纳摩</title>
+    <title>斯图加特：斯图加特 vs 德累斯顿迪纳摩；科隆：荷尔斯泰因基尔 vs 科隆</title>
     <category>体育</category>
   </programme>
   <programme start="20261202020000 +0800" stop="20261202034500 +0800" channel="赛程预告">
@@ -243,8 +239,12 @@
     <title>NBA：太阳 vs 快船</title>
     <category>体育</category>
   </programme>
-  <programme start="20261202110000 +0800" stop="20261202130000 +0800" channel="赛程预告">
+  <programme start="20261202110000 +0800" stop="20261202120000 +0800" channel="赛程预告">
     <title>NBA：勇士 vs 爵士</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261202120000 +0800" stop="20261202140000 +0800" channel="赛程预告">
+    <title>NBA：开拓者 vs 森林狼</title>
     <category>体育</category>
   </programme>
 </tv>
