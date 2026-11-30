@@ -57,6 +57,8 @@ http://192.168.5.35:35456/jh/%E5%9B%BD%E7%8E%8B%20vs%20%E6%A3%AE%E6%9E%97%E7%8B%
 http://192.168.5.35:35456/jh/%E5%9B%BD%E7%8E%8B%20vs%20%E6%A3%AE%E6%9E%97%E7%8B%BC%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="波多黎各 vs 乌拉圭·咪咕高清·720P" tvg-chno="1201" tvg-name="波多黎各 vs 乌拉圭·咪咕高清·720P" tvg-group="足球" group-title="足球",波多黎各 vs 乌拉圭·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E6%B3%A2%E5%A4%9A%E9%BB%8E%E5%90%84%20vs%20%E4%B9%8C%E6%8B%89%E5%9C%AD%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="蓝十字 vs 莱昂·1080P原声" tvg-chno="1202" tvg-name="蓝十字 vs 莱昂·1080P原声" tvg-group="足球1080" group-title="足球1080",蓝十字 vs 莱昂·1080P原声
+http://192.168.5.35:35456/jh/%E8%93%9D%E5%8D%81%E5%AD%97%20vs%20%E8%8E%B1%E6%98%82%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NFL·NBC" tvg-chno="1302" tvg-name="NFL·NBC" tvg-group="综合体育" group-title="综合体育",NFL·NBC
