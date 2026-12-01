@@ -72,7 +72,7 @@
     <category>体育</category>
   </programme>
   <programme start="20261201180000 +0800" stop="20261201193500 +0800" channel="赛程预告">
-    <title>亚冠精英：浦项制铁 vs 上海海港；浦项铁人 vs 上海海港；神户胜利船 vs 纽卡斯尔喷气机；柏太阳神 vs 河内公安</title>
+    <title>亚冠精英：浦项铁人 vs 上海海港；神户胜利船 vs 纽卡斯尔喷气机；柏太阳神 vs 河内公安</title>
     <category>体育</category>
   </programme>
   <programme start="20261201193500 +0800" stop="20261201201500 +0800" channel="赛程预告">
@@ -211,8 +211,12 @@
     <title>NBA：快船 vs 森林狼</title>
     <category>体育</category>
   </programme>
-  <programme start="20261203143000 +0800" stop="20261203163000 +0800" channel="赛程预告">
+  <programme start="20261203143000 +0800" stop="20261203180000 +0800" channel="赛程预告">
     <title>足球：中国U15女足 vs 日本女足U15</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261203180000 +0800" stop="20261203200000 +0800" channel="赛程预告">
+    <title>亚冠二级：上海申花 vs 柴桢</title>
     <category>体育</category>
   </programme>
 </tv>
