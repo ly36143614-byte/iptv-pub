@@ -211,8 +211,12 @@
     <title>NBA：独行侠 vs 魔术；雄鹿 vs 尼克斯；鹈鹕 vs 湖人；雷霆 vs 篮网；老鹰 vs 步行者；马刺 vs 猛龙</title>
     <category>体育</category>
   </programme>
-  <programme start="20261203100000 +0800" stop="20261203120000 +0800" channel="赛程预告">
+  <programme start="20261203100000 +0800" stop="20261203113000 +0800" channel="赛程预告">
     <title>NBA：太阳 vs 国王</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261203113000 +0800" stop="20261203133000 +0800" channel="赛程预告">
+    <title>NBA：快船 vs 森林狼</title>
     <category>体育</category>
   </programme>
 </tv>
