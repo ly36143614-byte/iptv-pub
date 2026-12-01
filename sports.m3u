@@ -45,7 +45,11 @@ http://192.168.5.35:35456/jh/%E7%8B%AC%E8%A1%8C%E4%BE%A0%20vs%20%E5%87%AF%E5%B0%
 http://192.168.5.35:35456/jh/%E7%8B%AC%E8%A1%8C%E4%BE%A0%20vs%20%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD1%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="独行侠 vs 凯尔特人·咪咕高清·720P" tvg-chno="1115" tvg-name="独行侠 vs 凯尔特人·咪咕高清·720P" tvg-group="篮球" group-title="篮球",独行侠 vs 凯尔特人·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E7%8B%AC%E8%A1%8C%E4%BE%A0%20vs%20%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="国王 vs 鹈鹕·咪咕高清·720P" tvg-chno="1116" tvg-name="国王 vs 鹈鹕·咪咕高清·720P" tvg-group="篮球" group-title="篮球",国王 vs 鹈鹕·咪咕高清·720P
+#EXTINF:-1 tvg-id="国王 vs 鹈鹕·腾讯直播3·1080P" tvg-chno="1116" tvg-name="国王 vs 鹈鹕·腾讯直播3·1080P" tvg-group="篮球1080" group-title="篮球1080",国王 vs 鹈鹕·腾讯直播3·1080P
+http://192.168.5.35:35456/jh/%E5%9B%BD%E7%8E%8B%20vs%20%E9%B9%88%E9%B9%95%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD3%C2%B71080P.m3u8
+#EXTINF:-1 tvg-id="国王 vs 鹈鹕·腾讯直播1·720P" tvg-chno="1117" tvg-name="国王 vs 鹈鹕·腾讯直播1·720P" tvg-group="篮球" group-title="篮球",国王 vs 鹈鹕·腾讯直播1·720P
+http://192.168.5.35:35456/jh/%E5%9B%BD%E7%8E%8B%20vs%20%E9%B9%88%E9%B9%95%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD1%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="国王 vs 鹈鹕·咪咕高清·720P" tvg-chno="1118" tvg-name="国王 vs 鹈鹕·咪咕高清·720P" tvg-group="篮球" group-title="篮球",国王 vs 鹈鹕·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E5%9B%BD%E7%8E%8B%20vs%20%E9%B9%88%E9%B9%95%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="哥伦比亚 vs 美国·咪咕高清·720P" tvg-chno="1201" tvg-name="哥伦比亚 vs 美国·咪咕高清·720P" tvg-group="足球" group-title="足球",哥伦比亚 vs 美国·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E5%93%A5%E4%BC%A6%E6%AF%94%E4%BA%9A%20vs%20%E7%BE%8E%E5%9B%BD%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
