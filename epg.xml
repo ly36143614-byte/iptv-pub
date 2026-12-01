@@ -211,8 +211,12 @@
     <title>亚冠二级：上海申花 vs 柴桢</title>
     <category>体育</category>
   </programme>
-  <programme start="20261203210000 +0800" stop="20261203230000 +0800" channel="赛程预告">
+  <programme start="20261203210000 +0800" stop="20261203220000 +0800" channel="赛程预告">
     <title>足球：意大利U17 vs 比利时U17</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261203220000 +0800" stop="20261204000000 +0800" channel="赛程预告">
+    <title>足球：克罗地亚U17 vs 阿根廷U17</title>
     <category>体育</category>
   </programme>
 </tv>
