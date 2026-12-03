@@ -21,33 +21,35 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-id="76人 vs 掘金·纬来1080" tvg-chno="1103" tvg-name="76人 vs 掘金·纬来1080" tvg-group="篮球1080" group-title="篮球1080",76人 vs 掘金·纬来1080
 http://192.168.5.35:35456/jh/76%E4%BA%BA%20vs%20%E6%8E%98%E9%87%91%C2%B7%E7%BA%AC%E6%9D%A51080.m3u8
-#EXTINF:-1 tvg-id="活塞 vs 灰熊·咪咕高清·720P" tvg-chno="1104" tvg-name="活塞 vs 灰熊·咪咕高清·720P" tvg-group="篮球" group-title="篮球",活塞 vs 灰熊·咪咕高清·720P
+#EXTINF:-1 tvg-id="76人 vs 掘金·咪咕高清·720P" tvg-chno="1104" tvg-name="76人 vs 掘金·咪咕高清·720P" tvg-group="篮球" group-title="篮球",76人 vs 掘金·咪咕高清·720P
+http://192.168.5.35:35456/jh/76%E4%BA%BA%20vs%20%E6%8E%98%E9%87%91%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="活塞 vs 灰熊·咪咕高清·720P" tvg-chno="1105" tvg-name="活塞 vs 灰熊·咪咕高清·720P" tvg-group="篮球" group-title="篮球",活塞 vs 灰熊·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E6%B4%BB%E5%A1%9E%20vs%20%E7%81%B0%E7%86%8A%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="凯尔特人 vs 黄蜂·咪咕高清·720P" tvg-chno="1105" tvg-name="凯尔特人 vs 黄蜂·咪咕高清·720P" tvg-group="篮球" group-title="篮球",凯尔特人 vs 黄蜂·咪咕高清·720P
+#EXTINF:-1 tvg-id="凯尔特人 vs 黄蜂·咪咕高清·720P" tvg-chno="1106" tvg-name="凯尔特人 vs 黄蜂·咪咕高清·720P" tvg-group="篮球" group-title="篮球",凯尔特人 vs 黄蜂·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA%20vs%20%E9%BB%84%E8%9C%82%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="雄鹿 vs 尼克斯·腾讯直播1·720P" tvg-chno="1106" tvg-name="雄鹿 vs 尼克斯·腾讯直播1·720P" tvg-group="篮球" group-title="篮球",雄鹿 vs 尼克斯·腾讯直播1·720P
+#EXTINF:-1 tvg-id="雄鹿 vs 尼克斯·腾讯直播1·720P" tvg-chno="1107" tvg-name="雄鹿 vs 尼克斯·腾讯直播1·720P" tvg-group="篮球" group-title="篮球",雄鹿 vs 尼克斯·腾讯直播1·720P
 http://192.168.5.35:35456/jh/%E9%9B%84%E9%B9%BF%20vs%20%E5%B0%BC%E5%85%8B%E6%96%AF%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD1%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="雄鹿 vs 尼克斯·咪咕高清·720P" tvg-chno="1107" tvg-name="雄鹿 vs 尼克斯·咪咕高清·720P" tvg-group="篮球" group-title="篮球",雄鹿 vs 尼克斯·咪咕高清·720P
+#EXTINF:-1 tvg-id="雄鹿 vs 尼克斯·咪咕高清·720P" tvg-chno="1108" tvg-name="雄鹿 vs 尼克斯·咪咕高清·720P" tvg-group="篮球" group-title="篮球",雄鹿 vs 尼克斯·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E9%9B%84%E9%B9%BF%20vs%20%E5%B0%BC%E5%85%8B%E6%96%AF%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="鹈鹕 vs 湖人·腾讯直播3·1080P" tvg-chno="1108" tvg-name="鹈鹕 vs 湖人·腾讯直播3·1080P" tvg-group="篮球1080" group-title="篮球1080",鹈鹕 vs 湖人·腾讯直播3·1080P
+#EXTINF:-1 tvg-id="鹈鹕 vs 湖人·腾讯直播3·1080P" tvg-chno="1109" tvg-name="鹈鹕 vs 湖人·腾讯直播3·1080P" tvg-group="篮球1080" group-title="篮球1080",鹈鹕 vs 湖人·腾讯直播3·1080P
 http://192.168.5.35:35456/jh/%E9%B9%88%E9%B9%95%20vs%20%E6%B9%96%E4%BA%BA%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD3%C2%B71080P.m3u8
-#EXTINF:-1 tvg-id="鹈鹕 vs 湖人·腾讯直播1·720P" tvg-chno="1109" tvg-name="鹈鹕 vs 湖人·腾讯直播1·720P" tvg-group="篮球" group-title="篮球",鹈鹕 vs 湖人·腾讯直播1·720P
+#EXTINF:-1 tvg-id="鹈鹕 vs 湖人·腾讯直播1·720P" tvg-chno="1110" tvg-name="鹈鹕 vs 湖人·腾讯直播1·720P" tvg-group="篮球" group-title="篮球",鹈鹕 vs 湖人·腾讯直播1·720P
 http://192.168.5.35:35456/jh/%E9%B9%88%E9%B9%95%20vs%20%E6%B9%96%E4%BA%BA%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD1%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="鹈鹕 vs 湖人·腾讯直播2·720P" tvg-chno="1110" tvg-name="鹈鹕 vs 湖人·腾讯直播2·720P" tvg-group="篮球" group-title="篮球",鹈鹕 vs 湖人·腾讯直播2·720P
+#EXTINF:-1 tvg-id="鹈鹕 vs 湖人·腾讯直播2·720P" tvg-chno="1111" tvg-name="鹈鹕 vs 湖人·腾讯直播2·720P" tvg-group="篮球" group-title="篮球",鹈鹕 vs 湖人·腾讯直播2·720P
 http://192.168.5.35:35456/jh/%E9%B9%88%E9%B9%95%20vs%20%E6%B9%96%E4%BA%BA%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD2%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="鹈鹕 vs 湖人·咪咕高清·720P" tvg-chno="1111" tvg-name="鹈鹕 vs 湖人·咪咕高清·720P" tvg-group="篮球" group-title="篮球",鹈鹕 vs 湖人·咪咕高清·720P
+#EXTINF:-1 tvg-id="鹈鹕 vs 湖人·咪咕高清·720P" tvg-chno="1112" tvg-name="鹈鹕 vs 湖人·咪咕高清·720P" tvg-group="篮球" group-title="篮球",鹈鹕 vs 湖人·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E9%B9%88%E9%B9%95%20vs%20%E6%B9%96%E4%BA%BA%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="雷霆 vs 篮网·腾讯直播1·720P" tvg-chno="1112" tvg-name="雷霆 vs 篮网·腾讯直播1·720P" tvg-group="篮球" group-title="篮球",雷霆 vs 篮网·腾讯直播1·720P
+#EXTINF:-1 tvg-id="雷霆 vs 篮网·腾讯直播1·720P" tvg-chno="1113" tvg-name="雷霆 vs 篮网·腾讯直播1·720P" tvg-group="篮球" group-title="篮球",雷霆 vs 篮网·腾讯直播1·720P
 http://192.168.5.35:35456/jh/%E9%9B%B7%E9%9C%86%20vs%20%E7%AF%AE%E7%BD%91%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD1%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="雷霆 vs 篮网·咪咕高清·720P" tvg-chno="1113" tvg-name="雷霆 vs 篮网·咪咕高清·720P" tvg-group="篮球" group-title="篮球",雷霆 vs 篮网·咪咕高清·720P
+#EXTINF:-1 tvg-id="雷霆 vs 篮网·咪咕高清·720P" tvg-chno="1114" tvg-name="雷霆 vs 篮网·咪咕高清·720P" tvg-group="篮球" group-title="篮球",雷霆 vs 篮网·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E9%9B%B7%E9%9C%86%20vs%20%E7%AF%AE%E7%BD%91%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="老鹰 vs 步行者·腾讯直播1·720P" tvg-chno="1114" tvg-name="老鹰 vs 步行者·腾讯直播1·720P" tvg-group="篮球" group-title="篮球",老鹰 vs 步行者·腾讯直播1·720P
+#EXTINF:-1 tvg-id="老鹰 vs 步行者·腾讯直播1·720P" tvg-chno="1115" tvg-name="老鹰 vs 步行者·腾讯直播1·720P" tvg-group="篮球" group-title="篮球",老鹰 vs 步行者·腾讯直播1·720P
 http://192.168.5.35:35456/jh/%E8%80%81%E9%B9%B0%20vs%20%E6%AD%A5%E8%A1%8C%E8%80%85%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD1%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="老鹰 vs 步行者·咪咕高清·720P" tvg-chno="1115" tvg-name="老鹰 vs 步行者·咪咕高清·720P" tvg-group="篮球" group-title="篮球",老鹰 vs 步行者·咪咕高清·720P
+#EXTINF:-1 tvg-id="老鹰 vs 步行者·咪咕高清·720P" tvg-chno="1116" tvg-name="老鹰 vs 步行者·咪咕高清·720P" tvg-group="篮球" group-title="篮球",老鹰 vs 步行者·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E8%80%81%E9%B9%B0%20vs%20%E6%AD%A5%E8%A1%8C%E8%80%85%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="马刺 vs 猛龙·腾讯直播1·720P" tvg-chno="1116" tvg-name="马刺 vs 猛龙·腾讯直播1·720P" tvg-group="篮球" group-title="篮球",马刺 vs 猛龙·腾讯直播1·720P
+#EXTINF:-1 tvg-id="马刺 vs 猛龙·腾讯直播1·720P" tvg-chno="1117" tvg-name="马刺 vs 猛龙·腾讯直播1·720P" tvg-group="篮球" group-title="篮球",马刺 vs 猛龙·腾讯直播1·720P
 http://192.168.5.35:35456/jh/%E9%A9%AC%E5%88%BA%20vs%20%E7%8C%9B%E9%BE%99%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD1%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="马刺 vs 猛龙·咪咕高清·720P" tvg-chno="1117" tvg-name="马刺 vs 猛龙·咪咕高清·720P" tvg-group="篮球" group-title="篮球",马刺 vs 猛龙·咪咕高清·720P
+#EXTINF:-1 tvg-id="马刺 vs 猛龙·咪咕高清·720P" tvg-chno="1118" tvg-name="马刺 vs 猛龙·咪咕高清·720P" tvg-group="篮球" group-title="篮球",马刺 vs 猛龙·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E9%A9%AC%E5%88%BA%20vs%20%E7%8C%9B%E9%BE%99%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="托卢卡 vs 蓝十字·1080P原声" tvg-chno="1201" tvg-name="托卢卡 vs 蓝十字·1080P原声" tvg-group="足球1080" group-title="足球1080",托卢卡 vs 蓝十字·1080P原声
 http://192.168.5.35:35456/jh/%E6%89%98%E5%8D%A2%E5%8D%A1%20vs%20%E8%93%9D%E5%8D%81%E5%AD%97%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
@@ -89,6 +91,8 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannel
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 tvg-id="Dota2中文·完美世界" tvg-chno="1401" tvg-name="Dota2中文·完美世界" tvg-group="DOTA2" group-title="DOTA2",Dota2中文·完美世界
 http://127.0.0.1:35455/douyu/6829849
+#EXTINF:-1 tvg-id="Dota2中文·TI赛事" tvg-chno="1402" tvg-name="Dota2中文·TI赛事" tvg-group="DOTA2" group-title="DOTA2",Dota2中文·TI赛事
+http://127.0.0.1:35455/bililive/21495949
 #EXTINF:-1 tvg-id="12-02 骑士 vs 步行者" tvg-chno="1501" tvg-name="12-02 骑士 vs 步行者" tvg-group="NBA回放" group-title="NBA回放",12-02 骑士 vs 步行者
 http://192.168.5.35:8098/f/2026-12-02%20%E9%AA%91%E5%A3%AB%20vs%20%E6%AD%A5%E8%A1%8C%E8%80%85.mkv
 #EXTINF:-1 tvg-id="12-02 贵州猛龙 vs 上海玄鸟" tvg-chno="1502" tvg-name="12-02 贵州猛龙 vs 上海玄鸟" tvg-group="NBA回放" group-title="NBA回放",12-02 贵州猛龙 vs 上海玄鸟
