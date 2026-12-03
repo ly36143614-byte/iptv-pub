@@ -19,14 +19,14 @@ http://192.168.5.35:35456/team/%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%89
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="ESPN" tvg-chno="1102" tvg-name="ESPN" tvg-group="篮球" group-title="篮球",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-#EXTINF:-1 tvg-id="江苏南钢女篮 vs 武汉盛帆黄鹤女篮·1080P原声" tvg-chno="1103" tvg-name="江苏南钢女篮 vs 武汉盛帆黄鹤女篮·1080P原声" tvg-group="篮球1080" group-title="篮球1080",江苏南钢女篮 vs 武汉盛帆黄鹤女篮·1080P原声
-http://192.168.5.35:35456/jh/%E6%B1%9F%E8%8B%8F%E5%8D%97%E9%92%A2%E5%A5%B3%E7%AF%AE%20vs%20%E6%AD%A6%E6%B1%89%E7%9B%9B%E5%B8%86%E9%BB%84%E9%B9%A4%E5%A5%B3%E7%AF%AE%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="江苏南钢女篮 vs 武汉盛帆黄鹤女篮·咪咕高清·720P" tvg-chno="1104" tvg-name="江苏南钢女篮 vs 武汉盛帆黄鹤女篮·咪咕高清·720P" tvg-group="篮球" group-title="篮球",江苏南钢女篮 vs 武汉盛帆黄鹤女篮·咪咕高清·720P
-http://192.168.5.35:35456/jh/%E6%B1%9F%E8%8B%8F%E5%8D%97%E9%92%A2%E5%A5%B3%E7%AF%AE%20vs%20%E6%AD%A6%E6%B1%89%E7%9B%9B%E5%B8%86%E9%BB%84%E9%B9%A4%E5%A5%B3%E7%AF%AE%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="山东赤水河酒女篮 vs 上海浦发银行女篮·1080P原声" tvg-chno="1105" tvg-name="山东赤水河酒女篮 vs 上海浦发银行女篮·1080P原声" tvg-group="篮球1080" group-title="篮球1080",山东赤水河酒女篮 vs 上海浦发银行女篮·1080P原声
+#EXTINF:-1 tvg-id="山东赤水河酒女篮 vs 上海浦发银行女篮·1080P原声" tvg-chno="1103" tvg-name="山东赤水河酒女篮 vs 上海浦发银行女篮·1080P原声" tvg-group="篮球1080" group-title="篮球1080",山东赤水河酒女篮 vs 上海浦发银行女篮·1080P原声
 http://192.168.5.35:35456/jh/%E5%B1%B1%E4%B8%9C%E8%B5%A4%E6%B0%B4%E6%B2%B3%E9%85%92%E5%A5%B3%E7%AF%AE%20vs%20%E4%B8%8A%E6%B5%B7%E6%B5%A6%E5%8F%91%E9%93%B6%E8%A1%8C%E5%A5%B3%E7%AF%AE%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="山东赤水河酒女篮 vs 上海浦发银行女篮·咪咕高清·720P" tvg-chno="1106" tvg-name="山东赤水河酒女篮 vs 上海浦发银行女篮·咪咕高清·720P" tvg-group="篮球" group-title="篮球",山东赤水河酒女篮 vs 上海浦发银行女篮·咪咕高清·720P
+#EXTINF:-1 tvg-id="山东赤水河酒女篮 vs 上海浦发银行女篮·咪咕高清·720P" tvg-chno="1104" tvg-name="山东赤水河酒女篮 vs 上海浦发银行女篮·咪咕高清·720P" tvg-group="篮球" group-title="篮球",山东赤水河酒女篮 vs 上海浦发银行女篮·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E5%B1%B1%E4%B8%9C%E8%B5%A4%E6%B0%B4%E6%B2%B3%E9%85%92%E5%A5%B3%E7%AF%AE%20vs%20%E4%B8%8A%E6%B5%B7%E6%B5%A6%E5%8F%91%E9%93%B6%E8%A1%8C%E5%A5%B3%E7%AF%AE%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="江苏南钢女篮 vs 武汉盛帆黄鹤女篮·1080P原声" tvg-chno="1105" tvg-name="江苏南钢女篮 vs 武汉盛帆黄鹤女篮·1080P原声" tvg-group="篮球1080" group-title="篮球1080",江苏南钢女篮 vs 武汉盛帆黄鹤女篮·1080P原声
+http://192.168.5.35:35456/jh/%E6%B1%9F%E8%8B%8F%E5%8D%97%E9%92%A2%E5%A5%B3%E7%AF%AE%20vs%20%E6%AD%A6%E6%B1%89%E7%9B%9B%E5%B8%86%E9%BB%84%E9%B9%A4%E5%A5%B3%E7%AF%AE%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
+#EXTINF:-1 tvg-id="江苏南钢女篮 vs 武汉盛帆黄鹤女篮·咪咕高清·720P" tvg-chno="1106" tvg-name="江苏南钢女篮 vs 武汉盛帆黄鹤女篮·咪咕高清·720P" tvg-group="篮球" group-title="篮球",江苏南钢女篮 vs 武汉盛帆黄鹤女篮·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E6%B1%9F%E8%8B%8F%E5%8D%97%E9%92%A2%E5%A5%B3%E7%AF%AE%20vs%20%E6%AD%A6%E6%B1%89%E7%9B%9B%E5%B8%86%E9%BB%84%E9%B9%A4%E5%A5%B3%E7%AF%AE%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="上海交通大学 vs 清华大学·咪咕高清·720P" tvg-chno="1201" tvg-name="上海交通大学 vs 清华大学·咪咕高清·720P" tvg-group="足球" group-title="足球",上海交通大学 vs 清华大学·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%A6%20vs%20%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="杰志 vs 古晋城·咪咕高清·720P" tvg-chno="1202" tvg-name="杰志 vs 古晋城·咪咕高清·720P" tvg-group="足球" group-title="足球",杰志 vs 古晋城·咪咕高清·720P
