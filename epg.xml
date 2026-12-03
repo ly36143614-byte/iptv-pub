@@ -31,7 +31,7 @@
     <title>Buffalo Bills at New England Patriots（NFL）</title>
     <category>体育</category>
   </programme>
-  <programme start="20261203135836 +0800" stop="20261203175836 +0800" channel="Dota2中文·TI赛事">
+  <programme start="20261203140359 +0800" stop="20261203180359 +0800" channel="Dota2中文·TI赛事">
     <title>【直播】PGL新加坡Major B舞台</title>
     <category>体育</category>
   </programme>
@@ -48,7 +48,7 @@
     <category>体育</category>
   </programme>
   <programme start="20261203113000 +0800" stop="20261203141012 +0800" channel="NBA TV">
-    <title>Minnesota Timberwolves at LA Clippers（NBA）</title>
+    <title>Minnesota Timberwolves at LA Clippers 已结束（NBA）</title>
     <category>体育</category>
   </programme>
   <programme start="20261204090000 +0800" stop="20261204114012 +0800" channel="NBA TV">
@@ -103,8 +103,12 @@
     <title>NBA：公牛 vs 骑士</title>
     <category>体育</category>
   </programme>
-  <programme start="20261204110000 +0800" stop="20261204193500 +0800" channel="赛程预告">
+  <programme start="20261204110000 +0800" stop="20261204173000 +0800" channel="赛程预告">
     <title>NBA：开拓者 vs 爵士</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261204173000 +0800" stop="20261204193500 +0800" channel="赛程预告">
+    <title>日职：东京FC vs 川崎前锋</title>
     <category>体育</category>
   </programme>
   <programme start="20261204193500 +0800" stop="20261204205500 +0800" channel="赛程预告">
@@ -135,20 +139,28 @@
     <title>足球：日本U17 vs 哥伦比亚U17</title>
     <category>体育</category>
   </programme>
-  <programme start="20261205013000 +0800" stop="20261205033000 +0800" channel="赛程预告">
-    <title>利雅得胜利：利雅得胜利 vs 胡拜尔库迪西亚</title>
+  <programme start="20261205013000 +0800" stop="20261205020000 +0800" channel="赛程预告">
+    <title>德乙：比勒费 vs 德累斯顿；利雅得胜利：利雅得胜利 vs 胡拜尔库迪西亚</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261205020000 +0800" stop="20261205030000 +0800" channel="赛程预告">
+    <title>挪超：莫尔德 vs 维京</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261205030000 +0800" stop="20261205033000 +0800" channel="赛程预告">
+    <title>荷甲：特尔斯达 vs 格罗宁根；荷乙：奥斯 vs 阿尔梅勒</title>
     <category>体育</category>
   </programme>
   <programme start="20261205033000 +0800" stop="20261205034500 +0800" channel="赛程预告">
-    <title>德甲：拜仁慕尼黑 vs 帕德博恩</title>
+    <title>德甲：拜仁 vs 帕德博恩；拜仁慕尼黑 vs 帕德博恩</title>
     <category>体育</category>
   </programme>
   <programme start="20261205034500 +0800" stop="20261205040000 +0800" channel="赛程预告">
-    <title>法甲：图卢兹 vs 巴黎圣日耳曼；博洛尼亚：博洛尼亚 vs 罗马</title>
+    <title>意甲：博洛尼亚 vs 罗马；法甲：图卢兹 vs 巴黎圣曼；法甲：图卢兹 vs 巴黎圣日耳曼</title>
     <category>体育</category>
   </programme>
   <programme start="20261205040000 +0800" stop="20261205080000 +0800" channel="赛程预告">
-    <title>西甲：阿拉维斯 vs 西班牙人</title>
+    <title>英冠：谢菲联 vs 西汉姆联；西甲：阿拉维斯 vs 西班牙人</title>
     <category>体育</category>
   </programme>
   <programme start="20261205080000 +0800" stop="20261205103000 +0800" channel="赛程预告">
