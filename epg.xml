@@ -5,7 +5,6 @@
   <channel id="ESPN"><display-name>ESPN</display-name></channel>
   <channel id="NBA TV"><display-name>NBA TV</display-name></channel>
   <channel id="NBC"><display-name>NBC</display-name></channel>
-  <channel id="活塞"><display-name>活塞</display-name></channel>
   <channel id="赛程预告"><display-name>赛程预告</display-name></channel>
   <programme start="20261207020000 +0800" stop="20261207051948 +0800" channel="CBS">
     <title>Detroit Lions at Atlanta Falcons（NFL）</title>
@@ -53,14 +52,6 @@
   </programme>
   <programme start="20261207092000 +0800" stop="20261207123948 +0800" channel="NBC">
     <title>Houston Texans at Pittsburgh Steelers（NFL）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261203080000 +0800" stop="20261203104012 +0800" channel="活塞">
-    <title>NBA：活塞 vs 灰熊</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261203080000 +0800" stop="20261203083000 +0800" channel="赛程预告">
-    <title>NBA：活塞 vs 灰熊；76人 vs 掘金</title>
     <category>体育</category>
   </programme>
   <programme start="20261203083000 +0800" stop="20261203090000 +0800" channel="赛程预告">
