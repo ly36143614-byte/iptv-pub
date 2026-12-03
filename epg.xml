@@ -31,7 +31,7 @@
     <title>Buffalo Bills at New England Patriots（NFL）</title>
     <category>体育</category>
   </programme>
-  <programme start="20261203202827 +0800" stop="20261204002827 +0800" channel="Dota2中文·TI赛事">
+  <programme start="20261203203331 +0800" stop="20261204003331 +0800" channel="Dota2中文·TI赛事">
     <title>【直播】PGL新加坡Major B舞台</title>
     <category>体育</category>
   </programme>
@@ -88,7 +88,7 @@
     <category>体育</category>
   </programme>
   <programme start="20261204040000 +0800" stop="20261204083000 +0800" channel="赛程预告">
-    <title>英超：热刺 vs 富勒姆；意大利杯：尤文图斯 vs 萨索洛；荷兰杯：阿贾克斯 vs 登博思；马拉加：科里亚 vs 马拉加；奥萨苏纳：亚摩勒比塔 vs 奥萨苏纳；瓦伦西亚：哈恩 vs 瓦伦西亚</title>
+    <title>英超：热刺 vs 富勒姆；意大利杯：尤文图斯 vs 萨索洛；荷兰杯：阿贾克斯 vs 登博思；瓦伦西亚：哈恩 vs 瓦伦西亚；马拉加：科里亚 vs 马拉加；奥萨苏纳：亚摩勒比塔 vs 奥萨苏纳</title>
     <category>体育</category>
   </programme>
   <programme start="20261204083000 +0800" stop="20261204090000 +0800" channel="赛程预告">
@@ -171,8 +171,12 @@
     <title>足球：中国台北女足U15 vs 中国U15女足</title>
     <category>体育</category>
   </programme>
-  <programme start="20261205193800 +0800" stop="20261205213800 +0800" channel="赛程预告">
+  <programme start="20261205193800 +0800" stop="20261205203000 +0800" channel="赛程预告">
     <title>足球：长沙队 vs 湘潭队</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261205203000 +0800" stop="20261205223000 +0800" channel="赛程预告">
+    <title>英超：切尔西 vs 利物浦</title>
     <category>体育</category>
   </programme>
 </tv>
