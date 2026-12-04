@@ -32,7 +32,7 @@
     <title>Buffalo Bills at New England Patriots（NFL）</title>
     <category>体育</category>
   </programme>
-  <programme start="20261204142830 +0800" stop="20261204182830 +0800" channel="Dota2中文·TI赛事">
+  <programme start="20261204143327 +0800" stop="20261204183327 +0800" channel="Dota2中文·TI赛事">
     <title>【直播】PGL新加坡Major B舞台</title>
     <category>体育</category>
   </programme>
@@ -216,8 +216,12 @@
     <title>日职：广岛三箭 vs 神户胜利；韩职：全北现代 vs 仁川联</title>
     <category>体育</category>
   </programme>
-  <programme start="20261206140000 +0800" stop="20261206160000 +0800" channel="赛程预告">
+  <programme start="20261206140000 +0800" stop="20261206143000 +0800" channel="赛程预告">
     <title>澳超：悉尼FC vs 墨胜利</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261206143000 +0800" stop="20261206163000 +0800" channel="赛程预告">
+    <title>足球：朝鲜女足U15 vs 中国U15女足</title>
     <category>体育</category>
   </programme>
 </tv>
