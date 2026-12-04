@@ -71,11 +71,9 @@ http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
 https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
 #EXTINF:-1 tvg-id="F1·TeleFormula" tvg-chno="1356" tvg-name="F1·TeleFormula" tvg-group="体育综合" group-title="体育综合",F1·TeleFormula
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
-#EXTINF:-1 tvg-id="CCTV高尔夫·网球" tvg-chno="1357" tvg-name="CCTV高尔夫·网球" tvg-group="体育综合" group-title="体育综合",CCTV高尔夫·网球
-http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1358" tvg-name="Tennis Channel" tvg-group="体育综合" group-title="体育综合",Tennis Channel
+#EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1357" tvg-name="Tennis Channel" tvg-group="体育综合" group-title="体育综合",Tennis Channel
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
-#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1359" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
+#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1358" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 tvg-id="Dota2中文·完美世界" tvg-chno="1401" tvg-name="Dota2中文·完美世界" tvg-group="DOTA2" group-title="DOTA2",Dota2中文·完美世界
 http://127.0.0.1:35455/douyu/6829849
@@ -83,11 +81,13 @@ http://127.0.0.1:35455/douyu/6829849
 http://127.0.0.1:35455/bililive/21495949
 #EXTINF:-1 tvg-id="12-04 热火 vs 奇才" tvg-chno="1501" tvg-name="12-04 热火 vs 奇才" tvg-group="NBA回放" group-title="NBA回放",12-04 热火 vs 奇才
 http://192.168.5.35:8098/f/2026-12-04%20%E7%83%AD%E7%81%AB%20vs%20%E5%A5%87%E6%89%8D.mkv
-#EXTINF:-1 tvg-id="12-04 伊拉瓦拉老鹰 vs 悉尼国王" tvg-chno="1502" tvg-name="12-04 伊拉瓦拉老鹰 vs 悉尼国王" tvg-group="NBA回放" group-title="NBA回放",12-04 伊拉瓦拉老鹰 vs 悉尼国王
+#EXTINF:-1 tvg-id="12-04 基尼巴国王 vs 菲律宾电信TNT" tvg-chno="1502" tvg-name="12-04 基尼巴国王 vs 菲律宾电信TNT" tvg-group="NBA回放" group-title="NBA回放",12-04 基尼巴国王 vs 菲律宾电信TNT
+http://192.168.5.35:8098/f/2026-12-04%20%E5%9F%BA%E5%B0%BC%E5%B7%B4%E5%9B%BD%E7%8E%8B%20vs%20%E8%8F%B2%E5%BE%8B%E5%AE%BE%E7%94%B5%E4%BF%A1TNT.mkv
+#EXTINF:-1 tvg-id="12-04 伊拉瓦拉老鹰 vs 悉尼国王" tvg-chno="1503" tvg-name="12-04 伊拉瓦拉老鹰 vs 悉尼国王" tvg-group="NBA回放" group-title="NBA回放",12-04 伊拉瓦拉老鹰 vs 悉尼国王
 http://192.168.5.35:8098/f/2026-12-04%20%E4%BC%8A%E6%8B%89%E7%93%A6%E6%8B%89%E8%80%81%E9%B9%B0%20vs%20%E6%82%89%E5%B0%BC%E5%9B%BD%E7%8E%8B.mkv
-#EXTINF:-1 tvg-id="12-03 鹈鹕 vs 湖人" tvg-chno="1503" tvg-name="12-03 鹈鹕 vs 湖人" tvg-group="NBA回放" group-title="NBA回放",12-03 鹈鹕 vs 湖人
+#EXTINF:-1 tvg-id="12-03 鹈鹕 vs 湖人" tvg-chno="1504" tvg-name="12-03 鹈鹕 vs 湖人" tvg-group="NBA回放" group-title="NBA回放",12-03 鹈鹕 vs 湖人
 http://192.168.5.35:8098/f/2026-12-03%20%E9%B9%88%E9%B9%95%20vs%20%E6%B9%96%E4%BA%BA.mkv
-#EXTINF:-1 tvg-id="12-03 马刺 vs 猛龙" tvg-chno="1504" tvg-name="12-03 马刺 vs 猛龙" tvg-group="NBA回放" group-title="NBA回放",12-03 马刺 vs 猛龙
+#EXTINF:-1 tvg-id="12-03 马刺 vs 猛龙" tvg-chno="1505" tvg-name="12-03 马刺 vs 猛龙" tvg-group="NBA回放" group-title="NBA回放",12-03 马刺 vs 猛龙
 http://192.168.5.35:8098/f/2026-12-03%20%E9%A9%AC%E5%88%BA%20vs%20%E7%8C%9B%E9%BE%99.mkv
-#EXTINF:-1 tvg-id="12-03 76人 vs 掘金" tvg-chno="1505" tvg-name="12-03 76人 vs 掘金" tvg-group="NBA回放" group-title="NBA回放",12-03 76人 vs 掘金
+#EXTINF:-1 tvg-id="12-03 76人 vs 掘金" tvg-chno="1506" tvg-name="12-03 76人 vs 掘金" tvg-group="NBA回放" group-title="NBA回放",12-03 76人 vs 掘金
 http://192.168.5.35:8098/f/2026-12-03%2076%E4%BA%BA%20vs%20%E6%8E%98%E9%87%91.mkv
