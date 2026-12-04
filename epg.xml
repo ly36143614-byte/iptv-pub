@@ -51,10 +51,6 @@
     <title>NBA：活塞 vs 凯尔特人</title>
     <category>体育</category>
   </programme>
-  <programme start="20261204090000 +0800" stop="20261204110000 +0800" channel="赛程预告">
-    <title>NBA：公牛 vs 骑士</title>
-    <category>体育</category>
-  </programme>
   <programme start="20261204110000 +0800" stop="20261204173000 +0800" channel="赛程预告">
     <title>NBA：开拓者 vs 爵士</title>
     <category>体育</category>
@@ -195,8 +191,12 @@
     <title>西甲：巴塞罗那 vs 塞尔塔；英超：布伦特福德 vs 曼城</title>
     <category>体育</category>
   </programme>
-  <programme start="20261206083000 +0800" stop="20261206103000 +0800" channel="赛程预告">
+  <programme start="20261206083000 +0800" stop="20261206110000 +0800" channel="赛程预告">
     <title>NBA：活塞 vs 凯尔特人</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261206110000 +0800" stop="20261206130000 +0800" channel="赛程预告">
+    <title>NBA：开拓者 vs 灰熊</title>
     <category>体育</category>
   </programme>
 </tv>
