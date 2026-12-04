@@ -35,6 +35,8 @@ http://192.168.5.35:35456/jh/%E7%83%AD%E7%81%AB%20vs%20%E5%A5%87%E6%89%8D%C2%B7%
 http://192.168.5.35:35456/jh/%E5%85%AC%E7%89%9B%20vs%20%E9%AA%91%E5%A3%AB%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD1%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="公牛 vs 骑士·咪咕高清·720P" tvg-chno="1110" tvg-name="公牛 vs 骑士·咪咕高清·720P" tvg-group="篮球" group-title="篮球",公牛 vs 骑士·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E5%85%AC%E7%89%9B%20vs%20%E9%AA%91%E5%A3%AB%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="开拓者 vs 爵士·咪咕高清·720P" tvg-chno="1111" tvg-name="开拓者 vs 爵士·咪咕高清·720P" tvg-group="篮球" group-title="篮球",开拓者 vs 爵士·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E5%BC%80%E6%8B%93%E8%80%85%20vs%20%E7%88%B5%E5%A3%AB%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NFL·NBC" tvg-chno="1302" tvg-name="NFL·NBC" tvg-group="综合体育" group-title="综合体育",NFL·NBC
