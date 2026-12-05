@@ -46,10 +46,6 @@
     <title>NBA：活塞 vs 凯尔特人</title>
     <category>体育</category>
   </programme>
-  <programme start="20261205080000 +0800" stop="20261205103000 +0800" channel="赛程预告">
-    <title>NBA：老鹰 vs 76人</title>
-    <category>体育</category>
-  </programme>
   <programme start="20261205103000 +0800" stop="20261205130000 +0800" channel="赛程预告">
     <title>NBA：独行侠 vs 马刺</title>
     <category>体育</category>
@@ -232,6 +228,10 @@
   </programme>
   <programme start="20261207080000 +0800" stop="20261207100000 +0800" channel="赛程预告">
     <title>NBA：森林狼 vs 快船；雷霆 vs 湖人</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261207100000 +0800" stop="20261207120000 +0800" channel="赛程预告">
+    <title>NBA：掘金 vs 国王</title>
     <category>体育</category>
   </programme>
 </tv>
