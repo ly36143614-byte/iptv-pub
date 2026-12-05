@@ -87,7 +87,7 @@
     <category>体育</category>
   </programme>
   <programme start="20261205230000 +0800" stop="20261205231500 +0800" channel="赛程预告">
-    <title>英超：曼联 vs 考文垂；阿斯顿维拉 vs 水晶宫；伯恩茅斯 vs 赫尔城；利兹联 vs 伊普斯维奇</title>
+    <title>英超：利兹联 vs 伊普斯；英超：曼联 vs 考文垂；英超：伯恩茅斯 vs 赫尔城；英超：维拉 vs 水晶宫；挪超：奥勒松 vs 博德闪耀；英超：阿斯顿维拉 vs 水晶宫；英超：利兹联 vs 伊普斯维奇</title>
     <category>体育</category>
   </programme>
   <programme start="20261205231500 +0800" stop="20261205233000 +0800" channel="赛程预告">
@@ -123,7 +123,7 @@
     <category>体育</category>
   </programme>
   <programme start="20261206040000 +0800" stop="20261206083000 +0800" channel="赛程预告">
-    <title>西甲：巴塞罗那 vs 塞尔塔；英超：布伦特福德 vs 曼城</title>
+    <title>英超：布伦特 vs 曼城；西甲：巴塞罗那 vs 塞尔塔；英超：布伦特福德 vs 曼城</title>
     <category>体育</category>
   </programme>
   <programme start="20261206083000 +0800" stop="20261206110000 +0800" channel="赛程预告">
@@ -142,8 +142,12 @@
     <title>澳超：悉尼FC vs 墨胜利</title>
     <category>体育</category>
   </programme>
-  <programme start="20261206143000 +0800" stop="20261206190000 +0800" channel="赛程预告">
+  <programme start="20261206143000 +0800" stop="20261206150000 +0800" channel="赛程预告">
     <title>足球：朝鲜女足U15 vs 中国U15女足</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261206150000 +0800" stop="20261206190000 +0800" channel="赛程预告">
+    <title>日职：町田泽维 vs 冈山绿雉</title>
     <category>体育</category>
   </programme>
   <programme start="20261206190000 +0800" stop="20261206191500 +0800" channel="赛程预告">
@@ -154,8 +158,12 @@
     <title>荷甲：海伦芬 vs 坎布尔</title>
     <category>体育</category>
   </programme>
-  <programme start="20261206193000 +0800" stop="20261206210000 +0800" channel="赛程预告">
+  <programme start="20261206193000 +0800" stop="20261206200000 +0800" channel="赛程预告">
     <title>意甲：热那亚 vs 都灵</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261206200000 +0800" stop="20261206210000 +0800" channel="赛程预告">
+    <title>英冠：伯恩利 vs 普雷斯顿</title>
     <category>体育</category>
   </programme>
   <programme start="20261206210000 +0800" stop="20261206213000 +0800" channel="赛程预告">
@@ -167,7 +175,7 @@
     <category>体育</category>
   </programme>
   <programme start="20261206220000 +0800" stop="20261206223000 +0800" channel="赛程预告">
-    <title>意甲：拉齐奥 vs 亚特兰大；法甲：特鲁瓦 vs 里昂；英超：埃弗顿 vs 富勒姆；英超：纽卡斯尔联 vs 桑德兰</title>
+    <title>英超：埃弗顿 vs 富勒姆；英超：纽卡斯尔 vs 桑德兰；意甲：拉齐奥 vs 亚特兰大；法甲：特鲁瓦 vs 里昂；英超：纽卡斯尔联 vs 桑德兰</title>
     <category>体育</category>
   </programme>
   <programme start="20261206223000 +0800" stop="20261206231500 +0800" channel="赛程预告">
@@ -191,7 +199,7 @@
     <category>体育</category>
   </programme>
   <programme start="20261207003000 +0800" stop="20261207010000 +0800" channel="赛程预告">
-    <title>德甲：埃沃斯堡 vs 斯图加特；英超：热刺 vs 阿森纳；德甲：埃尔沃斯贝格 vs 斯图加特</title>
+    <title>英超：热刺 vs 阿森纳；德甲：埃沃斯堡 vs 斯图加特；德甲：埃尔沃斯贝格 vs 斯图加特</title>
     <category>体育</category>
   </programme>
   <programme start="20261207010000 +0800" stop="20261207013000 +0800" channel="赛程预告">
@@ -203,7 +211,7 @@
     <category>体育</category>
   </programme>
   <programme start="20261207030000 +0800" stop="20261207034500 +0800" channel="赛程预告">
-    <title>足球：格雷米奥 vs 帕尔梅拉斯</title>
+    <title>巴西杯：格雷米奥 vs 帕梅拉斯；足球：格雷米奥 vs 帕尔梅拉斯</title>
     <category>体育</category>
   </programme>
   <programme start="20261207034500 +0800" stop="20261207040000 +0800" channel="赛程预告">
