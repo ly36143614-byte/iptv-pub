@@ -33,14 +33,16 @@ http://192.168.5.35:35456/jh/%E7%A6%8F%E5%BB%BA%20vs%20%E5%B1%B1%E8%A5%BF%C2%B7%
 http://192.168.5.35:35456/jh/%E9%9D%92%E5%B2%9B%20vs%20%E5%B9%BF%E5%B7%9E%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="切尔西 vs 利物浦·1080P原声" tvg-chno="1201" tvg-name="切尔西 vs 利物浦·1080P原声" tvg-group="足球1080" group-title="足球1080",切尔西 vs 利物浦·1080P原声
 http://192.168.5.35:35456/jh/%E5%88%87%E5%B0%94%E8%A5%BF%20vs%20%E5%88%A9%E7%89%A9%E6%B5%A6%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="广西金海女篮 vs 陕西榆林天泽女篮·1080P原声" tvg-chno="1202" tvg-name="广西金海女篮 vs 陕西榆林天泽女篮·1080P原声" tvg-group="足球1080" group-title="足球1080",广西金海女篮 vs 陕西榆林天泽女篮·1080P原声
-http://192.168.5.35:35456/jh/%E5%B9%BF%E8%A5%BF%E9%87%91%E6%B5%B7%E5%A5%B3%E7%AF%AE%20vs%20%E9%99%95%E8%A5%BF%E6%A6%86%E6%9E%97%E5%A4%A9%E6%B3%BD%E5%A5%B3%E7%AF%AE%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
+#EXTINF:-1 tvg-id="切尔西 vs 利物浦·咪咕高清·720P" tvg-chno="1202" tvg-name="切尔西 vs 利物浦·咪咕高清·720P" tvg-group="足球" group-title="足球",切尔西 vs 利物浦·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E5%88%87%E5%B0%94%E8%A5%BF%20vs%20%E5%88%A9%E7%89%A9%E6%B5%A6%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="广西金海女篮 vs 陕西榆林天泽女篮·咪咕高清·720P" tvg-chno="1203" tvg-name="广西金海女篮 vs 陕西榆林天泽女篮·咪咕高清·720P" tvg-group="足球" group-title="足球",广西金海女篮 vs 陕西榆林天泽女篮·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E5%B9%BF%E8%A5%BF%E9%87%91%E6%B5%B7%E5%A5%B3%E7%AF%AE%20vs%20%E9%99%95%E8%A5%BF%E6%A6%86%E6%9E%97%E5%A4%A9%E6%B3%BD%E5%A5%B3%E7%AF%AE%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="长沙队 vs 湘潭队·咪咕高清·720P" tvg-chno="1204" tvg-name="长沙队 vs 湘潭队·咪咕高清·720P" tvg-group="足球" group-title="足球",长沙队 vs 湘潭队·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E9%95%BF%E6%B2%99%E9%98%9F%20vs%20%E6%B9%98%E6%BD%AD%E9%98%9F%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="米德尔斯堡 vs 德比郡·1080P原声" tvg-chno="1205" tvg-name="米德尔斯堡 vs 德比郡·1080P原声" tvg-group="足球1080" group-title="足球1080",米德尔斯堡 vs 德比郡·1080P原声
 http://192.168.5.35:35456/jh/%E7%B1%B3%E5%BE%B7%E5%B0%94%E6%96%AF%E5%A0%A1%20vs%20%E5%BE%B7%E6%AF%94%E9%83%A1%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
+#EXTINF:-1 tvg-id="桑坦德竞技 vs 拉科鲁尼亚·咪咕高清·720P" tvg-chno="1206" tvg-name="桑坦德竞技 vs 拉科鲁尼亚·咪咕高清·720P" tvg-group="足球" group-title="足球",桑坦德竞技 vs 拉科鲁尼亚·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E6%A1%91%E5%9D%A6%E5%BE%B7%E7%AB%9E%E6%8A%80%20vs%20%E6%8B%89%E7%A7%91%E9%B2%81%E5%B0%BC%E4%BA%9A%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NFL·NBC" tvg-chno="1302" tvg-name="NFL·NBC" tvg-group="综合体育" group-title="综合体育",NFL·NBC
