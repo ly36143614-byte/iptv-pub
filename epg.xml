@@ -69,14 +69,6 @@
     <title>Buffalo Bills at Green Bay Packers（NFL）</title>
     <category>体育</category>
   </programme>
-  <programme start="20261206110000 +0800" stop="20261206130000 +0800" channel="赛程预告">
-    <title>NBA：开拓者 vs 灰熊</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261206130000 +0800" stop="20261206140000 +0800" channel="赛程预告">
-    <title>日职：广岛三箭 vs 神户胜利；韩职：全北现代 vs 仁川联</title>
-    <category>体育</category>
-  </programme>
   <programme start="20261206140000 +0800" stop="20261206143000 +0800" channel="赛程预告">
     <title>澳超：悉尼FC vs 墨胜利</title>
     <category>体育</category>
@@ -229,8 +221,12 @@
     <title>NBA：猛龙 vs 黄蜂</title>
     <category>体育</category>
   </programme>
-  <programme start="20261208090000 +0800" stop="20261208110000 +0800" channel="赛程预告">
+  <programme start="20261208090000 +0800" stop="20261208130000 +0800" channel="赛程预告">
     <title>NBA：公牛 vs 篮网；鹈鹕 vs 勇士</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261208130000 +0800" stop="20261208150000 +0800" channel="赛程预告">
+    <title>NBA：老鹰 vs 凯尔特人；TBD vs 马刺</title>
     <category>体育</category>
   </programme>
 </tv>
