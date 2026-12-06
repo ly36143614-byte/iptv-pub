@@ -33,10 +33,10 @@ http://192.168.5.35:35456/jh/%E5%BC%80%E6%8B%93%E8%80%85%20vs%20%E7%81%B0%E7%86%
 http://192.168.5.35:35456/jh/%E5%BC%80%E6%8B%93%E8%80%85%20vs%20%E7%81%B0%E7%86%8A%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="蓝十字 vs 托卢卡·1080P原声" tvg-chno="1201" tvg-name="蓝十字 vs 托卢卡·1080P原声" tvg-group="足球1080" group-title="足球1080",蓝十字 vs 托卢卡·1080P原声
 http://192.168.5.35:35456/jh/%E8%93%9D%E5%8D%81%E5%AD%97%20vs%20%E6%89%98%E5%8D%A2%E5%8D%A1%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="山形山神 vs 磐城FC·1080P原声" tvg-chno="1202" tvg-name="山形山神 vs 磐城FC·1080P原声" tvg-group="足球1080" group-title="足球1080",山形山神 vs 磐城FC·1080P原声
-http://192.168.5.35:35456/jh/%E5%B1%B1%E5%BD%A2%E5%B1%B1%E7%A5%9E%20vs%20%E7%A3%90%E5%9F%8EFC%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="墨尔本联 vs 布里斯班子弹·1080P原声" tvg-chno="1203" tvg-name="墨尔本联 vs 布里斯班子弹·1080P原声" tvg-group="足球1080" group-title="足球1080",墨尔本联 vs 布里斯班子弹·1080P原声
+#EXTINF:-1 tvg-id="墨尔本联 vs 布里斯班子弹·1080P原声" tvg-chno="1202" tvg-name="墨尔本联 vs 布里斯班子弹·1080P原声" tvg-group="足球1080" group-title="足球1080",墨尔本联 vs 布里斯班子弹·1080P原声
 http://192.168.5.35:35456/jh/%E5%A2%A8%E5%B0%94%E6%9C%AC%E8%81%94%20vs%20%E5%B8%83%E9%87%8C%E6%96%AF%E7%8F%AD%E5%AD%90%E5%BC%B9%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
+#EXTINF:-1 tvg-id="山形山神 vs 磐城FC·1080P原声" tvg-chno="1203" tvg-name="山形山神 vs 磐城FC·1080P原声" tvg-group="足球1080" group-title="足球1080",山形山神 vs 磐城FC·1080P原声
+http://192.168.5.35:35456/jh/%E5%B1%B1%E5%BD%A2%E5%B1%B1%E7%A5%9E%20vs%20%E7%A3%90%E5%9F%8EFC%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NFL·NBC" tvg-chno="1302" tvg-name="NFL·NBC" tvg-group="综合体育" group-title="综合体育",NFL·NBC
