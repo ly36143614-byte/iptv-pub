@@ -19,20 +19,18 @@ http://192.168.5.35:35456/team/%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%89
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="ESPN" tvg-chno="1102" tvg-name="ESPN" tvg-group="篮球" group-title="篮球",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-#EXTINF:-1 tvg-id="山西竹叶青酒女篮 vs 广东奥普特女篮·咪咕高清·720P" tvg-chno="1103" tvg-name="山西竹叶青酒女篮 vs 广东奥普特女篮·咪咕高清·720P" tvg-group="篮球" group-title="篮球",山西竹叶青酒女篮 vs 广东奥普特女篮·咪咕高清·720P
-http://192.168.5.35:35456/jh/%E5%B1%B1%E8%A5%BF%E7%AB%B9%E5%8F%B6%E9%9D%92%E9%85%92%E5%A5%B3%E7%AF%AE%20vs%20%E5%B9%BF%E4%B8%9C%E5%A5%A5%E6%99%AE%E7%89%B9%E5%A5%B3%E7%AF%AE%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="江苏南钢女篮 vs 合肥文旅女篮·咪咕高清·720P" tvg-chno="1104" tvg-name="江苏南钢女篮 vs 合肥文旅女篮·咪咕高清·720P" tvg-group="篮球" group-title="篮球",江苏南钢女篮 vs 合肥文旅女篮·咪咕高清·720P
+#EXTINF:-1 tvg-id="江苏南钢女篮 vs 合肥文旅女篮·咪咕高清·720P" tvg-chno="1103" tvg-name="江苏南钢女篮 vs 合肥文旅女篮·咪咕高清·720P" tvg-group="篮球" group-title="篮球",江苏南钢女篮 vs 合肥文旅女篮·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E6%B1%9F%E8%8B%8F%E5%8D%97%E9%92%A2%E5%A5%B3%E7%AF%AE%20vs%20%E5%90%88%E8%82%A5%E6%96%87%E6%97%85%E5%A5%B3%E7%AF%AE%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="辽宁 vs 广东·咪咕高清·720P" tvg-chno="1105" tvg-name="辽宁 vs 广东·咪咕高清·720P" tvg-group="篮球" group-title="篮球",辽宁 vs 广东·咪咕高清·720P
-http://192.168.5.35:35456/jh/%E8%BE%BD%E5%AE%81%20vs%20%E5%B9%BF%E4%B8%9C%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="山东 vs 吉林·咪咕高清·720P" tvg-chno="1106" tvg-name="山东 vs 吉林·咪咕高清·720P" tvg-group="篮球" group-title="篮球",山东 vs 吉林·咪咕高清·720P
+#EXTINF:-1 tvg-id="山西竹叶青酒女篮 vs 广东奥普特女篮·咪咕高清·720P" tvg-chno="1104" tvg-name="山西竹叶青酒女篮 vs 广东奥普特女篮·咪咕高清·720P" tvg-group="篮球" group-title="篮球",山西竹叶青酒女篮 vs 广东奥普特女篮·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E5%B1%B1%E8%A5%BF%E7%AB%B9%E5%8F%B6%E9%9D%92%E9%85%92%E5%A5%B3%E7%AF%AE%20vs%20%E5%B9%BF%E4%B8%9C%E5%A5%A5%E6%99%AE%E7%89%B9%E5%A5%B3%E7%AF%AE%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="山东 vs 吉林·咪咕高清·720P" tvg-chno="1105" tvg-name="山东 vs 吉林·咪咕高清·720P" tvg-group="篮球" group-title="篮球",山东 vs 吉林·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E5%B1%B1%E4%B8%9C%20vs%20%E5%90%89%E6%9E%97%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="拉齐奥 vs 亚特兰大·咪咕高清·720P" tvg-chno="1201" tvg-name="拉齐奥 vs 亚特兰大·咪咕高清·720P" tvg-group="足球" group-title="足球",拉齐奥 vs 亚特兰大·咪咕高清·720P
-http://192.168.5.35:35456/jh/%E6%8B%89%E9%BD%90%E5%A5%A5%20vs%20%E4%BA%9A%E7%89%B9%E5%85%B0%E5%A4%A7%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="纽卡斯尔联 vs 桑德兰·咪咕高清·720P" tvg-chno="1202" tvg-name="纽卡斯尔联 vs 桑德兰·咪咕高清·720P" tvg-group="足球" group-title="足球",纽卡斯尔联 vs 桑德兰·咪咕高清·720P
-http://192.168.5.35:35456/jh/%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%94%20vs%20%E6%A1%91%E5%BE%B7%E5%85%B0%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="特鲁瓦 vs 里昂·咪咕高清·720P" tvg-chno="1203" tvg-name="特鲁瓦 vs 里昂·咪咕高清·720P" tvg-group="足球" group-title="足球",特鲁瓦 vs 里昂·咪咕高清·720P
+#EXTINF:-1 tvg-id="特鲁瓦 vs 里昂·咪咕高清·720P" tvg-chno="1201" tvg-name="特鲁瓦 vs 里昂·咪咕高清·720P" tvg-group="足球" group-title="足球",特鲁瓦 vs 里昂·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E7%89%B9%E9%B2%81%E7%93%A6%20vs%20%E9%87%8C%E6%98%82%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="拉齐奥 vs 亚特兰大·咪咕高清·720P" tvg-chno="1202" tvg-name="拉齐奥 vs 亚特兰大·咪咕高清·720P" tvg-group="足球" group-title="足球",拉齐奥 vs 亚特兰大·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E6%8B%89%E9%BD%90%E5%A5%A5%20vs%20%E4%BA%9A%E7%89%B9%E5%85%B0%E5%A4%A7%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="纽卡斯尔联 vs 桑德兰·咪咕高清·720P" tvg-chno="1203" tvg-name="纽卡斯尔联 vs 桑德兰·咪咕高清·720P" tvg-group="足球" group-title="足球",纽卡斯尔联 vs 桑德兰·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%94%20vs%20%E6%A1%91%E5%BE%B7%E5%85%B0%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="上海海港 vs 云南玉昆·咪咕高清·720P" tvg-chno="1204" tvg-name="上海海港 vs 云南玉昆·咪咕高清·720P" tvg-group="足球" group-title="足球",上海海港 vs 云南玉昆·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E4%B8%8A%E6%B5%B7%E6%B5%B7%E6%B8%AF%20vs%20%E4%BA%91%E5%8D%97%E7%8E%89%E6%98%86%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="伯恩利 vs 普雷斯顿·1080P原声" tvg-chno="1205" tvg-name="伯恩利 vs 普雷斯顿·1080P原声" tvg-group="足球1080" group-title="足球1080",伯恩利 vs 普雷斯顿·1080P原声
@@ -51,13 +49,15 @@ http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
 #EXTINF:-1 tvg-id="ESPN" tvg-chno="1303" tvg-name="ESPN" tvg-group="综合体育" group-title="综合体育",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1304" tvg-name="Tennis Channel 2" tvg-group="综合体育" group-title="综合体育",Tennis Channel 2
+#EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1304" tvg-name="Tennis Channel" tvg-group="综合体育" group-title="综合体育",Tennis Channel
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
+#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1305" tvg-name="Tennis Channel 2" tvg-group="综合体育" group-title="综合体育",Tennis Channel 2
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
-#EXTINF:-1 tvg-id="CCTV高尔夫·网球" tvg-chno="1305" tvg-name="CCTV高尔夫·网球" tvg-group="综合体育" group-title="综合体育",CCTV高尔夫·网球
+#EXTINF:-1 tvg-id="CCTV高尔夫·网球" tvg-chno="1306" tvg-name="CCTV高尔夫·网球" tvg-group="综合体育" group-title="综合体育",CCTV高尔夫·网球
 http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTV5+" tvg-chno="1306" tvg-name="CCTV5+" tvg-group="综合体育" group-title="综合体育",CCTV5+
+#EXTINF:-1 tvg-id="CCTV5+" tvg-chno="1307" tvg-name="CCTV5+" tvg-group="综合体育" group-title="综合体育",CCTV5+
 http://74.91.26.218:82/live/cctv5p.m3u8
-#EXTINF:-1 tvg-id="CCTV16" tvg-chno="1307" tvg-name="CCTV16" tvg-group="综合体育" group-title="综合体育",CCTV16
+#EXTINF:-1 tvg-id="CCTV16" tvg-chno="1308" tvg-name="CCTV16" tvg-group="综合体育" group-title="综合体育",CCTV16
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709272.m3u8
 #EXTINF:-1 tvg-id="NBA TV" tvg-chno="1351" tvg-name="NBA TV" tvg-group="体育综合" group-title="体育综合",NBA TV
 http://23.237.104.106:8080/USA_NBA/index.m3u8
@@ -67,15 +67,13 @@ http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NBC" tvg-chno="1354" tvg-name="NBC" tvg-group="体育综合" group-title="体育综合",NBC
 http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
-#EXTINF:-1 tvg-id="F1·Formula" tvg-chno="1355" tvg-name="F1·Formula" tvg-group="体育综合" group-title="体育综合",F1·Formula
-https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
-#EXTINF:-1 tvg-id="F1·TeleFormula" tvg-chno="1356" tvg-name="F1·TeleFormula" tvg-group="体育综合" group-title="体育综合",F1·TeleFormula
+#EXTINF:-1 tvg-id="F1·TeleFormula" tvg-chno="1355" tvg-name="F1·TeleFormula" tvg-group="体育综合" group-title="体育综合",F1·TeleFormula
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
-#EXTINF:-1 tvg-id="CCTV高尔夫·网球" tvg-chno="1357" tvg-name="CCTV高尔夫·网球" tvg-group="体育综合" group-title="体育综合",CCTV高尔夫·网球
+#EXTINF:-1 tvg-id="CCTV高尔夫·网球" tvg-chno="1356" tvg-name="CCTV高尔夫·网球" tvg-group="体育综合" group-title="体育综合",CCTV高尔夫·网球
 http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1358" tvg-name="Tennis Channel" tvg-group="体育综合" group-title="体育综合",Tennis Channel
+#EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1357" tvg-name="Tennis Channel" tvg-group="体育综合" group-title="体育综合",Tennis Channel
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
-#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1359" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
+#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1358" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 tvg-id="Dota2中文·完美世界" tvg-chno="1401" tvg-name="Dota2中文·完美世界" tvg-group="DOTA2" group-title="DOTA2",Dota2中文·完美世界
 http://127.0.0.1:35455/douyu/6829849
