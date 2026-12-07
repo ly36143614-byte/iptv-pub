@@ -45,7 +45,11 @@ http://192.168.5.35:35456/jh/%E7%A6%8F%E5%BB%BA%20vs%20%E5%B9%BF%E5%B7%9E%C2%B71
 http://192.168.5.35:35456/jh/%E7%A6%8F%E5%BB%BA%20vs%20%E5%B9%BF%E5%B7%9E%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="深圳 vs 浙江·咪咕高清·720P" tvg-chno="1207" tvg-name="深圳 vs 浙江·咪咕高清·720P" tvg-group="足球" group-title="足球",深圳 vs 浙江·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E6%B7%B1%E5%9C%B3%20vs%20%E6%B5%99%E6%B1%9F%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="塔什干棉农 vs 拖拉机·咪咕高清·720P" tvg-chno="1208" tvg-name="塔什干棉农 vs 拖拉机·咪咕高清·720P" tvg-group="足球" group-title="足球",塔什干棉农 vs 拖拉机·咪咕高清·720P
+#EXTINF:-1 tvg-id="艾卜哈 vs 拉斯永恒·1080P原声" tvg-chno="1208" tvg-name="艾卜哈 vs 拉斯永恒·1080P原声" tvg-group="足球1080" group-title="足球1080",艾卜哈 vs 拉斯永恒·1080P原声
+http://192.168.5.35:35456/jh/%E8%89%BE%E5%8D%9C%E5%93%88%20vs%20%E6%8B%89%E6%96%AF%E6%B0%B8%E6%81%92%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
+#EXTINF:-1 tvg-id="塔什干棉农 vs 拖拉机·1080P原声" tvg-chno="1209" tvg-name="塔什干棉农 vs 拖拉机·1080P原声" tvg-group="足球1080" group-title="足球1080",塔什干棉农 vs 拖拉机·1080P原声
+http://192.168.5.35:35456/jh/%E5%A1%94%E4%BB%80%E5%B9%B2%E6%A3%89%E5%86%9C%20vs%20%E6%8B%96%E6%8B%89%E6%9C%BA%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
+#EXTINF:-1 tvg-id="塔什干棉农 vs 拖拉机·咪咕高清·720P" tvg-chno="1210" tvg-name="塔什干棉农 vs 拖拉机·咪咕高清·720P" tvg-group="足球" group-title="足球",塔什干棉农 vs 拖拉机·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E5%A1%94%E4%BB%80%E5%B9%B2%E6%A3%89%E5%86%9C%20vs%20%E6%8B%96%E6%8B%89%E6%9C%BA%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
