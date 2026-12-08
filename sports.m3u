@@ -19,15 +19,13 @@ http://192.168.5.35:35456/team/%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%89
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="ESPN" tvg-chno="1102" tvg-name="ESPN" tvg-group="篮球" group-title="篮球",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-#EXTINF:-1 tvg-id="北京首钢园女篮 vs 贵州三力女篮·1080P原声" tvg-chno="1103" tvg-name="北京首钢园女篮 vs 贵州三力女篮·1080P原声" tvg-group="篮球1080" group-title="篮球1080",北京首钢园女篮 vs 贵州三力女篮·1080P原声
-http://192.168.5.35:35456/jh/%E5%8C%97%E4%BA%AC%E9%A6%96%E9%92%A2%E5%9B%AD%E5%A5%B3%E7%AF%AE%20vs%20%E8%B4%B5%E5%B7%9E%E4%B8%89%E5%8A%9B%E5%A5%B3%E7%AF%AE%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="北京首钢园女篮 vs 贵州三力女篮·咪咕高清·720P" tvg-chno="1104" tvg-name="北京首钢园女篮 vs 贵州三力女篮·咪咕高清·720P" tvg-group="篮球" group-title="篮球",北京首钢园女篮 vs 贵州三力女篮·咪咕高清·720P
+#EXTINF:-1 tvg-id="北京首钢园女篮 vs 贵州三力女篮·咪咕高清·720P" tvg-chno="1103" tvg-name="北京首钢园女篮 vs 贵州三力女篮·咪咕高清·720P" tvg-group="篮球" group-title="篮球",北京首钢园女篮 vs 贵州三力女篮·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E5%8C%97%E4%BA%AC%E9%A6%96%E9%92%A2%E5%9B%AD%E5%A5%B3%E7%AF%AE%20vs%20%E8%B4%B5%E5%B7%9E%E4%B8%89%E5%8A%9B%E5%A5%B3%E7%AF%AE%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="山东蜜獾 vs 合肥狂风·1080P原声" tvg-chno="1105" tvg-name="山东蜜獾 vs 合肥狂风·1080P原声" tvg-group="篮球1080" group-title="篮球1080",山东蜜獾 vs 合肥狂风·1080P原声
+#EXTINF:-1 tvg-id="山东蜜獾 vs 合肥狂风·1080P原声" tvg-chno="1104" tvg-name="山东蜜獾 vs 合肥狂风·1080P原声" tvg-group="篮球1080" group-title="篮球1080",山东蜜獾 vs 合肥狂风·1080P原声
 http://192.168.5.35:35456/jh/%E5%B1%B1%E4%B8%9C%E8%9C%9C%E7%8D%BE%20vs%20%E5%90%88%E8%82%A5%E7%8B%82%E9%A3%8E%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="山东 vs 广厦·1080P原声" tvg-chno="1106" tvg-name="山东 vs 广厦·1080P原声" tvg-group="篮球1080" group-title="篮球1080",山东 vs 广厦·1080P原声
+#EXTINF:-1 tvg-id="山东 vs 广厦·1080P原声" tvg-chno="1105" tvg-name="山东 vs 广厦·1080P原声" tvg-group="篮球1080" group-title="篮球1080",山东 vs 广厦·1080P原声
 http://192.168.5.35:35456/jh/%E5%B1%B1%E4%B8%9C%20vs%20%E5%B9%BF%E5%8E%A6%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="山东 vs 广厦·咪咕高清·720P" tvg-chno="1107" tvg-name="山东 vs 广厦·咪咕高清·720P" tvg-group="篮球" group-title="篮球",山东 vs 广厦·咪咕高清·720P
+#EXTINF:-1 tvg-id="山东 vs 广厦·咪咕高清·720P" tvg-chno="1106" tvg-name="山东 vs 广厦·咪咕高清·720P" tvg-group="篮球" group-title="篮球",山东 vs 广厦·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E5%B1%B1%E4%B8%9C%20vs%20%E5%B9%BF%E5%8E%A6%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="杭州经纬 vs 长沙勇胜·1080P原声" tvg-chno="1201" tvg-name="杭州经纬 vs 长沙勇胜·1080P原声" tvg-group="足球1080" group-title="足球1080",杭州经纬 vs 长沙勇胜·1080P原声
 http://192.168.5.35:35456/jh/%E6%9D%AD%E5%B7%9E%E7%BB%8F%E7%BA%AC%20vs%20%E9%95%BF%E6%B2%99%E5%8B%87%E8%83%9C%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
@@ -71,11 +69,13 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannel
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 tvg-id="Dota2中文·完美世界" tvg-chno="1401" tvg-name="Dota2中文·完美世界" tvg-group="DOTA2" group-title="DOTA2",Dota2中文·完美世界
 http://127.0.0.1:35455/douyu/6829849
-#EXTINF:-1 tvg-id="12-08 澳门黑骑士 vs 武里南野马" tvg-chno="1501" tvg-name="12-08 澳门黑骑士 vs 武里南野马" tvg-group="NBA回放" group-title="NBA回放",12-08 澳门黑骑士 vs 武里南野马
+#EXTINF:-1 tvg-id="12-08 焦作云台山 vs 贵州猛龙" tvg-chno="1501" tvg-name="12-08 焦作云台山 vs 贵州猛龙" tvg-group="NBA回放" group-title="NBA回放",12-08 焦作云台山 vs 贵州猛龙
+http://192.168.5.35:8098/f/2026-12-08%20%E7%84%A6%E4%BD%9C%E4%BA%91%E5%8F%B0%E5%B1%B1%20vs%20%E8%B4%B5%E5%B7%9E%E7%8C%9B%E9%BE%99.mkv
+#EXTINF:-1 tvg-id="12-08 澳门黑骑士 vs 武里南野马" tvg-chno="1502" tvg-name="12-08 澳门黑骑士 vs 武里南野马" tvg-group="NBA回放" group-title="NBA回放",12-08 澳门黑骑士 vs 武里南野马
 http://192.168.5.35:8098/f/2026-12-08%20%E6%BE%B3%E9%97%A8%E9%BB%91%E9%AA%91%E5%A3%AB%20vs%20%E6%AD%A6%E9%87%8C%E5%8D%97%E9%87%8E%E9%A9%AC.mkv
-#EXTINF:-1 tvg-id="12-07 雷霆 vs 湖人" tvg-chno="1502" tvg-name="12-07 雷霆 vs 湖人" tvg-group="NBA回放" group-title="NBA回放",12-07 雷霆 vs 湖人
+#EXTINF:-1 tvg-id="12-07 雷霆 vs 湖人" tvg-chno="1503" tvg-name="12-07 雷霆 vs 湖人" tvg-group="NBA回放" group-title="NBA回放",12-07 雷霆 vs 湖人
 http://192.168.5.35:8098/f/2026-12-07%20%E9%9B%B7%E9%9C%86%20vs%20%E6%B9%96%E4%BA%BA.mkv
-#EXTINF:-1 tvg-id="12-07 信州勇士 vs 千叶喷射机" tvg-chno="1503" tvg-name="12-07 信州勇士 vs 千叶喷射机" tvg-group="NBA回放" group-title="NBA回放",12-07 信州勇士 vs 千叶喷射机
+#EXTINF:-1 tvg-id="12-07 信州勇士 vs 千叶喷射机" tvg-chno="1504" tvg-name="12-07 信州勇士 vs 千叶喷射机" tvg-group="NBA回放" group-title="NBA回放",12-07 信州勇士 vs 千叶喷射机
 http://192.168.5.35:8098/f/2026-12-07%20%E4%BF%A1%E5%B7%9E%E5%8B%87%E5%A3%AB%20vs%20%E5%8D%83%E5%8F%B6%E5%96%B7%E5%B0%84%E6%9C%BA.mkv
-#EXTINF:-1 tvg-id="12-06 活塞 vs 凯尔特人" tvg-chno="1504" tvg-name="12-06 活塞 vs 凯尔特人" tvg-group="NBA回放" group-title="NBA回放",12-06 活塞 vs 凯尔特人
+#EXTINF:-1 tvg-id="12-06 活塞 vs 凯尔特人" tvg-chno="1505" tvg-name="12-06 活塞 vs 凯尔特人" tvg-group="NBA回放" group-title="NBA回放",12-06 活塞 vs 凯尔特人
 http://192.168.5.35:8098/f/2026-12-06%20%E6%B4%BB%E5%A1%9E%20vs%20%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA.mkv
