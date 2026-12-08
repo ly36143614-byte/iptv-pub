@@ -3,6 +3,7 @@
   <channel id="CBS"><display-name>CBS</display-name></channel>
   <channel id="Dota2中文·完美世界"><display-name>Dota2中文·完美世界</display-name></channel>
   <channel id="ESPN"><display-name>ESPN</display-name></channel>
+  <channel id="NBA TV"><display-name>NBA TV</display-name></channel>
   <channel id="NBC"><display-name>NBC</display-name></channel>
   <channel id="赛程预告"><display-name>赛程预告</display-name></channel>
   <programme start="20261214020000 +0800" stop="20261214051948 +0800" channel="CBS">
@@ -33,36 +34,16 @@
     <title>【预告】10日17点新加坡Major</title>
     <category>体育</category>
   </programme>
-  <programme start="20261208091500 +0800" stop="20261208123448 +0800" channel="ESPN">
-    <title>Dallas Cowboys at Seattle Seahawks 已结束（NFL）</title>
-    <category>体育</category>
-  </programme>
   <programme start="20261215091500 +0800" stop="20261215123448 +0800" channel="ESPN">
     <title>Pittsburgh Steelers at Jacksonville Jaguars（NFL）</title>
     <category>体育</category>
   </programme>
+  <programme start="20261213060000 +0800" stop="20261213084012 +0800" channel="NBA TV">
+    <title>Milwaukee Bucks at Memphis Grizzlies（NBA）</title>
+    <category>体育</category>
+  </programme>
   <programme start="20261214092000 +0800" stop="20261214123948 +0800" channel="NBC">
     <title>Buffalo Bills at Green Bay Packers（NFL）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261209000000 +0800" stop="20261209014500 +0800" channel="赛程预告">
-    <title>亚冠精英：加拉法 vs 利雅得胜利</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261209014500 +0800" stop="20261209021500 +0800" channel="赛程预告">
-    <title>欧冠：比利亚雷 vs 萨巴赫；维京 vs 费耶诺德；比利亚雷亚尔 vs 沙巴巴库</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261209021500 +0800" stop="20261209034500 +0800" channel="赛程预告">
-    <title>亚冠精英：吉达国民 vs 迪拜国民</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261209034500 +0800" stop="20261209040000 +0800" channel="赛程预告">
-    <title>英冠：女王巡游 vs 伍尔弗</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261209040000 +0800" stop="20261209080000 +0800" channel="赛程预告">
-    <title>欧冠：罗马 vs 里斯本；拜仁 vs 斯拉维亚；巴萨 vs 曼城；那不勒斯 vs 布鲁日；维拉 vs 巴黎圣曼；雅典AEK vs 加拉塔萨；曼联 vs 莱红牛；巴塞罗那 vs 曼城；阿斯顿维拉 vs 巴黎圣日耳曼；拜仁慕尼黑 vs 布拉格斯拉维亚；曼联 vs RB莱比锡；罗马 vs 葡萄牙体育；雅典AEK vs 加拉塔萨雷</title>
     <category>体育</category>
   </programme>
   <programme start="20261209080000 +0800" stop="20261209103000 +0800" channel="赛程预告">
@@ -86,11 +67,27 @@
     <category>体育</category>
   </programme>
   <programme start="20261210040000 +0800" stop="20261210210000 +0800" channel="赛程预告">
-    <title>欧冠：埃因霍温 vs 马竞；LASK林茨 vs 费内巴切；朗斯 vs 博德闪耀；斯图加特 vs 里尔；利物浦 vs 波尔图；多特蒙德 vs 国际米兰；埃因霍温 vs 马德里竞技；阿森纳 vs 皇家马德里</title>
+    <title>欧冠：埃因霍温 vs 马竞；LASK林茨 vs 费内巴切；朗斯 vs 博德闪耀；斯图加特 vs 里尔；利物浦 vs 波尔图；多特蒙德 vs 国际米兰；阿森纳 vs 皇家马德里；埃因霍温 vs 马德里竞技</title>
     <category>体育</category>
   </programme>
   <programme start="20261210210000 +0800" stop="20261210230000 +0800" channel="赛程预告">
     <title>足球：西班牙U17 vs 塞内加尔U17</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261210230000 +0800" stop="20261210233000 +0800" channel="赛程预告">
+    <title>足球：法国U17 vs 意大利U17</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261210233000 +0800" stop="20261211014500 +0800" channel="赛程预告">
+    <title>足球：阿拉木图凯拉特 vs 克拉约瓦大学</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261211014500 +0800" stop="20261211040000 +0800" channel="赛程预告">
+    <title>赫塔费：赫塔费 vs 莱塞斯卡尔德国际；弗赖堡：弗赖堡 vs 帕纳辛纳科斯；里加：里加 vs 亚特兰大；欧联杯：马赛 vs 塞尔塔；欧联杯：安德莱赫特 vs 霍芬海姆；欧联杯：阿尔克马尔 vs 格拉茨风暴；欧联杯：亚拉腊-亚美尼亚 vs 奈梅亨；欧联杯：奥莫尼亚 vs 凯尔特人；欧联杯：采列 vs 奥林匹亚科斯；欧联杯：贝尔谢巴夏普尔 vs 尤文图斯；欧联杯：乔治罗尼亚 vs 水晶宫；欧联杯：雷恩 vs 萨格勒布迪纳摩</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261211040000 +0800" stop="20261211060000 +0800" channel="赛程预告">
+    <title>布莱顿：布莱顿 vs 摩纳哥；欧联杯：波兹南莱赫 vs 费伦茨瓦罗斯；欧联杯：AC米兰 vs 桑德兰；欧联杯：索菲亚列夫斯基 vs 利勒斯特罗姆；本菲卡：本菲卡 vs OFI克里特；欧联杯：伯恩茅斯 vs 比尔森胜利；欧联杯：勒沃库森 vs 贝西克塔斯；欧联杯：萨尔茨堡红牛 vs 布拉格斯巴达；欧联杯：皇家社会 vs 杜连斯；欧联杯：里昂 vs 圣吉罗斯</title>
     <category>体育</category>
   </programme>
 </tv>
