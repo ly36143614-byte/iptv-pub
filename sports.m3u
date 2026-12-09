@@ -21,6 +21,8 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-id="广州 vs 新疆·咪咕高清·720P" tvg-chno="1103" tvg-name="广州 vs 新疆·咪咕高清·720P" tvg-group="篮球" group-title="篮球",广州 vs 新疆·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E5%B9%BF%E5%B7%9E%20vs%20%E6%96%B0%E7%96%86%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="四川 vs 广东·咪咕高清·720P" tvg-chno="1104" tvg-name="四川 vs 广东·咪咕高清·720P" tvg-group="篮球" group-title="篮球",四川 vs 广东·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E5%9B%9B%E5%B7%9D%20vs%20%E5%B9%BF%E4%B8%9C%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NFL·NBC" tvg-chno="1302" tvg-name="NFL·NBC" tvg-group="综合体育" group-title="综合体育",NFL·NBC
