@@ -9,72 +9,118 @@ http://38.75.136.137:98/gslb/dsdqbv/cctv6hd.m3u8?auth=test20251009
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709272.m3u8
 #EXTINF:-1 tvg-id="湖南卫视" tvg-chno="2101" tvg-name="湖南卫视" tvg-group="卫视" group-title="卫视",湖南卫视
 http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8
-#EXTINF:-1 tvg-id="浙江卫视" tvg-chno="2102" tvg-name="浙江卫视" tvg-group="卫视" group-title="卫视",浙江卫视
+#EXTINF:-1 tvg-id="东方卫视" tvg-chno="2102" tvg-name="东方卫视" tvg-group="卫视" group-title="卫视",东方卫视
+https://iptv.catvod.com/catvod.php?id=dfws
+#EXTINF:-1 tvg-id="浙江卫视" tvg-chno="2103" tvg-name="浙江卫视" tvg-group="卫视" group-title="卫视",浙江卫视
 http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-#EXTINF:-1 tvg-id="安徽卫视" tvg-chno="2103" tvg-name="安徽卫视" tvg-group="卫视" group-title="卫视",安徽卫视
+#EXTINF:-1 tvg-id="安徽卫视" tvg-chno="2104" tvg-name="安徽卫视" tvg-group="卫视" group-title="卫视",安徽卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708868.m3u8
-#EXTINF:-1 tvg-id="东南卫视" tvg-chno="2104" tvg-name="东南卫视" tvg-group="卫视" group-title="卫视",东南卫视
+#EXTINF:-1 tvg-id="东南卫视" tvg-chno="2105" tvg-name="东南卫视" tvg-group="卫视" group-title="卫视",东南卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708823.m3u8
-#EXTINF:-1 tvg-id="深圳卫视" tvg-chno="2105" tvg-name="深圳卫视" tvg-group="卫视" group-title="卫视",深圳卫视
+#EXTINF:-1 tvg-id="山东卫视" tvg-chno="2106" tvg-name="山东卫视" tvg-group="卫视" group-title="卫视",山东卫视
+https://iptv.catvod.com/catvod.php?id=sdws
+#EXTINF:-1 tvg-id="天津卫视" tvg-chno="2107" tvg-name="天津卫视" tvg-group="卫视" group-title="卫视",天津卫视
+https://iptv.catvod.com/catvod.php?id=tjws
+#EXTINF:-1 tvg-id="深圳卫视" tvg-chno="2108" tvg-name="深圳卫视" tvg-group="卫视" group-title="卫视",深圳卫视
+https://iptv.catvod.com/catvod.php?id=szws
+#EXTINF:-1 tvg-id="深圳卫视" tvg-chno="2108" tvg-name="深圳卫视" tvg-group="卫视" group-title="卫视",深圳卫视
 http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-chno="2106" tvg-name="辽宁卫视" tvg-group="卫视" group-title="卫视",辽宁卫视
+#EXTINF:-1 tvg-id="河南卫视" tvg-chno="2109" tvg-name="河南卫视" tvg-group="卫视" group-title="卫视",河南卫视
+https://iptv.catvod.com/catvod.php?id=hnws
+#EXTINF:-1 tvg-id="河南卫视" tvg-chno="2109" tvg-name="河南卫视" tvg-group="卫视" group-title="卫视",河南卫视
+http://173.208.212.130:8181/720p/haws.m3u8
+#EXTINF:-1 tvg-id="四川卫视" tvg-chno="2110" tvg-name="四川卫视" tvg-group="卫视" group-title="卫视",四川卫视
+https://iptv.catvod.com/catvod.php?id=scws
+#EXTINF:-1 tvg-id="江西卫视" tvg-chno="2111" tvg-name="江西卫视" tvg-group="卫视" group-title="卫视",江西卫视
+https://iptv.catvod.com/catvod.php?id=jxws
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-chno="2112" tvg-name="辽宁卫视" tvg-group="卫视" group-title="卫视",辽宁卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708828.m3u8
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-chno="2107" tvg-name="黑龙江卫视" tvg-group="卫视" group-title="卫视",黑龙江卫视
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-chno="2113" tvg-name="黑龙江卫视" tvg-group="卫视" group-title="卫视",黑龙江卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708854.m3u8
-#EXTINF:-1 tvg-id="河北卫视" tvg-chno="2108" tvg-name="河北卫视" tvg-group="卫视" group-title="卫视",河北卫视
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-chno="2113" tvg-name="黑龙江卫视" tvg-group="卫视" group-title="卫视",黑龙江卫视
+https://iptv.catvod.com/catvod.php?id=hljws
+#EXTINF:-1 tvg-id="河北卫视" tvg-chno="2114" tvg-name="河北卫视" tvg-group="卫视" group-title="卫视",河北卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476920.m3u8
-#EXTINF:-1 tvg-id="甘肃卫视" tvg-chno="2109" tvg-name="甘肃卫视" tvg-group="卫视" group-title="卫视",甘肃卫视
+#EXTINF:-1 tvg-id="河北卫视" tvg-chno="2114" tvg-name="河北卫视" tvg-group="卫视" group-title="卫视",河北卫视
+https://iptv.catvod.com/catvod.php?id=hbws
+#EXTINF:-1 tvg-id="山西卫视" tvg-chno="2115" tvg-name="山西卫视" tvg-group="卫视" group-title="卫视",山西卫视
+https://iptv.catvod.com/catvod.php?id=sxiws
+#EXTINF:-1 tvg-id="陕西卫视" tvg-chno="2116" tvg-name="陕西卫视" tvg-group="卫视" group-title="卫视",陕西卫视
+https://iptv.catvod.com/catvod.php?id=sxws
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-chno="2117" tvg-name="甘肃卫视" tvg-group="卫视" group-title="卫视",甘肃卫视
+https://iptv.catvod.com/catvod.php?id=gsws
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-chno="2117" tvg-name="甘肃卫视" tvg-group="卫视" group-title="卫视",甘肃卫视
 http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="云南卫视" tvg-chno="2110" tvg-name="云南卫视" tvg-group="卫视" group-title="卫视",云南卫视
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-chno="2118" tvg-name="宁夏卫视" tvg-group="卫视" group-title="卫视",宁夏卫视
+https://iptv.catvod.com/catvod.php?id=nxws
+#EXTINF:-1 tvg-id="青海卫视" tvg-chno="2119" tvg-name="青海卫视" tvg-group="卫视" group-title="卫视",青海卫视
+https://iptv.catvod.com/catvod.php?id=qhws
+#EXTINF:-1 tvg-id="云南卫视" tvg-chno="2120" tvg-name="云南卫视" tvg-group="卫视" group-title="卫视",云南卫视
 https://iptv.catvod.com/catvod.php?id=ynws
-#EXTINF:-1 tvg-id="云南卫视" tvg-chno="2110" tvg-name="云南卫视" tvg-group="卫视" group-title="卫视",云南卫视
+#EXTINF:-1 tvg-id="云南卫视" tvg-chno="2120" tvg-name="云南卫视" tvg-group="卫视" group-title="卫视",云南卫视
 http://38.75.136.137:98/gslb/dsdqpub/ynwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="贵州卫视" tvg-chno="2111" tvg-name="贵州卫视" tvg-group="卫视" group-title="卫视",贵州卫视
+#EXTINF:-1 tvg-id="贵州卫视" tvg-chno="2121" tvg-name="贵州卫视" tvg-group="卫视" group-title="卫视",贵州卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708850.m3u8
-#EXTINF:-1 tvg-id="广西卫视" tvg-chno="2112" tvg-name="广西卫视" tvg-group="卫视" group-title="卫视",广西卫视
+#EXTINF:-1 tvg-id="贵州卫视" tvg-chno="2121" tvg-name="贵州卫视" tvg-group="卫视" group-title="卫视",贵州卫视
+https://iptv.catvod.com/catvod.php?id=gzws
+#EXTINF:-1 tvg-id="广西卫视" tvg-chno="2122" tvg-name="广西卫视" tvg-group="卫视" group-title="卫视",广西卫视
 https://iptv.catvod.com/catvod.php?id=gxws
-#EXTINF:-1 tvg-id="海南卫视" tvg-chno="2113" tvg-name="海南卫视" tvg-group="卫视" group-title="卫视",海南卫视
+#EXTINF:-1 tvg-id="海南卫视" tvg-chno="2123" tvg-name="海南卫视" tvg-group="卫视" group-title="卫视",海南卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8
-#EXTINF:-1 tvg-id="西藏卫视" tvg-chno="2114" tvg-name="西藏卫视" tvg-group="卫视" group-title="卫视",西藏卫视
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-chno="2124" tvg-name="内蒙古卫视" tvg-group="卫视" group-title="卫视",内蒙古卫视
+https://iptv.catvod.com/catvod.php?id=nmws
+#EXTINF:-1 tvg-id="新疆卫视" tvg-chno="2125" tvg-name="新疆卫视" tvg-group="卫视" group-title="卫视",新疆卫视
+https://iptv.catvod.com/catvod.php?id=xjws
+#EXTINF:-1 tvg-id="西藏卫视" tvg-chno="2126" tvg-name="西藏卫视" tvg-group="卫视" group-title="卫视",西藏卫视
 https://iptv.catvod.com/catvod.php?id=xzws
-#EXTINF:-1 tvg-id="延边卫视" tvg-chno="2115" tvg-name="延边卫视" tvg-group="卫视" group-title="卫视",延边卫视
+#EXTINF:-1 tvg-id="延边卫视" tvg-chno="2127" tvg-name="延边卫视" tvg-group="卫视" group-title="卫视",延边卫视
 http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
-#EXTINF:-1 tvg-id="兵团卫视" tvg-chno="2116" tvg-name="兵团卫视" tvg-group="卫视" group-title="卫视",兵团卫视
+#EXTINF:-1 tvg-id="兵团卫视" tvg-chno="2128" tvg-name="兵团卫视" tvg-group="卫视" group-title="卫视",兵团卫视
+https://iptv.catvod.com/catvod.php?id=btws
+#EXTINF:-1 tvg-id="兵团卫视" tvg-chno="2128" tvg-name="兵团卫视" tvg-group="卫视" group-title="卫视",兵团卫视
 http://38.75.136.137:98/gslb/dsdqpub/btws.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="三沙卫视" tvg-chno="2117" tvg-name="三沙卫视" tvg-group="卫视" group-title="卫视",三沙卫视
+#EXTINF:-1 tvg-id="三沙卫视" tvg-chno="2129" tvg-name="三沙卫视" tvg-group="卫视" group-title="卫视",三沙卫视
+https://iptv.catvod.com/catvod.php?id=ssws
+#EXTINF:-1 tvg-id="三沙卫视" tvg-chno="2129" tvg-name="三沙卫视" tvg-group="卫视" group-title="卫视",三沙卫视
 http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="海峡卫视" tvg-chno="2118" tvg-name="海峡卫视" tvg-group="卫视" group-title="卫视",海峡卫视
+#EXTINF:-1 tvg-id="海峡卫视" tvg-chno="2130" tvg-name="海峡卫视" tvg-group="卫视" group-title="卫视",海峡卫视
 http://cdn5.163189.xyz/163189/hxws
-#EXTINF:-1 tvg-id="海峡卫视" tvg-chno="2118" tvg-name="海峡卫视" tvg-group="卫视" group-title="卫视",海峡卫视
+#EXTINF:-1 tvg-id="海峡卫视" tvg-chno="2130" tvg-name="海峡卫视" tvg-group="卫视" group-title="卫视",海峡卫视
 http://cdn5.163189.xyz/163189/hxws2
-#EXTINF:-1 tvg-id="农林卫视" tvg-chno="2119" tvg-name="农林卫视" tvg-group="卫视" group-title="卫视",农林卫视
+#EXTINF:-1 tvg-id="海峡卫视" tvg-chno="2130" tvg-name="海峡卫视" tvg-group="卫视" group-title="卫视",海峡卫视
+https://10.fast.hidns.vip/163189/hxws/
+#EXTINF:-1 tvg-id="农林卫视" tvg-chno="2131" tvg-name="农林卫视" tvg-group="卫视" group-title="卫视",农林卫视
 http://sagrad.org:8181/3m1080p/snnl.m3u8
-#EXTINF:-1 tvg-id="农林卫视" tvg-chno="2119" tvg-name="农林卫视" tvg-group="卫视" group-title="卫视",农林卫视
+#EXTINF:-1 tvg-id="农林卫视" tvg-chno="2131" tvg-name="农林卫视" tvg-group="卫视" group-title="卫视",农林卫视
+http://113.98.11.46:3000/956904896
+#EXTINF:-1 tvg-id="农林卫视" tvg-chno="2131" tvg-name="农林卫视" tvg-group="卫视" group-title="卫视",农林卫视
 http://120.76.248.139/live/bfgd/4200000122.m3u8
-#EXTINF:-1 tvg-id="农林卫视" tvg-chno="2119" tvg-name="农林卫视" tvg-group="卫视" group-title="卫视",农林卫视
-http://110.72.84.47:808/hls/18/index.m3u8
-#EXTINF:-1 tvg-id="重庆卫视" tvg-chno="2120" tvg-name="重庆卫视" tvg-group="卫视" group-title="卫视",重庆卫视
+#EXTINF:-1 tvg-id="重庆卫视" tvg-chno="2132" tvg-name="重庆卫视" tvg-group="卫视" group-title="卫视",重庆卫视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476918.m3u8
-#EXTINF:-1 tvg-id="南方卫视" tvg-chno="2121" tvg-name="南方卫视" tvg-group="卫视" group-title="卫视",南方卫视
+#EXTINF:-1 tvg-id="厦门卫视" tvg-chno="2133" tvg-name="厦门卫视" tvg-group="卫视" group-title="卫视",厦门卫视
+https://iptv.catvod.com/catvod.php?id=xmws
+#EXTINF:-1 tvg-id="南方卫视" tvg-chno="2134" tvg-name="南方卫视" tvg-group="卫视" group-title="卫视",南方卫视
 http://120.198.95.220:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-id="南方卫视" tvg-chno="2121" tvg-name="南方卫视" tvg-group="卫视" group-title="卫视",南方卫视
+#EXTINF:-1 tvg-id="南方卫视" tvg-chno="2134" tvg-name="南方卫视" tvg-group="卫视" group-title="卫视",南方卫视
 http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-id="BRTV纪实科教" tvg-chno="2122" tvg-name="BRTV纪实科教" tvg-group="卫视" group-title="卫视",BRTV纪实科教
+#EXTINF:-1 tvg-id="BRTV纪实科教" tvg-chno="2135" tvg-name="BRTV纪实科教" tvg-group="卫视" group-title="卫视",BRTV纪实科教
 http://120.76.248.139/live/bfgd/4200000113.m3u8
-#EXTINF:-1 tvg-id="北京交通广播" tvg-chno="2123" tvg-name="北京交通广播" tvg-group="卫视" group-title="卫视",北京交通广播
+#EXTINF:-1 tvg-id="北京交通广播" tvg-chno="2136" tvg-name="北京交通广播" tvg-group="卫视" group-title="卫视",北京交通广播
 http://satellitepull.cnr.cn/live/wx32jscjgb/playlist.m3u8
-#EXTINF:-1 tvg-id="北京体育休闲" tvg-chno="2124" tvg-name="北京体育休闲" tvg-group="卫视" group-title="卫视",北京体育休闲
+#EXTINF:-1 tvg-id="北京体育休闲" tvg-chno="2137" tvg-name="北京体育休闲" tvg-group="卫视" group-title="卫视",北京体育休闲
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv6
-#EXTINF:-1 tvg-id="北京新闻" tvg-chno="2125" tvg-name="北京新闻" tvg-group="卫视" group-title="卫视",北京新闻
+#EXTINF:-1 tvg-id="北京新闻" tvg-chno="2138" tvg-name="北京新闻" tvg-group="卫视" group-title="卫视",北京新闻
 https://brtv-radiolive.rbc.cn/alive/fm945.m3u8
-#EXTINF:-1 tvg-id="北京新闻" tvg-chno="2125" tvg-name="北京新闻" tvg-group="卫视" group-title="卫视",北京新闻
+#EXTINF:-1 tvg-id="北京新闻" tvg-chno="2138" tvg-name="北京新闻" tvg-group="卫视" group-title="卫视",北京新闻
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv9
-#EXTINF:-1 tvg-id="北京生活" tvg-chno="2126" tvg-name="北京生活" tvg-group="卫视" group-title="卫视",北京生活
+#EXTINF:-1 tvg-id="北京生活" tvg-chno="2139" tvg-name="北京生活" tvg-group="卫视" group-title="卫视",北京生活
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv7
-#EXTINF:-1 tvg-id="北京科教" tvg-chno="2127" tvg-name="北京科教" tvg-group="卫视" group-title="卫视",北京科教
+#EXTINF:-1 tvg-id="北京科教" tvg-chno="2140" tvg-name="北京科教" tvg-group="卫视" group-title="卫视",北京科教
 http://120.76.248.139/live/bfgd/4200000113.m3u8
-#EXTINF:-1 tvg-id="北京财经" tvg-chno="2128" tvg-name="北京财经" tvg-group="卫视" group-title="卫视",北京财经
+#EXTINF:-1 tvg-id="北京财经" tvg-chno="2141" tvg-name="北京财经" tvg-group="卫视" group-title="卫视",北京财经
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv5
+#EXTINF:-1 tvg-id="香港卫视" tvg-chno="2301" tvg-name="香港卫视" tvg-group="港台" group-title="港台",香港卫视
+https://epg.pw/stream/ad0b854c8dbe94e0e45c618aa5a6da822e8437f77ae84fdf6718423015495aaa.m3u8
 #EXTINF:-1 tvg-id="香港卫视" tvg-chno="2301" tvg-name="香港卫视" tvg-group="港台" group-title="港台",香港卫视
 https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8
 #EXTINF:-1 tvg-id="香港卫视" tvg-chno="2301" tvg-name="香港卫视" tvg-group="港台" group-title="港台",香港卫视
@@ -97,80 +143,86 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476960.m3u8
 http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="凤凰电影" tvg-chno="2305" tvg-name="凤凰电影" tvg-group="港台" group-title="港台",凤凰电影
 http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="TVBPearl" tvg-chno="2306" tvg-name="TVBPearl" tvg-group="港台" group-title="港台",TVBPearl
+#EXTINF:-1 tvg-id="TVBJ2" tvg-chno="2306" tvg-name="TVBJ2" tvg-group="港台" group-title="港台",TVBJ2
+https://hrtv.118138.xyz/hr/VFZCIEoy.m3u8
+#EXTINF:-1 tvg-id="TVBPearl" tvg-chno="2307" tvg-name="TVBPearl" tvg-group="港台" group-title="港台",TVBPearl
 http://cdn5.163189.xyz/163189/mzt
-#EXTINF:-1 tvg-id="TVBPearl" tvg-chno="2306" tvg-name="TVBPearl" tvg-group="港台" group-title="港台",TVBPearl
+#EXTINF:-1 tvg-id="TVBPearl" tvg-chno="2307" tvg-name="TVBPearl" tvg-group="港台" group-title="港台",TVBPearl
 http://cdn5.163189.xyz/163189/mztvtt
-#EXTINF:-1 tvg-id="TVBPearl" tvg-chno="2306" tvg-name="TVBPearl" tvg-group="港台" group-title="港台",TVBPearl
-http://r.jdshipin.com/jUx8K
-#EXTINF:-1 tvg-id="TVBPlus" tvg-chno="2307" tvg-name="TVBPlus" tvg-group="港台" group-title="港台",TVBPlus
+#EXTINF:-1 tvg-id="TVBPlus" tvg-chno="2308" tvg-name="TVBPlus" tvg-group="港台" group-title="港台",TVBPlus
 http://cdn5.163189.xyz/163189/tvbpvtt
-#EXTINF:-1 tvg-id="TVBPlus" tvg-chno="2307" tvg-name="TVBPlus" tvg-group="港台" group-title="港台",TVBPlus
+#EXTINF:-1 tvg-id="TVBPlus" tvg-chno="2308" tvg-name="TVBPlus" tvg-group="港台" group-title="港台",TVBPlus
 https://cdn3.indevs.in/stream/tvb/tvbp/
-#EXTINF:-1 tvg-id="TVBPlus" tvg-chno="2307" tvg-name="TVBPlus" tvg-group="港台" group-title="港台",TVBPlus
+#EXTINF:-1 tvg-id="TVBPlus" tvg-chno="2308" tvg-name="TVBPlus" tvg-group="港台" group-title="港台",TVBPlus
 http://cdn5.163189.xyz/163189/tvbp
-#EXTINF:-1 tvg-id="TVB星河" tvg-chno="2308" tvg-name="TVB星河" tvg-group="港台" group-title="港台",TVB星河
+#EXTINF:-1 tvg-id="TVB星河" tvg-chno="2309" tvg-name="TVB星河" tvg-group="港台" group-title="港台",TVB星河
 http://cdn5.163189.xyz/163189/tvbxh
-#EXTINF:-1 tvg-id="TVB星河" tvg-chno="2308" tvg-name="TVB星河" tvg-group="港台" group-title="港台",TVB星河
+#EXTINF:-1 tvg-id="TVB星河" tvg-chno="2309" tvg-name="TVB星河" tvg-group="港台" group-title="港台",TVB星河
 http://cdn5.163189.xyz/163189/tvbxh2
-#EXTINF:-1 tvg-id="TVB星河" tvg-chno="2308" tvg-name="TVB星河" tvg-group="港台" group-title="港台",TVB星河
+#EXTINF:-1 tvg-id="TVB星河" tvg-chno="2309" tvg-name="TVB星河" tvg-group="港台" group-title="港台",TVB星河
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476993.m3u8
-#EXTINF:-1 tvg-id="TVB翡翠台" tvg-chno="2309" tvg-name="TVB翡翠台" tvg-group="港台" group-title="港台",TVB翡翠台
+#EXTINF:-1 tvg-id="TVB翡翠台" tvg-chno="2310" tvg-name="TVB翡翠台" tvg-group="港台" group-title="港台",TVB翡翠台
 http://cdn5.163189.xyz/163189/fct2
-#EXTINF:-1 tvg-id="TVB翡翠台" tvg-chno="2309" tvg-name="TVB翡翠台" tvg-group="港台" group-title="港台",TVB翡翠台
+#EXTINF:-1 tvg-id="TVB翡翠台" tvg-chno="2310" tvg-name="TVB翡翠台" tvg-group="港台" group-title="港台",TVB翡翠台
 http://cdn5.163189.xyz/163189/hlfct
-#EXTINF:-1 tvg-id="TVB翡翠台" tvg-chno="2309" tvg-name="TVB翡翠台" tvg-group="港台" group-title="港台",TVB翡翠台
+#EXTINF:-1 tvg-id="TVB翡翠台" tvg-chno="2310" tvg-name="TVB翡翠台" tvg-group="港台" group-title="港台",TVB翡翠台
 http://cdn5.163189.xyz/163189/fct
-#EXTINF:-1 tvg-id="TVB经典台" tvg-chno="2310" tvg-name="TVB经典台" tvg-group="港台" group-title="港台",TVB经典台
+#EXTINF:-1 tvg-id="TVB经典台" tvg-chno="2311" tvg-name="TVB经典台" tvg-group="港台" group-title="港台",TVB经典台
 https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
-#EXTINF:-1 tvg-id="TVBS" tvg-chno="2311" tvg-name="TVBS" tvg-group="港台" group-title="港台",TVBS
+#EXTINF:-1 tvg-id="TVBS" tvg-chno="2312" tvg-name="TVBS" tvg-group="港台" group-title="港台",TVBS
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477042.m3u8
-#EXTINF:-1 tvg-id="TVBS新闻台" tvg-chno="2312" tvg-name="TVBS新闻台" tvg-group="港台" group-title="港台",TVBS新闻台
+#EXTINF:-1 tvg-id="TVBS新闻台" tvg-chno="2313" tvg-name="TVBS新闻台" tvg-group="港台" group-title="港台",TVBS新闻台
 http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
-#EXTINF:-1 tvg-id="TVBS欢乐台" tvg-chno="2313" tvg-name="TVBS欢乐台" tvg-group="港台" group-title="港台",TVBS欢乐台
+#EXTINF:-1 tvg-id="TVBS新闻台" tvg-chno="2313" tvg-name="TVBS新闻台" tvg-group="港台" group-title="港台",TVBS新闻台
+https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
+#EXTINF:-1 tvg-id="TVBS欢乐台" tvg-chno="2314" tvg-name="TVBS欢乐台" tvg-group="港台" group-title="港台",TVBS欢乐台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477068.m3u8
-#EXTINF:-1 tvg-id="TVBS亚洲" tvg-chno="2314" tvg-name="TVBS亚洲" tvg-group="港台" group-title="港台",TVBS亚洲
+#EXTINF:-1 tvg-id="TVBS亚洲" tvg-chno="2315" tvg-name="TVBS亚洲" tvg-group="港台" group-title="港台",TVBS亚洲
 http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
-#EXTINF:-1 tvg-id="TVBS亚洲" tvg-chno="2314" tvg-name="TVBS亚洲" tvg-group="港台" group-title="港台",TVBS亚洲
+#EXTINF:-1 tvg-id="TVBS亚洲" tvg-chno="2315" tvg-name="TVBS亚洲" tvg-group="港台" group-title="港台",TVBS亚洲
 http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8
-#EXTINF:-1 tvg-id="TVBS亚洲" tvg-chno="2314" tvg-name="TVBS亚洲" tvg-group="港台" group-title="港台",TVBS亚洲
+#EXTINF:-1 tvg-id="TVBS亚洲" tvg-chno="2315" tvg-name="TVBS亚洲" tvg-group="港台" group-title="港台",TVBS亚洲
 http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8
-#EXTINF:-1 tvg-id="ViuTV" tvg-chno="2315" tvg-name="ViuTV" tvg-group="港台" group-title="港台",ViuTV
+#EXTINF:-1 tvg-id="ViuTV" tvg-chno="2316" tvg-name="ViuTV" tvg-group="港台" group-title="港台",ViuTV
 http://cdn5.163189.xyz/163189/viu
-#EXTINF:-1 tvg-id="ViuTV" tvg-chno="2315" tvg-name="ViuTV" tvg-group="港台" group-title="港台",ViuTV
+#EXTINF:-1 tvg-id="ViuTV" tvg-chno="2316" tvg-name="ViuTV" tvg-group="港台" group-title="港台",ViuTV
 https://10.fast.hidns.vip/163189/viu/
-#EXTINF:-1 tvg-id="八大娱乐台" tvg-chno="2316" tvg-name="八大娱乐台" tvg-group="港台" group-title="港台",八大娱乐台
+#EXTINF:-1 tvg-id="八大娱乐台" tvg-chno="2317" tvg-name="八大娱乐台" tvg-group="港台" group-title="港台",八大娱乐台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477064.m3u8
-#EXTINF:-1 tvg-id="八大娱乐台" tvg-chno="2316" tvg-name="八大娱乐台" tvg-group="港台" group-title="港台",八大娱乐台
+#EXTINF:-1 tvg-id="八大娱乐台" tvg-chno="2317" tvg-name="八大娱乐台" tvg-group="港台" group-title="港台",八大娱乐台
 https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
-#EXTINF:-1 tvg-id="八大戏剧台" tvg-chno="2317" tvg-name="八大戏剧台" tvg-group="港台" group-title="港台",八大戏剧台
+#EXTINF:-1 tvg-id="八大戏剧台" tvg-chno="2318" tvg-name="八大戏剧台" tvg-group="港台" group-title="港台",八大戏剧台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488934.m3u8
-#EXTINF:-1 tvg-id="八大第一台" tvg-chno="2318" tvg-name="八大第一台" tvg-group="港台" group-title="港台",八大第一台
+#EXTINF:-1 tvg-id="八大第一台" tvg-chno="2319" tvg-name="八大第一台" tvg-group="港台" group-title="港台",八大第一台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477071.m3u8
-#EXTINF:-1 tvg-id="八大精彩台" tvg-chno="2319" tvg-name="八大精彩台" tvg-group="港台" group-title="港台",八大精彩台
+#EXTINF:-1 tvg-id="八大精彩台" tvg-chno="2320" tvg-name="八大精彩台" tvg-group="港台" group-title="港台",八大精彩台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477035.m3u8
-#EXTINF:-1 tvg-id="八大精彩台" tvg-chno="2319" tvg-name="八大精彩台" tvg-group="港台" group-title="港台",八大精彩台
+#EXTINF:-1 tvg-id="八大精彩台" tvg-chno="2320" tvg-name="八大精彩台" tvg-group="港台" group-title="港台",八大精彩台
 http://45.192.97.170:8880/play/1329.m3u8
-#EXTINF:-1 tvg-id="八大综合台" tvg-chno="2320" tvg-name="八大综合台" tvg-group="港台" group-title="港台",八大综合台
+#EXTINF:-1 tvg-id="八大综合台" tvg-chno="2321" tvg-name="八大综合台" tvg-group="港台" group-title="港台",八大综合台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477069.m3u8
-#EXTINF:-1 tvg-id="三立台湾台" tvg-chno="2321" tvg-name="三立台湾台" tvg-group="港台" group-title="港台",三立台湾台
+#EXTINF:-1 tvg-id="三立台湾台" tvg-chno="2322" tvg-name="三立台湾台" tvg-group="港台" group-title="港台",三立台湾台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477050.m3u8
-#EXTINF:-1 tvg-id="三立戏剧" tvg-chno="2322" tvg-name="三立戏剧" tvg-group="港台" group-title="港台",三立戏剧
+#EXTINF:-1 tvg-id="三立台湾台" tvg-chno="2322" tvg-name="三立台湾台" tvg-group="港台" group-title="港台",三立台湾台
+https://epg.pw/stream/79a263b6160e568f6d3cd91417334e5b08f1638bf5990da99c65d94589d35fb7.m3u8
+#EXTINF:-1 tvg-id="三立戏剧" tvg-chno="2323" tvg-name="三立戏剧" tvg-group="港台" group-title="港台",三立戏剧
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476288.m3u8
-#EXTINF:-1 tvg-id="三立新闻台" tvg-chno="2323" tvg-name="三立新闻台" tvg-group="港台" group-title="港台",三立新闻台
+#EXTINF:-1 tvg-id="三立新闻台" tvg-chno="2324" tvg-name="三立新闻台" tvg-group="港台" group-title="港台",三立新闻台
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV32.m3u8
-#EXTINF:-1 tvg-id="三立新闻台" tvg-chno="2323" tvg-name="三立新闻台" tvg-group="港台" group-title="港台",三立新闻台
+#EXTINF:-1 tvg-id="三立新闻台" tvg-chno="2324" tvg-name="三立新闻台" tvg-group="港台" group-title="港台",三立新闻台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/492922.m3u8
-#EXTINF:-1 tvg-id="三立综合台" tvg-chno="2324" tvg-name="三立综合台" tvg-group="港台" group-title="港台",三立综合台
-https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8
 #EXTINF:-1 tvg-id="三立都会台" tvg-chno="2325" tvg-name="三立都会台" tvg-group="港台" group-title="港台",三立都会台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476232.m3u8
 #EXTINF:-1 tvg-id="中天亚洲台" tvg-chno="2326" tvg-name="中天亚洲台" tvg-group="港台" group-title="港台",中天亚洲台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476241.m3u8
 #EXTINF:-1 tvg-id="中天娱乐台" tvg-chno="2327" tvg-name="中天娱乐台" tvg-group="港台" group-title="港台",中天娱乐台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476996.m3u8
+#EXTINF:-1 tvg-id="中天娱乐台" tvg-chno="2327" tvg-name="中天娱乐台" tvg-group="港台" group-title="港台",中天娱乐台
+https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
 #EXTINF:-1 tvg-id="中天新闻台" tvg-chno="2328" tvg-name="中天新闻台" tvg-group="港台" group-title="港台",中天新闻台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477695.m3u8
+#EXTINF:-1 tvg-id="中天新闻台" tvg-chno="2328" tvg-name="中天新闻台" tvg-group="港台" group-title="港台",中天新闻台
+https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
 #EXTINF:-1 tvg-id="中天综合台" tvg-chno="2329" tvg-name="中天综合台" tvg-group="港台" group-title="港台",中天综合台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477084.m3u8
 #EXTINF:-1 tvg-id="中视" tvg-chno="2330" tvg-name="中视" tvg-group="港台" group-title="港台",中视
@@ -181,32 +233,36 @@ https://epg.pw/stream/850967cb490cf3c98e20a19b56de0e5a029710949cff71a4132bf059dc
 https://epg.pw/stream/6478902e04ad499ce467058635c654d97c58f48c47a2d4083253e79c6ecc2429.m3u8
 #EXTINF:-1 tvg-id="中视新闻" tvg-chno="2331" tvg-name="中视新闻" tvg-group="港台" group-title="港台",中视新闻
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
+#EXTINF:-1 tvg-id="中视新闻" tvg-chno="2331" tvg-name="中视新闻" tvg-group="港台" group-title="港台",中视新闻
+https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="民视" tvg-chno="2332" tvg-name="民视" tvg-group="港台" group-title="港台",民视
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476986.m3u8
 #EXTINF:-1 tvg-id="民视" tvg-chno="2332" tvg-name="民视" tvg-group="港台" group-title="港台",民视
 https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
-#EXTINF:-1 tvg-id="民视影剧台" tvg-chno="2333" tvg-name="民视影剧台" tvg-group="港台" group-title="港台",民视影剧台
+#EXTINF:-1 tvg-id="民视台湾台" tvg-chno="2333" tvg-name="民视台湾台" tvg-group="港台" group-title="港台",民视台湾台
+https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
+#EXTINF:-1 tvg-id="民视影剧台" tvg-chno="2334" tvg-name="民视影剧台" tvg-group="港台" group-title="港台",民视影剧台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708947.m3u8
-#EXTINF:-1 tvg-id="民视影剧台" tvg-chno="2333" tvg-name="民视影剧台" tvg-group="港台" group-title="港台",民视影剧台
-https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
-#EXTINF:-1 tvg-id="民视新闻台" tvg-chno="2334" tvg-name="民视新闻台" tvg-group="港台" group-title="港台",民视新闻台
+#EXTINF:-1 tvg-id="民视新闻台" tvg-chno="2335" tvg-name="民视新闻台" tvg-group="港台" group-title="港台",民视新闻台
+https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8
+#EXTINF:-1 tvg-id="民视新闻台" tvg-chno="2335" tvg-name="民视新闻台" tvg-group="港台" group-title="港台",民视新闻台
 http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
-#EXTINF:-1 tvg-id="民视新闻台" tvg-chno="2334" tvg-name="民视新闻台" tvg-group="港台" group-title="港台",民视新闻台
+#EXTINF:-1 tvg-id="民视新闻台" tvg-chno="2335" tvg-name="民视新闻台" tvg-group="港台" group-title="港台",民视新闻台
 http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8
-#EXTINF:-1 tvg-id="民视综艺台" tvg-chno="2335" tvg-name="民视综艺台" tvg-group="港台" group-title="港台",民视综艺台
+#EXTINF:-1 tvg-id="民视旅游台" tvg-chno="2336" tvg-name="民视旅游台" tvg-group="港台" group-title="港台",民视旅游台
+https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8
+#EXTINF:-1 tvg-id="民视综艺台" tvg-chno="2337" tvg-name="民视综艺台" tvg-group="港台" group-title="港台",民视综艺台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476242.m3u8
-#EXTINF:-1 tvg-id="公视" tvg-chno="2336" tvg-name="公视" tvg-group="港台" group-title="港台",公视
+#EXTINF:-1 tvg-id="民视综艺台" tvg-chno="2337" tvg-name="民视综艺台" tvg-group="港台" group-title="港台",民视综艺台
+https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8
+#EXTINF:-1 tvg-id="公视" tvg-chno="2338" tvg-name="公视" tvg-group="港台" group-title="港台",公视
+https://epg.pw/stream/5c0663273403c40461cd1ae04cc5cfa4bb9d5d626270d5ec1754aeb554c3020b.m3u8
+#EXTINF:-1 tvg-id="公视" tvg-chno="2338" tvg-name="公视" tvg-group="港台" group-title="港台",公视
 https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
-#EXTINF:-1 tvg-id="公视台语台" tvg-chno="2337" tvg-name="公视台语台" tvg-group="港台" group-title="港台",公视台语台
+#EXTINF:-1 tvg-id="公视台语台" tvg-chno="2339" tvg-name="公视台语台" tvg-group="港台" group-title="港台",公视台语台
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476235.m3u8
-#EXTINF:-1 tvg-id="公视戏剧" tvg-chno="2338" tvg-name="公视戏剧" tvg-group="港台" group-title="港台",公视戏剧
+#EXTINF:-1 tvg-id="公视戏剧" tvg-chno="2340" tvg-name="公视戏剧" tvg-group="港台" group-title="港台",公视戏剧
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476298.m3u8
-#EXTINF:-1 tvg-id="东森幼幼台" tvg-chno="2339" tvg-name="东森幼幼台" tvg-group="港台" group-title="港台",东森幼幼台
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476246.m3u8
-#EXTINF:-1 tvg-id="东森戏剧台" tvg-chno="2340" tvg-name="东森戏剧台" tvg-group="港台" group-title="港台",东森戏剧台
-https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476994.m3u8
-#EXTINF:-1 tvg-id="东森戏剧台" tvg-chno="2340" tvg-name="东森戏剧台" tvg-group="港台" group-title="港台",东森戏剧台
-https://epg.pw/stream/5dc124caeeb73ea07e5542cca877600b90f87a42e72b579e267528c3411b073f.m3u8
 #EXTINF:-1 tvg-id="CCTV1综合" tvg-chno="2401" tvg-name="CCTV1综合" tvg-group="聚合台" group-title="聚合台",CCTV1综合
 http://192.168.5.35:1234/608807420
 #EXTINF:-1 tvg-id="CCTV1综合" tvg-chno="2401" tvg-name="CCTV1综合" tvg-group="聚合台" group-title="聚合台",CCTV1综合
@@ -711,665 +767,717 @@ http://192.168.5.35:1905/959986618
 http://192.168.5.35:1234/958475356
 #EXTINF:-1 tvg-id="环球旅游" tvg-chno="2526" tvg-name="环球旅游" tvg-group="聚合台" group-title="聚合台",环球旅游
 http://192.168.5.35:1905/958475356
-#EXTINF:-1 tvg-id="梨园频道" tvg-chno="2527" tvg-name="梨园频道" tvg-group="聚合台" group-title="聚合台",梨园频道
-http://192.168.5.35:1234/961930369
-#EXTINF:-1 tvg-id="梨园频道" tvg-chno="2527" tvg-name="梨园频道" tvg-group="聚合台" group-title="聚合台",梨园频道
-http://192.168.5.35:1905/961930369
-#EXTINF:-1 tvg-id="胡拜尔库迪西亚VS北部区体育" tvg-chno="2528" tvg-name="胡拜尔库迪西亚VS北部区体育" tvg-group="聚合台" group-title="聚合台",亚冠精英 胡拜尔库迪西亚VS北部区体育 全场赛事（孙雨轩） 23:55
-http://192.168.5.35:1234/970188996
-#EXTINF:-1 tvg-id="胡拜尔库迪西亚VS北部区体育" tvg-chno="2528" tvg-name="胡拜尔库迪西亚VS北部区体育" tvg-group="聚合台" group-title="聚合台",胡拜尔库迪西亚VS北部区体育·亚冠精英 胡拜尔库迪西亚VS北部区体育 全场赛事（孙雨轩） 23:55
-http://192.168.5.35:1234/970188969
-#EXTINF:-1 tvg-id="胡拜尔库迪西亚VS北部区体育" tvg-chno="2528" tvg-name="胡拜尔库迪西亚VS北部区体育" tvg-group="聚合台" group-title="聚合台",胡拜尔库迪西亚VS北部区体育·亚冠精英 胡拜尔库迪西亚VS北部区体育 全场赛事（孙雨轩） 23:55
-http://192.168.5.35:1234/970188972
-#EXTINF:-1 tvg-id="迪拜祈祷VS吉达联合" tvg-chno="2529" tvg-name="迪拜祈祷VS吉达联合" tvg-group="聚合台" group-title="聚合台",亚冠精英 迪拜祈祷VS吉达联合 全场赛事（张昊泽） 23:55
-http://192.168.5.35:1234/970188928
-#EXTINF:-1 tvg-id="迪拜祈祷VS吉达联合" tvg-chno="2529" tvg-name="迪拜祈祷VS吉达联合" tvg-group="聚合台" group-title="聚合台",迪拜祈祷VS吉达联合·亚冠精英 迪拜祈祷VS吉达联合 全场赛事（张昊泽） 23:55
-http://192.168.5.35:1234/970188924
-#EXTINF:-1 tvg-id="迪拜祈祷VS吉达联合" tvg-chno="2529" tvg-name="迪拜祈祷VS吉达联合" tvg-group="聚合台" group-title="聚合台",迪拜祈祷VS吉达联合·亚冠精英 迪拜祈祷VS吉达联合 全场赛事（张昊泽） 23:55
-http://192.168.5.35:1234/970188937
-#EXTINF:-1 tvg-id="威尼斯VS萨索洛" tvg-chno="2530" tvg-name="威尼斯VS萨索洛" tvg-group="聚合台" group-title="聚合台",意甲 威尼斯VS萨索洛 全场赛事（吴奕博） 01:15
-http://192.168.5.35:1234/970189676
-#EXTINF:-1 tvg-id="威尼斯VS萨索洛" tvg-chno="2530" tvg-name="威尼斯VS萨索洛" tvg-group="聚合台" group-title="聚合台",威尼斯VS萨索洛·意甲 威尼斯VS萨索洛 全场赛事（吴奕博） 01:15
-http://192.168.5.35:1905/970189676
-#EXTINF:-1 tvg-id="萨德VS巴格达空军" tvg-chno="2531" tvg-name="萨德VS巴格达空军" tvg-group="聚合台" group-title="聚合台",亚冠精英 萨德VS巴格达空军 全场赛事（石庆圣） 02:00
-http://192.168.5.35:1234/970190771
-#EXTINF:-1 tvg-id="萨德VS巴格达空军" tvg-chno="2531" tvg-name="萨德VS巴格达空军" tvg-group="聚合台" group-title="聚合台",萨德VS巴格达空军·亚冠精英 萨德VS巴格达空军 全场赛事（石庆圣） 02:00
-http://192.168.5.35:1905/970190771
-#EXTINF:-1 tvg-id="利雅得新月VS艾因" tvg-chno="2532" tvg-name="利雅得新月VS艾因" tvg-group="聚合台" group-title="聚合台",亚冠精英 利雅得新月VS艾因 全场赛事（兰子非） 02:10
-http://192.168.5.35:1234/970190881
-#EXTINF:-1 tvg-id="利雅得新月VS艾因" tvg-chno="2532" tvg-name="利雅得新月VS艾因" tvg-group="聚合台" group-title="聚合台",利雅得新月VS艾因·亚冠精英 利雅得新月VS艾因 全场赛事（兰子非） 02:10
-http://192.168.5.35:1234/970190800
-#EXTINF:-1 tvg-id="利雅得新月VS艾因" tvg-chno="2532" tvg-name="利雅得新月VS艾因" tvg-group="聚合台" group-title="聚合台",利雅得新月VS艾因·亚冠精英 利雅得新月VS艾因 全场赛事（兰子非） 02:10
-http://192.168.5.35:1234/970191157
-#EXTINF:-1 tvg-id="德黑兰独立VS费尔干纳石油工人" tvg-chno="2533" tvg-name="德黑兰独立VS费尔干纳石油工人" tvg-group="聚合台" group-title="聚合台",亚冠精英 德黑兰独立VS费尔干纳石油工人 全场赛事（李霄） 02:10
-http://192.168.5.35:1234/970190790
-#EXTINF:-1 tvg-id="德黑兰独立VS费尔干纳石油工人" tvg-chno="2533" tvg-name="德黑兰独立VS费尔干纳石油工人" tvg-group="聚合台" group-title="聚合台",德黑兰独立VS费尔干纳石油工人·亚冠精英 德黑兰独立VS费尔干纳石油工人 全场赛事（李霄） 02:10
-http://192.168.5.35:1234/970190925
-#EXTINF:-1 tvg-id="德黑兰独立VS费尔干纳石油工人" tvg-chno="2533" tvg-name="德黑兰独立VS费尔干纳石油工人" tvg-group="聚合台" group-title="聚合台",德黑兰独立VS费尔干纳石油工人·亚冠精英 德黑兰独立VS费尔干纳石油工人 全场赛事（李霄） 02:10
-http://192.168.5.35:1234/970191011
-#EXTINF:-1 tvg-id="盖斯利VS诺茨郡" tvg-chno="2534" tvg-name="盖斯利VS诺茨郡" tvg-group="聚合台" group-title="聚合台",足总杯 盖斯利VS诺茨郡 全场赛事（洪宇青） 03:15
-http://192.168.5.35:1234/970192186
-#EXTINF:-1 tvg-id="盖斯利VS诺茨郡" tvg-chno="2534" tvg-name="盖斯利VS诺茨郡" tvg-group="聚合台" group-title="聚合台",盖斯利VS诺茨郡·足总杯 盖斯利VS诺茨郡 全场赛事（洪宇青） 03:15
-http://192.168.5.35:1905/970192186
-#EXTINF:-1 tvg-id="佛罗伦萨VS卡利亚里" tvg-chno="2535" tvg-name="佛罗伦萨VS卡利亚里" tvg-group="聚合台" group-title="聚合台",意甲 佛罗伦萨VS卡利亚里 全场赛事（张昊泽） 03:40
-http://192.168.5.35:1234/970193305
-#EXTINF:-1 tvg-id="佛罗伦萨VS卡利亚里" tvg-chno="2535" tvg-name="佛罗伦萨VS卡利亚里" tvg-group="聚合台" group-title="聚合台",佛罗伦萨VS卡利亚里·意甲 佛罗伦萨VS卡利亚里 全场赛事（张昊泽） 03:40
-http://192.168.5.35:1234/970193164
-#EXTINF:-1 tvg-id="佛罗伦萨VS卡利亚里" tvg-chno="2535" tvg-name="佛罗伦萨VS卡利亚里" tvg-group="聚合台" group-title="聚合台",佛罗伦萨VS卡利亚里·意甲 佛罗伦萨VS卡利亚里 全场赛事（张昊泽） 03:40
-http://192.168.5.35:1234/970193108
-#EXTINF:-1 tvg-id="塞维利亚VS马拉加" tvg-chno="2536" tvg-name="塞维利亚VS马拉加" tvg-group="聚合台" group-title="聚合台",西甲 塞维利亚VS马拉加 全场赛事（孙雨轩） 03:55
-http://192.168.5.35:1234/970193190
-#EXTINF:-1 tvg-id="塞维利亚VS马拉加" tvg-chno="2536" tvg-name="塞维利亚VS马拉加" tvg-group="聚合台" group-title="聚合台",塞维利亚VS马拉加·西甲 塞维利亚VS马拉加 全场赛事（孙雨轩） 03:55
-http://192.168.5.35:1234/970193205
-#EXTINF:-1 tvg-id="塞维利亚VS马拉加" tvg-chno="2536" tvg-name="塞维利亚VS马拉加" tvg-group="聚合台" group-title="聚合台",塞维利亚VS马拉加·西甲 塞维利亚VS马拉加 全场赛事（孙雨轩） 03:55
-http://192.168.5.35:1234/970193193
-#EXTINF:-1 tvg-id="步行者VS热火" tvg-chno="2537" tvg-name="步行者VS热火" tvg-group="聚合台" group-title="聚合台",NBA 步行者VS热火 全场赛事（蔡凯臣、曾令旭、季孟年、拜月宁） 07:55
-http://192.168.5.35:1234/970198070
-#EXTINF:-1 tvg-id="步行者VS热火" tvg-chno="2537" tvg-name="步行者VS热火" tvg-group="聚合台" group-title="聚合台",步行者VS热火·NBA 步行者VS热火 全场赛事（蔡凯臣、曾令旭、季孟年、拜月宁） 07:55
-http://192.168.5.35:1234/970197747
-#EXTINF:-1 tvg-id="步行者VS热火" tvg-chno="2537" tvg-name="步行者VS热火" tvg-group="聚合台" group-title="聚合台",步行者VS热火·NBA 步行者VS热火 全场赛事（蔡凯臣、曾令旭、季孟年、拜月宁） 07:55
-http://192.168.5.35:1905/970198070
-#EXTINF:-1 tvg-id="猛龙VS黄蜂" tvg-chno="2538" tvg-name="猛龙VS黄蜂" tvg-group="聚合台" group-title="聚合台",NBA 猛龙VS黄蜂 全场赛事（张泽欣） 08:25
-http://192.168.5.35:1234/970199300
-#EXTINF:-1 tvg-id="猛龙VS黄蜂" tvg-chno="2538" tvg-name="猛龙VS黄蜂" tvg-group="聚合台" group-title="聚合台",猛龙VS黄蜂·NBA 猛龙VS黄蜂 全场赛事（张泽欣） 08:25
-http://192.168.5.35:1234/970199615
-#EXTINF:-1 tvg-id="猛龙VS黄蜂" tvg-chno="2538" tvg-name="猛龙VS黄蜂" tvg-group="聚合台" group-title="聚合台",猛龙VS黄蜂·NBA 猛龙VS黄蜂 全场赛事（张泽欣） 08:25
-http://192.168.5.35:1905/970199300
-#EXTINF:-1 tvg-id="鹈鹕VS勇士" tvg-chno="2539" tvg-name="鹈鹕VS勇士" tvg-group="聚合台" group-title="聚合台",NBA 鹈鹕VS勇士 全场赛事（李天宇、于德豪、郭维盛、魏欣怡） 08:30
-http://192.168.5.35:1234/970200507
-#EXTINF:-1 tvg-id="鹈鹕VS勇士" tvg-chno="2539" tvg-name="鹈鹕VS勇士" tvg-group="聚合台" group-title="聚合台",鹈鹕VS勇士·NBA 鹈鹕VS勇士 全场赛事（李天宇、于德豪、郭维盛、魏欣怡） 08:30
-http://192.168.5.35:1234/970200652
-#EXTINF:-1 tvg-id="鹈鹕VS勇士" tvg-chno="2539" tvg-name="鹈鹕VS勇士" tvg-group="聚合台" group-title="聚合台",鹈鹕VS勇士·NBA 鹈鹕VS勇士 全场赛事（李天宇、于德豪、郭维盛、魏欣怡） 08:30
-http://192.168.5.35:1234/970200657
-#EXTINF:-1 tvg-id="公牛VS篮网" tvg-chno="2540" tvg-name="公牛VS篮网" tvg-group="聚合台" group-title="聚合台",NBA 公牛VS篮网 全场赛事（姜帆、闫宇峰、秋童） 08:55
-http://192.168.5.35:1234/970199589
-#EXTINF:-1 tvg-id="公牛VS篮网" tvg-chno="2540" tvg-name="公牛VS篮网" tvg-group="聚合台" group-title="聚合台",公牛VS篮网·NBA 公牛VS篮网 全场赛事（姜帆、闫宇峰、秋童） 08:55
-http://192.168.5.35:1234/970200274
-#EXTINF:-1 tvg-id="公牛VS篮网" tvg-chno="2540" tvg-name="公牛VS篮网" tvg-group="聚合台" group-title="聚合台",公牛VS篮网·NBA 公牛VS篮网 全场赛事（姜帆、闫宇峰、秋童） 08:55
-http://192.168.5.35:1905/970199589
-#EXTINF:-1 tvg-id="佛山传承足球队VS广东嘉瀚科技明星队" tvg-chno="2541" tvg-name="佛山传承足球队VS广东嘉瀚科技明星队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 佛山传承足球队VS广东嘉瀚科技明星队 全场赛事（官方解说） 09:50
-http://192.168.5.35:1234/970201146
-#EXTINF:-1 tvg-id="佛山传承足球队VS广东嘉瀚科技明星队" tvg-chno="2541" tvg-name="佛山传承足球队VS广东嘉瀚科技明星队" tvg-group="聚合台" group-title="聚合台",佛山传承足球队VS广东嘉瀚科技明星队·中国传承足球明星联赛 佛山传承足球队VS广东嘉瀚科技明星队 全场赛事（官方解说） 09:50
-http://192.168.5.35:1905/970201146
-#EXTINF:-1 tvg-id="陕西佳鑫伟业足球队VS青岛海浪明星联足球队" tvg-chno="2542" tvg-name="陕西佳鑫伟业足球队VS青岛海浪明星联足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 陕西佳鑫伟业足球队VS青岛海浪明星联足球队 全场赛事（官方解说） 09:50
-http://192.168.5.35:1234/970202903
-#EXTINF:-1 tvg-id="陕西佳鑫伟业足球队VS青岛海浪明星联足球队" tvg-chno="2542" tvg-name="陕西佳鑫伟业足球队VS青岛海浪明星联足球队" tvg-group="聚合台" group-title="聚合台",陕西佳鑫伟业足球队VS青岛海浪明星联足球队·中国传承足球明星联赛 陕西佳鑫伟业足球队VS青岛海浪明星联足球队 全场赛事（官方解说） 09:50
-http://192.168.5.35:1905/970202903
-#EXTINF:-1 tvg-id="精彩回顾：兹维列夫 vs 索内戈" tvg-chno="2543" tvg-name="精彩回顾：兹维列夫 vs 索内戈" tvg-group="聚合台" group-title="聚合台",美国网球公开赛 精彩回顾：兹维列夫 vs 索内戈 【赛事】兹维列夫3-2索内戈（鸿昆） 12:00
-http://192.168.5.35:1234/967199701
-#EXTINF:-1 tvg-id="精彩回顾：兹维列夫 vs 索内戈" tvg-chno="2543" tvg-name="精彩回顾：兹维列夫 vs 索内戈" tvg-group="聚合台" group-title="聚合台",精彩回顾：兹维列夫 vs 索内戈·美国网球公开赛 精彩回顾：兹维列夫 vs 索内戈 【赛事】兹维列夫3-2索内戈（鸿昆） 12:00
-http://192.168.5.35:1905/967199701
-#EXTINF:-1 tvg-id="广西传承明星足球队VS云南省昆明凤凰橡胶足球队" tvg-chno="2544" tvg-name="广西传承明星足球队VS云南省昆明凤凰橡胶足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 广西传承明星足球队VS云南省昆明凤凰橡胶足球队 全场赛事（官方解说） 13:50
-http://192.168.5.35:1234/970206031
-#EXTINF:-1 tvg-id="广西传承明星足球队VS云南省昆明凤凰橡胶足球队" tvg-chno="2544" tvg-name="广西传承明星足球队VS云南省昆明凤凰橡胶足球队" tvg-group="聚合台" group-title="聚合台",广西传承明星足球队VS云南省昆明凤凰橡胶足球队·中国传承足球明星联赛 广西传承明星足球队VS云南省昆明凤凰橡胶足球队 全场赛事（官方解说） 13:50
-http://192.168.5.35:1905/970206031
-#EXTINF:-1 tvg-id="山东泰山传承足球队VS深圳传承明星足球队" tvg-chno="2545" tvg-name="山东泰山传承足球队VS深圳传承明星足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 山东泰山传承足球队VS深圳传承明星足球队 全场赛事（官方解说） 13:50
-http://192.168.5.35:1234/970207543
-#EXTINF:-1 tvg-id="山东泰山传承足球队VS深圳传承明星足球队" tvg-chno="2545" tvg-name="山东泰山传承足球队VS深圳传承明星足球队" tvg-group="聚合台" group-title="聚合台",山东泰山传承足球队VS深圳传承明星足球队·中国传承足球明星联赛 山东泰山传承足球队VS深圳传承明星足球队 全场赛事（官方解说） 13:50
-http://192.168.5.35:1905/970207543
-#EXTINF:-1 tvg-id="北京老男孩足球队VS湖北思翰传承足球队" tvg-chno="2546" tvg-name="北京老男孩足球队VS湖北思翰传承足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 北京老男孩足球队VS湖北思翰传承足球队 全场赛事（官方解说） 15:50
-http://192.168.5.35:1234/970209964
-#EXTINF:-1 tvg-id="北京老男孩足球队VS湖北思翰传承足球队" tvg-chno="2546" tvg-name="北京老男孩足球队VS湖北思翰传承足球队" tvg-group="聚合台" group-title="聚合台",北京老男孩足球队VS湖北思翰传承足球队·中国传承足球明星联赛 北京老男孩足球队VS湖北思翰传承足球队 全场赛事（官方解说） 15:50
-http://192.168.5.35:1905/970209964
-#EXTINF:-1 tvg-id="辽宁足球明星队VS广州传承明星队" tvg-chno="2547" tvg-name="辽宁足球明星队VS广州传承明星队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 辽宁足球明星队VS广州传承明星队 全场赛事（官方解说） 15:50
-http://192.168.5.35:1234/970209721
-#EXTINF:-1 tvg-id="辽宁足球明星队VS广州传承明星队" tvg-chno="2547" tvg-name="辽宁足球明星队VS广州传承明星队" tvg-group="聚合台" group-title="聚合台",辽宁足球明星队VS广州传承明星队·中国传承足球明星联赛 辽宁足球明星队VS广州传承明星队 全场赛事（官方解说） 15:50
-http://192.168.5.35:1905/970209721
-#EXTINF:-1 tvg-id="NBA精彩重播：勇士vs鹈鹕" tvg-chno="2548" tvg-name="NBA精彩重播：勇士vs鹈鹕" tvg-group="聚合台" group-title="聚合台",NBA经典赛事 NBA精彩重播：勇士vs鹈鹕 全场赛事（李天宇、于德豪、郭维盛、魏欣怡） 18:00
-http://192.168.5.35:1234/970200507
-#EXTINF:-1 tvg-id="NBA精彩重播：勇士vs鹈鹕" tvg-chno="2548" tvg-name="NBA精彩重播：勇士vs鹈鹕" tvg-group="聚合台" group-title="聚合台",NBA精彩重播：勇士vs鹈鹕·NBA经典赛事 NBA精彩重播：勇士vs鹈鹕 全场赛事（李天宇、于德豪、郭维盛、魏欣怡） 18:00
-http://192.168.5.35:1905/970200507
-#EXTINF:-1 tvg-id="天津83-75吉林" tvg-chno="2549" tvg-name="天津83-75吉林" tvg-group="聚合台" group-title="聚合台",CBDL 天津83-75吉林 全场赛事（赛场原声） 17:50
-http://192.168.5.35:1234/970210962
-#EXTINF:-1 tvg-id="天津83-75吉林" tvg-chno="2549" tvg-name="天津83-75吉林" tvg-group="聚合台" group-title="聚合台",天津83-75吉林·CBDL 天津83-75吉林 全场赛事（赛场原声） 17:50
-http://192.168.5.35:1905/970210962
-#EXTINF:-1 tvg-id="宁波80-84浙证" tvg-chno="2550" tvg-name="宁波80-84浙证" tvg-group="聚合台" group-title="聚合台",CBDL 宁波80-84浙证 全场赛事（赛场原声） 17:50
-http://192.168.5.35:1234/970210946
-#EXTINF:-1 tvg-id="宁波80-84浙证" tvg-chno="2550" tvg-name="宁波80-84浙证" tvg-group="聚合台" group-title="聚合台",宁波80-84浙证·CBDL 宁波80-84浙证 全场赛事（赛场原声） 17:50
-http://192.168.5.35:1905/970210946
-#EXTINF:-1 tvg-id="精彩回顾：霍达尔 vs 布云朝克特" tvg-chno="2551" tvg-name="精彩回顾：霍达尔 vs 布云朝克特" tvg-group="聚合台" group-title="聚合台",美国网球公开赛 精彩回顾：霍达尔 vs 布云朝克特 【赛事】霍达尔0-3布云朝克特 18:00
-http://192.168.5.35:1234/967210565
-#EXTINF:-1 tvg-id="精彩回顾：霍达尔 vs 布云朝克特" tvg-chno="2551" tvg-name="精彩回顾：霍达尔 vs 布云朝克特" tvg-group="聚合台" group-title="聚合台",精彩回顾：霍达尔 vs 布云朝克特·美国网球公开赛 精彩回顾：霍达尔 vs 布云朝克特 【赛事】霍达尔0-3布云朝克特 18:00
-http://192.168.5.35:1905/967210565
-#EXTINF:-1 tvg-id="徐铭辰、侯英超、程靖淇前瞻总决赛" tvg-chno="2552" tvg-name="徐铭辰、侯英超、程靖淇前瞻总决赛" tvg-group="聚合台" group-title="聚合台",WTT 徐铭辰、侯英超、程靖淇前瞻总决赛 全场赛事（徐铭辰、侯英超、程靖淇） 18:00
-http://192.168.5.35:1234/970210215
-#EXTINF:-1 tvg-id="徐铭辰、侯英超、程靖淇前瞻总决赛" tvg-chno="2552" tvg-name="徐铭辰、侯英超、程靖淇前瞻总决赛" tvg-group="聚合台" group-title="聚合台",徐铭辰、侯英超、程靖淇前瞻总决赛·WTT 徐铭辰、侯英超、程靖淇前瞻总决赛 全场赛事（徐铭辰、侯英超、程靖淇） 18:00
-http://192.168.5.35:1905/970210215
-#EXTINF:-1 tvg-id="上海老甲A明星足球队VS四川兴元传承明星队" tvg-chno="2553" tvg-name="上海老甲A明星足球队VS四川兴元传承明星队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 上海老甲A明星足球队VS四川兴元传承明星队 全场赛事（官方解说） 18:50
-http://192.168.5.35:1234/970212630
-#EXTINF:-1 tvg-id="上海老甲A明星足球队VS四川兴元传承明星队" tvg-chno="2553" tvg-name="上海老甲A明星足球队VS四川兴元传承明星队" tvg-group="聚合台" group-title="聚合台",上海老甲A明星足球队VS四川兴元传承明星队·中国传承足球明星联赛 上海老甲A明星足球队VS四川兴元传承明星队 全场赛事（官方解说） 18:50
-http://192.168.5.35:1905/970212630
-#EXTINF:-1 tvg-id="亚足联U20亚洲杯抽签仪式" tvg-chno="2554" tvg-name="亚足联U20亚洲杯抽签仪式" tvg-group="聚合台" group-title="聚合台",U20亚洲杯 亚足联U20亚洲杯抽签仪式 2027亚足联U20亚洲杯抽签仪式全场赛事（涂远） 18:55
-http://192.168.5.35:1234/970210678
-#EXTINF:-1 tvg-id="亚足联U20亚洲杯抽签仪式" tvg-chno="2554" tvg-name="亚足联U20亚洲杯抽签仪式" tvg-group="聚合台" group-title="聚合台",亚足联U20亚洲杯抽签仪式·U20亚洲杯 亚足联U20亚洲杯抽签仪式 2027亚足联U20亚洲杯抽签仪式全场赛事（涂远） 18:55
-http://192.168.5.35:1905/970210678
-#EXTINF:-1 tvg-id="青岛85-81山西" tvg-chno="2555" tvg-name="青岛85-81山西" tvg-group="聚合台" group-title="聚合台",CBDL 青岛85-81山西 全场赛事（赛场原声） 18:50
-http://192.168.5.35:1234/970211343
-#EXTINF:-1 tvg-id="青岛85-81山西" tvg-chno="2555" tvg-name="青岛85-81山西" tvg-group="聚合台" group-title="聚合台",青岛85-81山西·CBDL 青岛85-81山西 全场赛事（赛场原声） 18:50
-http://192.168.5.35:1905/970211343
-#EXTINF:-1 tvg-id="北京首钢VS贵州三力" tvg-chno="2556" tvg-name="北京首钢VS贵州三力" tvg-group="聚合台" group-title="聚合台",WCBA 北京首钢VS贵州三力 全场赛事（赛场原声） 19:20
-http://192.168.5.35:1234/970212489
-#EXTINF:-1 tvg-id="北京首钢VS贵州三力" tvg-chno="2556" tvg-name="北京首钢VS贵州三力" tvg-group="聚合台" group-title="聚合台",北京首钢VS贵州三力·WCBA 北京首钢VS贵州三力 全场赛事（赛场原声） 19:20
-http://192.168.5.35:1905/970212489
-#EXTINF:-1 tvg-id="山东高速VS浙江浙商证券" tvg-chno="2557" tvg-name="山东高速VS浙江浙商证券" tvg-group="聚合台" group-title="聚合台",CBA 山东高速VS浙江浙商证券 全场赛事（杨健、曾令旭、霍楠、裴优） 19:25
-http://192.168.5.35:1234/970212024
-#EXTINF:-1 tvg-id="山东高速VS浙江浙商证券" tvg-chno="2557" tvg-name="山东高速VS浙江浙商证券" tvg-group="聚合台" group-title="聚合台",山东高速VS浙江浙商证券·CBA 山东高速VS浙江浙商证券 全场赛事（杨健、曾令旭、霍楠、裴优） 19:25
-http://192.168.5.35:1234/970212026
-#EXTINF:-1 tvg-id="山东高速VS浙江浙商证券" tvg-chno="2557" tvg-name="山东高速VS浙江浙商证券" tvg-group="聚合台" group-title="聚合台",山东高速VS浙江浙商证券·CBA 山东高速VS浙江浙商证券 全场赛事（杨健、曾令旭、霍楠、裴优） 19:25
-http://192.168.5.35:1234/970212034
-#EXTINF:-1 tvg-id="北京67-89北控" tvg-chno="2558" tvg-name="北京67-89北控" tvg-group="聚合台" group-title="聚合台",CBDL 北京67-89北控 全场赛事（赛场原声） 19:50
-http://192.168.5.35:1234/970212473
-#EXTINF:-1 tvg-id="北京67-89北控" tvg-chno="2558" tvg-name="北京67-89北控" tvg-group="聚合台" group-title="聚合台",北京67-89北控·CBDL 北京67-89北控 全场赛事（赛场原声） 19:50
-http://192.168.5.35:1905/970212473
-#EXTINF:-1 tvg-id="福建51-97上海" tvg-chno="2559" tvg-name="福建51-97上海" tvg-group="聚合台" group-title="聚合台",CBDL 福建51-97上海 全场赛事（赛场原声） 19:50
-http://192.168.5.35:1234/970212235
-#EXTINF:-1 tvg-id="福建51-97上海" tvg-chno="2559" tvg-name="福建51-97上海" tvg-group="聚合台" group-title="聚合台",福建51-97上海·CBDL 福建51-97上海 全场赛事（赛场原声） 19:50
-http://192.168.5.35:1905/970212235
-#EXTINF:-1 tvg-id="加拉法体育VS利雅得胜利" tvg-chno="2560" tvg-name="加拉法体育VS利雅得胜利" tvg-group="聚合台" group-title="聚合台",亚冠精英 加拉法体育VS利雅得胜利 全场赛事（涂远） 23:45
+#EXTINF:-1 tvg-id="加拉法体育VS利雅得胜利" tvg-chno="2527" tvg-name="加拉法体育VS利雅得胜利" tvg-group="聚合台" group-title="聚合台",亚冠精英 加拉法体育VS利雅得胜利 全场赛事（涂远） 23:45
 http://192.168.5.35:1234/970216295
-#EXTINF:-1 tvg-id="加拉法体育VS利雅得胜利" tvg-chno="2560" tvg-name="加拉法体育VS利雅得胜利" tvg-group="聚合台" group-title="聚合台",加拉法体育VS利雅得胜利·亚冠精英 加拉法体育VS利雅得胜利 全场赛事（涂远） 23:45
+#EXTINF:-1 tvg-id="加拉法体育VS利雅得胜利" tvg-chno="2527" tvg-name="加拉法体育VS利雅得胜利" tvg-group="聚合台" group-title="聚合台",加拉法体育VS利雅得胜利·亚冠精英 加拉法体育VS利雅得胜利 全场赛事（涂远） 23:45
 http://192.168.5.35:1234/970216281
-#EXTINF:-1 tvg-id="加拉法体育VS利雅得胜利" tvg-chno="2560" tvg-name="加拉法体育VS利雅得胜利" tvg-group="聚合台" group-title="聚合台",加拉法体育VS利雅得胜利·亚冠精英 加拉法体育VS利雅得胜利 全场赛事（涂远） 23:45
+#EXTINF:-1 tvg-id="加拉法体育VS利雅得胜利" tvg-chno="2527" tvg-name="加拉法体育VS利雅得胜利" tvg-group="聚合台" group-title="聚合台",加拉法体育VS利雅得胜利·亚冠精英 加拉法体育VS利雅得胜利 全场赛事（涂远） 23:45
 http://192.168.5.35:1234/970216292
-#EXTINF:-1 tvg-id="巴格达警察VS东孟加拉" tvg-chno="2561" tvg-name="巴格达警察VS东孟加拉" tvg-group="聚合台" group-title="聚合台",亚冠二级 巴格达警察VS东孟加拉 全场赛事（鹿中原） 23:55
+#EXTINF:-1 tvg-id="巴格达警察VS东孟加拉" tvg-chno="2528" tvg-name="巴格达警察VS东孟加拉" tvg-group="聚合台" group-title="聚合台",亚冠二级 巴格达警察VS东孟加拉 全场赛事（鹿中原） 23:55
 http://192.168.5.35:1234/970216248
-#EXTINF:-1 tvg-id="巴格达警察VS东孟加拉" tvg-chno="2561" tvg-name="巴格达警察VS东孟加拉" tvg-group="聚合台" group-title="聚合台",巴格达警察VS东孟加拉·亚冠二级 巴格达警察VS东孟加拉 全场赛事（鹿中原） 23:55
+#EXTINF:-1 tvg-id="巴格达警察VS东孟加拉" tvg-chno="2528" tvg-name="巴格达警察VS东孟加拉" tvg-group="聚合台" group-title="聚合台",巴格达警察VS东孟加拉·亚冠二级 巴格达警察VS东孟加拉 全场赛事（鹿中原） 23:55
 http://192.168.5.35:1905/970216248
-#EXTINF:-1 tvg-id="伊尔比德侯赛因VS锡卜" tvg-chno="2562" tvg-name="伊尔比德侯赛因VS锡卜" tvg-group="聚合台" group-title="聚合台",亚冠二级 伊尔比德侯赛因VS锡卜 全场赛事（张天翼） 23:55
+#EXTINF:-1 tvg-id="伊尔比德侯赛因VS锡卜" tvg-chno="2529" tvg-name="伊尔比德侯赛因VS锡卜" tvg-group="聚合台" group-title="聚合台",亚冠二级 伊尔比德侯赛因VS锡卜 全场赛事（张天翼） 23:55
 http://192.168.5.35:1234/970216278
-#EXTINF:-1 tvg-id="伊尔比德侯赛因VS锡卜" tvg-chno="2562" tvg-name="伊尔比德侯赛因VS锡卜" tvg-group="聚合台" group-title="聚合台",伊尔比德侯赛因VS锡卜·亚冠二级 伊尔比德侯赛因VS锡卜 全场赛事（张天翼） 23:55
+#EXTINF:-1 tvg-id="伊尔比德侯赛因VS锡卜" tvg-chno="2529" tvg-name="伊尔比德侯赛因VS锡卜" tvg-group="聚合台" group-title="聚合台",伊尔比德侯赛因VS锡卜·亚冠二级 伊尔比德侯赛因VS锡卜 全场赛事（张天翼） 23:55
 http://192.168.5.35:1905/970216278
-#EXTINF:-1 tvg-id="吉达国民VS迪拜青年国民" tvg-chno="2563" tvg-name="吉达国民VS迪拜青年国民" tvg-group="聚合台" group-title="聚合台",亚冠精英 吉达国民VS迪拜青年国民 全场赛事（鲁靖明） 02:10
+#EXTINF:-1 tvg-id="吉达国民VS迪拜青年国民" tvg-chno="2530" tvg-name="吉达国民VS迪拜青年国民" tvg-group="聚合台" group-title="聚合台",亚冠精英 吉达国民VS迪拜青年国民 全场赛事（鲁靖明） 02:10
 http://192.168.5.35:1234/970216785
-#EXTINF:-1 tvg-id="吉达国民VS迪拜青年国民" tvg-chno="2563" tvg-name="吉达国民VS迪拜青年国民" tvg-group="聚合台" group-title="聚合台",吉达国民VS迪拜青年国民·亚冠精英 吉达国民VS迪拜青年国民 全场赛事（鲁靖明） 02:10
+#EXTINF:-1 tvg-id="吉达国民VS迪拜青年国民" tvg-chno="2530" tvg-name="吉达国民VS迪拜青年国民" tvg-group="聚合台" group-title="聚合台",吉达国民VS迪拜青年国民·亚冠精英 吉达国民VS迪拜青年国民 全场赛事（鲁靖明） 02:10
 http://192.168.5.35:1234/970216804
-#EXTINF:-1 tvg-id="吉达国民VS迪拜青年国民" tvg-chno="2563" tvg-name="吉达国民VS迪拜青年国民" tvg-group="聚合台" group-title="聚合台",吉达国民VS迪拜青年国民·亚冠精英 吉达国民VS迪拜青年国民 全场赛事（鲁靖明） 02:10
+#EXTINF:-1 tvg-id="吉达国民VS迪拜青年国民" tvg-chno="2530" tvg-name="吉达国民VS迪拜青年国民" tvg-group="聚合台" group-title="聚合台",吉达国民VS迪拜青年国民·亚冠精英 吉达国民VS迪拜青年国民 全场赛事（鲁靖明） 02:10
 http://192.168.5.35:1234/970216796
-#EXTINF:-1 tvg-id="老鹰VS凯尔特人" tvg-chno="2564" tvg-name="老鹰VS凯尔特人" tvg-group="聚合台" group-title="聚合台",于德豪,陈正昊,王羽希） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天12-09",NBA 老鹰VS凯尔特人 全场赛事（庄宁宇,于德豪,陈正昊,王羽希） 07:55
+#EXTINF:-1 tvg-id="老鹰VS凯尔特人" tvg-chno="2531" tvg-name="老鹰VS凯尔特人" tvg-group="聚合台" group-title="聚合台",于德豪,陈正昊,王羽希） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-昨天12-09",NBA 老鹰VS凯尔特人 全场赛事（庄宁宇,于德豪,陈正昊,王羽希） 07:55
 http://192.168.5.35:1234/970220566
-#EXTINF:-1 tvg-id="老鹰VS凯尔特人" tvg-chno="2564" tvg-name="老鹰VS凯尔特人" tvg-group="聚合台" group-title="聚合台",老鹰VS凯尔特人·于德豪,陈正昊,王羽希） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天12-09",NBA 老鹰VS凯尔特人 全场赛事（庄宁宇,于德豪,陈正昊,王羽希） 07:55
+#EXTINF:-1 tvg-id="老鹰VS凯尔特人" tvg-chno="2531" tvg-name="老鹰VS凯尔特人" tvg-group="聚合台" group-title="聚合台",老鹰VS凯尔特人·于德豪,陈正昊,王羽希） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-昨天12-09",NBA 老鹰VS凯尔特人 全场赛事（庄宁宇,于德豪,陈正昊,王羽希） 07:55
 http://192.168.5.35:1234/970220400
-#EXTINF:-1 tvg-id="老鹰VS凯尔特人" tvg-chno="2564" tvg-name="老鹰VS凯尔特人" tvg-group="聚合台" group-title="聚合台",老鹰VS凯尔特人·于德豪,陈正昊,王羽希） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天12-09",NBA 老鹰VS凯尔特人 全场赛事（庄宁宇,于德豪,陈正昊,王羽希） 07:55
+#EXTINF:-1 tvg-id="老鹰VS凯尔特人" tvg-chno="2531" tvg-name="老鹰VS凯尔特人" tvg-group="聚合台" group-title="聚合台",老鹰VS凯尔特人·于德豪,陈正昊,王羽希） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-昨天12-09",NBA 老鹰VS凯尔特人 全场赛事（庄宁宇,于德豪,陈正昊,王羽希） 07:55
 http://192.168.5.35:1905/970220566
-#EXTINF:-1 tvg-id="2026-2027国际雪联单板滑雪U型场地世界杯" tvg-chno="2565" tvg-name="2026-2027国际雪联单板滑雪U型场地世界杯" tvg-group="聚合台" group-title="聚合台",滑雪系列赛 2026-2027国际雪联单板滑雪U型场地世界杯 26/27赛季国际雪联单板滑雪U型场地世界杯Day1全场赛事（赛场原声） 09:05
+#EXTINF:-1 tvg-id="2026-2027国际雪联单板滑雪U型场地世界杯" tvg-chno="2532" tvg-name="2026-2027国际雪联单板滑雪U型场地世界杯" tvg-group="聚合台" group-title="聚合台",滑雪系列赛 2026-2027国际雪联单板滑雪U型场地世界杯 26/27赛季国际雪联单板滑雪U型场地世界杯Day1全场赛事（赛场原声） 09:05
 http://192.168.5.35:1234/970229243
-#EXTINF:-1 tvg-id="2026-2027国际雪联单板滑雪U型场地世界杯" tvg-chno="2565" tvg-name="2026-2027国际雪联单板滑雪U型场地世界杯" tvg-group="聚合台" group-title="聚合台",2026-2027国际雪联单板滑雪U型场地世界杯·滑雪系列赛 2026-2027国际雪联单板滑雪U型场地世界杯 26/27赛季国际雪联单板滑雪U型场地世界杯Day1全场赛事（赛场原声） 09:05
+#EXTINF:-1 tvg-id="2026-2027国际雪联单板滑雪U型场地世界杯" tvg-chno="2532" tvg-name="2026-2027国际雪联单板滑雪U型场地世界杯" tvg-group="聚合台" group-title="聚合台",2026-2027国际雪联单板滑雪U型场地世界杯·滑雪系列赛 2026-2027国际雪联单板滑雪U型场地世界杯 26/27赛季国际雪联单板滑雪U型场地世界杯Day1全场赛事（赛场原声） 09:05
 http://192.168.5.35:1234/970230435
-#EXTINF:-1 tvg-id="2026-2027国际雪联单板滑雪U型场地世界杯" tvg-chno="2565" tvg-name="2026-2027国际雪联单板滑雪U型场地世界杯" tvg-group="聚合台" group-title="聚合台",2026-2027国际雪联单板滑雪U型场地世界杯·滑雪系列赛 2026-2027国际雪联单板滑雪U型场地世界杯 26/27赛季国际雪联单板滑雪U型场地世界杯Day1全场赛事（赛场原声） 09:05
-http://192.168.5.35:1905/970229243
-#EXTINF:-1 tvg-id="陕西佳鑫伟业足球队VS广西传承明星足球队" tvg-chno="2566" tvg-name="陕西佳鑫伟业足球队VS广西传承明星足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 陕西佳鑫伟业足球队VS广西传承明星足球队 全场赛事（官方解说） 09:50
+#EXTINF:-1 tvg-id="2026-2027国际雪联单板滑雪U型场地世界杯" tvg-chno="2532" tvg-name="2026-2027国际雪联单板滑雪U型场地世界杯" tvg-group="聚合台" group-title="聚合台",2026-2027国际雪联单板滑雪U型场地世界杯·滑雪系列赛 2026-2027国际雪联单板滑雪U型场地世界杯 26/27赛季国际雪联单板滑雪U型场地世界杯Day1全场赛事（赛场原声） 09:05
+http://192.168.5.35:1234/970134126
+#EXTINF:-1 tvg-id="陕西佳鑫伟业足球队VS广西传承明星足球队" tvg-chno="2533" tvg-name="陕西佳鑫伟业足球队VS广西传承明星足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 陕西佳鑫伟业足球队VS广西传承明星足球队 全场赛事（官方解说） 09:50
 http://192.168.5.35:1234/970230824
-#EXTINF:-1 tvg-id="灰熊VS马刺" tvg-chno="2567" tvg-name="灰熊VS马刺" tvg-group="聚合台" group-title="聚合台",NBA 灰熊VS马刺 全场赛事（ 杨健、丁彦雨航、曾令旭、秋童） 10:25
+#EXTINF:-1 tvg-id="陕西佳鑫伟业足球队VS广西传承明星足球队" tvg-chno="2533" tvg-name="陕西佳鑫伟业足球队VS广西传承明星足球队" tvg-group="聚合台" group-title="聚合台",陕西佳鑫伟业足球队VS广西传承明星足球队·中国传承足球明星联赛 陕西佳鑫伟业足球队VS广西传承明星足球队 全场赛事（官方解说） 09:50
+http://192.168.5.35:1905/970230824
+#EXTINF:-1 tvg-id="灰熊VS马刺" tvg-chno="2534" tvg-name="灰熊VS马刺" tvg-group="聚合台" group-title="聚合台",NBA 灰熊VS马刺 全场赛事（ 杨健、丁彦雨航、曾令旭、秋童） 10:25
 http://192.168.5.35:1234/970227692
-#EXTINF:-1 tvg-id="灰熊VS马刺" tvg-chno="2567" tvg-name="灰熊VS马刺" tvg-group="聚合台" group-title="聚合台",灰熊VS马刺·NBA 灰熊VS马刺 全场赛事（ 杨健、丁彦雨航、曾令旭、秋童） 10:25
+#EXTINF:-1 tvg-id="灰熊VS马刺" tvg-chno="2534" tvg-name="灰熊VS马刺" tvg-group="聚合台" group-title="聚合台",灰熊VS马刺·NBA 灰熊VS马刺 全场赛事（ 杨健、丁彦雨航、曾令旭、秋童） 10:25
 http://192.168.5.35:1234/970228698
-#EXTINF:-1 tvg-id="灰熊VS马刺" tvg-chno="2567" tvg-name="灰熊VS马刺" tvg-group="聚合台" group-title="聚合台",灰熊VS马刺·NBA 灰熊VS马刺 全场赛事（ 杨健、丁彦雨航、曾令旭、秋童） 10:25
+#EXTINF:-1 tvg-id="灰熊VS马刺" tvg-chno="2534" tvg-name="灰熊VS马刺" tvg-group="聚合台" group-title="聚合台",灰熊VS马刺·NBA 灰熊VS马刺 全场赛事（ 杨健、丁彦雨航、曾令旭、秋童） 10:25
 http://192.168.5.35:1234/970228311
-#EXTINF:-1 tvg-id="石洵瑶力克佐藤瞳 林诗栋1-4户上" tvg-chno="2568" tvg-name="石洵瑶力克佐藤瞳 林诗栋1-4户上" tvg-group="聚合台" group-title="聚合台",WTT 石洵瑶力克佐藤瞳 林诗栋1-4户上 全场赛事（徐晨皓） 12:00
+#EXTINF:-1 tvg-id="石洵瑶力克佐藤瞳 林诗栋1-4户上" tvg-chno="2535" tvg-name="石洵瑶力克佐藤瞳 林诗栋1-4户上" tvg-group="聚合台" group-title="聚合台",WTT 石洵瑶力克佐藤瞳 林诗栋1-4户上 全场赛事（徐晨皓） 12:00
 http://192.168.5.35:1234/970230285
-#EXTINF:-1 tvg-id="石洵瑶力克佐藤瞳 林诗栋1-4户上" tvg-chno="2568" tvg-name="石洵瑶力克佐藤瞳 林诗栋1-4户上" tvg-group="聚合台" group-title="聚合台",石洵瑶力克佐藤瞳 林诗栋1-4户上·WTT 石洵瑶力克佐藤瞳 林诗栋1-4户上 全场赛事（徐晨皓） 12:00
+#EXTINF:-1 tvg-id="石洵瑶力克佐藤瞳 林诗栋1-4户上" tvg-chno="2535" tvg-name="石洵瑶力克佐藤瞳 林诗栋1-4户上" tvg-group="聚合台" group-title="聚合台",石洵瑶力克佐藤瞳 林诗栋1-4户上·WTT 石洵瑶力克佐藤瞳 林诗栋1-4户上 全场赛事（徐晨皓） 12:00
 http://192.168.5.35:1234/970233528
-#EXTINF:-1 tvg-id="石洵瑶力克佐藤瞳 林诗栋1-4户上" tvg-chno="2568" tvg-name="石洵瑶力克佐藤瞳 林诗栋1-4户上" tvg-group="聚合台" group-title="聚合台",石洵瑶力克佐藤瞳 林诗栋1-4户上·WTT 石洵瑶力克佐藤瞳 林诗栋1-4户上 全场赛事（徐晨皓） 12:00
+#EXTINF:-1 tvg-id="石洵瑶力克佐藤瞳 林诗栋1-4户上" tvg-chno="2535" tvg-name="石洵瑶力克佐藤瞳 林诗栋1-4户上" tvg-group="聚合台" group-title="聚合台",石洵瑶力克佐藤瞳 林诗栋1-4户上·WTT 石洵瑶力克佐藤瞳 林诗栋1-4户上 全场赛事（徐晨皓） 12:00
 http://192.168.5.35:1234/970233911
-#EXTINF:-1 tvg-id="精彩回顾：达克沃斯 vs 吴易昺" tvg-chno="2569" tvg-name="精彩回顾：达克沃斯 vs 吴易昺" tvg-group="聚合台" group-title="聚合台",美国网球公开赛 精彩回顾：达克沃斯 vs 吴易昺 【赛事】达克沃斯0-3吴易昺（李宁） 12:00
+#EXTINF:-1 tvg-id="精彩回顾：达克沃斯 vs 吴易昺" tvg-chno="2536" tvg-name="精彩回顾：达克沃斯 vs 吴易昺" tvg-group="聚合台" group-title="聚合台",美国网球公开赛 精彩回顾：达克沃斯 vs 吴易昺 【赛事】达克沃斯0-3吴易昺（李宁） 12:00
 http://192.168.5.35:1234/967212487
-#EXTINF:-1 tvg-id="精彩回顾：达克沃斯 vs 吴易昺" tvg-chno="2569" tvg-name="精彩回顾：达克沃斯 vs 吴易昺" tvg-group="聚合台" group-title="聚合台",精彩回顾：达克沃斯 vs 吴易昺·美国网球公开赛 精彩回顾：达克沃斯 vs 吴易昺 【赛事】达克沃斯0-3吴易昺（李宁） 12:00
+#EXTINF:-1 tvg-id="精彩回顾：达克沃斯 vs 吴易昺" tvg-chno="2536" tvg-name="精彩回顾：达克沃斯 vs 吴易昺" tvg-group="聚合台" group-title="聚合台",精彩回顾：达克沃斯 vs 吴易昺·美国网球公开赛 精彩回顾：达克沃斯 vs 吴易昺 【赛事】达克沃斯0-3吴易昺（李宁） 12:00
 http://192.168.5.35:1905/967212487
-#EXTINF:-1 tvg-id="“春兰杯”世界围棋锦标赛8强战" tvg-chno="2570" tvg-name="“春兰杯”世界围棋锦标赛8强战" tvg-group="聚合台" group-title="聚合台",中国围棋协会系列赛事 “春兰杯”世界围棋锦标赛8强战 2026第16届“春兰杯”世界围棋锦标赛8强战全场赛事（官方解说） 12:30
+#EXTINF:-1 tvg-id="“春兰杯”世界围棋锦标赛8强战" tvg-chno="2537" tvg-name="“春兰杯”世界围棋锦标赛8强战" tvg-group="聚合台" group-title="聚合台",中国围棋协会系列赛事 “春兰杯”世界围棋锦标赛8强战 2026第16届“春兰杯”世界围棋锦标赛8强战全场赛事（官方解说） 12:30
 http://192.168.5.35:1234/970233863
-#EXTINF:-1 tvg-id="“春兰杯”世界围棋锦标赛8强战" tvg-chno="2570" tvg-name="“春兰杯”世界围棋锦标赛8强战" tvg-group="聚合台" group-title="聚合台",“春兰杯”世界围棋锦标赛8强战·中国围棋协会系列赛事 “春兰杯”世界围棋锦标赛8强战 2026第16届“春兰杯”世界围棋锦标赛8强战全场赛事（官方解说） 12:30
-http://192.168.5.35:1905/970170771
-#EXTINF:-1 tvg-id="2026-2027国际雪联自由式滑雪U型场地世界杯" tvg-chno="2571" tvg-name="2026-2027国际雪联自由式滑雪U型场地世界杯" tvg-group="聚合台" group-title="聚合台",滑雪系列赛 2026-2027国际雪联自由式滑雪U型场地世界杯 26/27赛季国际雪联自由式滑雪U型场地世界杯Day1全场赛事（官方解说） 13:25
+#EXTINF:-1 tvg-id="“春兰杯”世界围棋锦标赛8强战" tvg-chno="2537" tvg-name="“春兰杯”世界围棋锦标赛8强战" tvg-group="聚合台" group-title="聚合台",“春兰杯”世界围棋锦标赛8强战·中国围棋协会系列赛事 “春兰杯”世界围棋锦标赛8强战 2026第16届“春兰杯”世界围棋锦标赛8强战全场赛事（官方解说） 12:30
+http://192.168.5.35:1905/970233863
+#EXTINF:-1 tvg-id="2026-2027国际雪联自由式滑雪U型场地世界杯" tvg-chno="2538" tvg-name="2026-2027国际雪联自由式滑雪U型场地世界杯" tvg-group="聚合台" group-title="聚合台",滑雪系列赛 2026-2027国际雪联自由式滑雪U型场地世界杯 26/27赛季国际雪联自由式滑雪U型场地世界杯Day1全场赛事（官方解说） 13:25
 http://192.168.5.35:1234/970233043
-#EXTINF:-1 tvg-id="2026-2027国际雪联自由式滑雪U型场地世界杯" tvg-chno="2571" tvg-name="2026-2027国际雪联自由式滑雪U型场地世界杯" tvg-group="聚合台" group-title="聚合台",2026-2027国际雪联自由式滑雪U型场地世界杯·滑雪系列赛 2026-2027国际雪联自由式滑雪U型场地世界杯 26/27赛季国际雪联自由式滑雪U型场地世界杯Day1全场赛事（官方解说） 13:25
+#EXTINF:-1 tvg-id="2026-2027国际雪联自由式滑雪U型场地世界杯" tvg-chno="2538" tvg-name="2026-2027国际雪联自由式滑雪U型场地世界杯" tvg-group="聚合台" group-title="聚合台",2026-2027国际雪联自由式滑雪U型场地世界杯·滑雪系列赛 2026-2027国际雪联自由式滑雪U型场地世界杯 26/27赛季国际雪联自由式滑雪U型场地世界杯Day1全场赛事（官方解说） 13:25
 http://192.168.5.35:1234/970233718
-#EXTINF:-1 tvg-id="2026-2027国际雪联自由式滑雪U型场地世界杯" tvg-chno="2571" tvg-name="2026-2027国际雪联自由式滑雪U型场地世界杯" tvg-group="聚合台" group-title="聚合台",2026-2027国际雪联自由式滑雪U型场地世界杯·滑雪系列赛 2026-2027国际雪联自由式滑雪U型场地世界杯 26/27赛季国际雪联自由式滑雪U型场地世界杯Day1全场赛事（官方解说） 13:25
+#EXTINF:-1 tvg-id="2026-2027国际雪联自由式滑雪U型场地世界杯" tvg-chno="2538" tvg-name="2026-2027国际雪联自由式滑雪U型场地世界杯" tvg-group="聚合台" group-title="聚合台",2026-2027国际雪联自由式滑雪U型场地世界杯·滑雪系列赛 2026-2027国际雪联自由式滑雪U型场地世界杯 26/27赛季国际雪联自由式滑雪U型场地世界杯Day1全场赛事（官方解说） 13:25
 http://192.168.5.35:1234/970220707
-#EXTINF:-1 tvg-id="广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队" tvg-chno="2572" tvg-name="广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队 全场赛事（官方解说） 13:50
+#EXTINF:-1 tvg-id="广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队" tvg-chno="2539" tvg-name="广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队 全场赛事（官方解说） 13:50
 http://192.168.5.35:1234/970233762
-#EXTINF:-1 tvg-id="广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队" tvg-chno="2572" tvg-name="广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队" tvg-group="聚合台" group-title="聚合台",广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队·中国传承足球明星联赛 广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队 全场赛事（官方解说） 13:50
-http://192.168.5.35:1905/970082732
-#EXTINF:-1 tvg-id="广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队" tvg-chno="2572" tvg-name="广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队" tvg-group="聚合台" group-title="聚合台",广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队·中国传承足球明星联赛 广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队 全场赛事（官方解说） 13:50
-http://192.168.5.35:1905/970082748
-#EXTINF:-1 tvg-id="佛山传承足球队VS青岛海浪明星联足球队" tvg-chno="2573" tvg-name="佛山传承足球队VS青岛海浪明星联足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 佛山传承足球队VS青岛海浪明星联足球队 全场赛事（官方解说） 13:50
+#EXTINF:-1 tvg-id="广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队" tvg-chno="2539" tvg-name="广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队" tvg-group="聚合台" group-title="聚合台",广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队·中国传承足球明星联赛 广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队 全场赛事（官方解说） 13:50
+http://192.168.5.35:1905/970233762
+#EXTINF:-1 tvg-id="佛山传承足球队VS青岛海浪明星联足球队" tvg-chno="2540" tvg-name="佛山传承足球队VS青岛海浪明星联足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 佛山传承足球队VS青岛海浪明星联足球队 全场赛事（官方解说） 13:50
 http://192.168.5.35:1234/970233670
-#EXTINF:-1 tvg-id="佛山传承足球队VS青岛海浪明星联足球队" tvg-chno="2573" tvg-name="佛山传承足球队VS青岛海浪明星联足球队" tvg-group="聚合台" group-title="聚合台",佛山传承足球队VS青岛海浪明星联足球队·中国传承足球明星联赛 佛山传承足球队VS青岛海浪明星联足球队 全场赛事（官方解说） 13:50
-http://192.168.5.35:1905/969943890
-#EXTINF:-1 tvg-id="佛山传承足球队VS青岛海浪明星联足球队" tvg-chno="2573" tvg-name="佛山传承足球队VS青岛海浪明星联足球队" tvg-group="聚合台" group-title="聚合台",佛山传承足球队VS青岛海浪明星联足球队·中国传承足球明星联赛 佛山传承足球队VS青岛海浪明星联足球队 全场赛事（官方解说） 13:50
-http://192.168.5.35:1905/969943921
-#EXTINF:-1 tvg-id="精彩回顾：郑钦文 vs 普丁塞娃" tvg-chno="2574" tvg-name="精彩回顾：郑钦文 vs 普丁塞娃" tvg-group="聚合台" group-title="聚合台",美国网球公开赛 精彩回顾：郑钦文 vs 普丁塞娃 【赛事】郑钦文2-1普丁塞娃 15:00
+#EXTINF:-1 tvg-id="佛山传承足球队VS青岛海浪明星联足球队" tvg-chno="2540" tvg-name="佛山传承足球队VS青岛海浪明星联足球队" tvg-group="聚合台" group-title="聚合台",佛山传承足球队VS青岛海浪明星联足球队·中国传承足球明星联赛 佛山传承足球队VS青岛海浪明星联足球队 全场赛事（官方解说） 13:50
+http://192.168.5.35:1905/970233670
+#EXTINF:-1 tvg-id="精彩回顾：郑钦文 vs 普丁塞娃" tvg-chno="2541" tvg-name="精彩回顾：郑钦文 vs 普丁塞娃" tvg-group="聚合台" group-title="聚合台",美国网球公开赛 精彩回顾：郑钦文 vs 普丁塞娃 【赛事】郑钦文2-1普丁塞娃 15:00
 http://192.168.5.35:1234/967244073
-#EXTINF:-1 tvg-id="精彩回顾：郑钦文 vs 普丁塞娃" tvg-chno="2574" tvg-name="精彩回顾：郑钦文 vs 普丁塞娃" tvg-group="聚合台" group-title="聚合台",精彩回顾：郑钦文 vs 普丁塞娃·美国网球公开赛 精彩回顾：郑钦文 vs 普丁塞娃 【赛事】郑钦文2-1普丁塞娃 15:00
-http://192.168.5.35:1905/970050100
-#EXTINF:-1 tvg-id="精彩回顾：郑钦文 vs 普丁塞娃" tvg-chno="2574" tvg-name="精彩回顾：郑钦文 vs 普丁塞娃" tvg-group="聚合台" group-title="聚合台",精彩回顾：郑钦文 vs 普丁塞娃·美国网球公开赛 精彩回顾：郑钦文 vs 普丁塞娃 【赛事】郑钦文2-1普丁塞娃 15:00
-http://192.168.5.35:1905/970202287
-#EXTINF:-1 tvg-id="上海老甲A明星足球队VS深圳传承明星足球队" tvg-chno="2575" tvg-name="上海老甲A明星足球队VS深圳传承明星足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 上海老甲A明星足球队VS深圳传承明星足球队 全场赛事（官方解说） 15:50
+#EXTINF:-1 tvg-id="精彩回顾：郑钦文 vs 普丁塞娃" tvg-chno="2541" tvg-name="精彩回顾：郑钦文 vs 普丁塞娃" tvg-group="聚合台" group-title="聚合台",精彩回顾：郑钦文 vs 普丁塞娃·美国网球公开赛 精彩回顾：郑钦文 vs 普丁塞娃 【赛事】郑钦文2-1普丁塞娃 15:00
+http://192.168.5.35:1905/967244073
+#EXTINF:-1 tvg-id="上海老甲A明星足球队VS深圳传承明星足球队" tvg-chno="2542" tvg-name="上海老甲A明星足球队VS深圳传承明星足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 上海老甲A明星足球队VS深圳传承明星足球队 全场赛事（官方解说） 15:50
 http://192.168.5.35:1234/970236161
-#EXTINF:-1 tvg-id="上海老甲A明星足球队VS深圳传承明星足球队" tvg-chno="2575" tvg-name="上海老甲A明星足球队VS深圳传承明星足球队" tvg-group="聚合台" group-title="聚合台",上海老甲A明星足球队VS深圳传承明星足球队·中国传承足球明星联赛 上海老甲A明星足球队VS深圳传承明星足球队 全场赛事（官方解说） 15:50
-http://192.168.5.35:1905/969943933
-#EXTINF:-1 tvg-id="上海老甲A明星足球队VS深圳传承明星足球队" tvg-chno="2575" tvg-name="上海老甲A明星足球队VS深圳传承明星足球队" tvg-group="聚合台" group-title="聚合台",上海老甲A明星足球队VS深圳传承明星足球队·中国传承足球明星联赛 上海老甲A明星足球队VS深圳传承明星足球队 全场赛事（官方解说） 15:50
-http://192.168.5.35:1905/969943954
-#EXTINF:-1 tvg-id="山东泰山传承足球队VS四川兴元传承明星队" tvg-chno="2576" tvg-name="山东泰山传承足球队VS四川兴元传承明星队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 山东泰山传承足球队VS四川兴元传承明星队 全场赛事 15:50
+#EXTINF:-1 tvg-id="上海老甲A明星足球队VS深圳传承明星足球队" tvg-chno="2542" tvg-name="上海老甲A明星足球队VS深圳传承明星足球队" tvg-group="聚合台" group-title="聚合台",上海老甲A明星足球队VS深圳传承明星足球队·中国传承足球明星联赛 上海老甲A明星足球队VS深圳传承明星足球队 全场赛事（官方解说） 15:50
+http://192.168.5.35:1905/970236161
+#EXTINF:-1 tvg-id="山东泰山传承足球队VS四川兴元传承明星队" tvg-chno="2543" tvg-name="山东泰山传承足球队VS四川兴元传承明星队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 山东泰山传承足球队VS四川兴元传承明星队 全场赛事（官方解说） 15:50
 http://192.168.5.35:1234/970236560
-#EXTINF:-1 tvg-id="山东泰山传承足球队VS四川兴元传承明星队" tvg-chno="2576" tvg-name="山东泰山传承足球队VS四川兴元传承明星队" tvg-group="聚合台" group-title="聚合台",山东泰山传承足球队VS四川兴元传承明星队·中国传承足球明星联赛 山东泰山传承足球队VS四川兴元传承明星队 全场赛事 15:50
-http://192.168.5.35:1905/969944014
-#EXTINF:-1 tvg-id="山东泰山传承足球队VS四川兴元传承明星队" tvg-chno="2576" tvg-name="山东泰山传承足球队VS四川兴元传承明星队" tvg-group="聚合台" group-title="聚合台",山东泰山传承足球队VS四川兴元传承明星队·中国传承足球明星联赛 山东泰山传承足球队VS四川兴元传承明星队 全场赛事 15:50
-http://192.168.5.35:1905/969944039
-#EXTINF:-1 tvg-id="凤凰组合出战！陈雨菲取得开门红" tvg-chno="2577" tvg-name="凤凰组合出战！陈雨菲取得开门红" tvg-group="聚合台" group-title="聚合台",BWF 凤凰组合出战！陈雨菲取得开门红 刘雨辰 高昉洁 鸿昆 16:30
-http://192.168.5.35:1234/970208515
-#EXTINF:-1 tvg-id="凤凰组合出战！陈雨菲取得开门红" tvg-chno="2577" tvg-name="凤凰组合出战！陈雨菲取得开门红" tvg-group="聚合台" group-title="聚合台",凤凰组合出战！陈雨菲取得开门红·BWF 凤凰组合出战！陈雨菲取得开门红 刘雨辰 高昉洁 鸿昆 16:30
-http://192.168.5.35:1234/970208451
-#EXTINF:-1 tvg-id="凤凰组合出战！陈雨菲取得开门红" tvg-chno="2577" tvg-name="凤凰组合出战！陈雨菲取得开门红" tvg-group="聚合台" group-title="聚合台",凤凰组合出战！陈雨菲取得开门红·BWF 凤凰组合出战！陈雨菲取得开门红 刘雨辰 高昉洁 鸿昆 16:30
-http://192.168.5.35:1234/970208535
-#EXTINF:-1 tvg-id="解锁播时任务 赢万份会员+限量周边" tvg-chno="2578" tvg-name="解锁播时任务 赢万份会员+限量周边" tvg-group="聚合台" group-title="聚合台",UFC格斗马拉松 解锁播时任务 赢万份会员+限量周边 格斗马拉松 00:00
-http://192.168.5.35:1234/970023033
-#EXTINF:-1 tvg-id="解锁播时任务 赢万份会员+限量周边" tvg-chno="2578" tvg-name="解锁播时任务 赢万份会员+限量周边" tvg-group="聚合台" group-title="聚合台",解锁播时任务 赢万份会员+限量周边·UFC格斗马拉松 解锁播时任务 赢万份会员+限量周边 格斗马拉松 00:00
-http://192.168.5.35:1905/970023033
-#EXTINF:-1 tvg-id="江苏vs青岛" tvg-chno="2579" tvg-name="江苏vs青岛" tvg-group="聚合台" group-title="聚合台",CBDL 江苏vs青岛 26/27赛季CBDL衡水赛区第6轮全场赛事：江苏vs青岛（赛场原声） 16:50
+#EXTINF:-1 tvg-id="山东泰山传承足球队VS四川兴元传承明星队" tvg-chno="2543" tvg-name="山东泰山传承足球队VS四川兴元传承明星队" tvg-group="聚合台" group-title="聚合台",山东泰山传承足球队VS四川兴元传承明星队·中国传承足球明星联赛 山东泰山传承足球队VS四川兴元传承明星队 全场赛事（官方解说） 15:50
+http://192.168.5.35:1905/970236560
+#EXTINF:-1 tvg-id="梁王拿下德比战！陈雨菲取得开门红" tvg-chno="2544" tvg-name="梁王拿下德比战！陈雨菲取得开门红" tvg-group="聚合台" group-title="聚合台",BWF 梁王拿下德比战！陈雨菲取得开门红 【赛事】陈雨菲2-0辛杜（刘雨辰、高昉洁、鸿昆） 19:00
+http://192.168.5.35:1234/970235717
+#EXTINF:-1 tvg-id="梁王拿下德比战！陈雨菲取得开门红" tvg-chno="2544" tvg-name="梁王拿下德比战！陈雨菲取得开门红" tvg-group="聚合台" group-title="聚合台",梁王拿下德比战！陈雨菲取得开门红·BWF 梁王拿下德比战！陈雨菲取得开门红 【赛事】陈雨菲2-0辛杜（刘雨辰、高昉洁、鸿昆） 19:00
+http://192.168.5.35:1234/970236759
+#EXTINF:-1 tvg-id="梁王拿下德比战！陈雨菲取得开门红" tvg-chno="2544" tvg-name="梁王拿下德比战！陈雨菲取得开门红" tvg-group="聚合台" group-title="聚合台",梁王拿下德比战！陈雨菲取得开门红·BWF 梁王拿下德比战！陈雨菲取得开门红 【赛事】陈雨菲2-0辛杜（刘雨辰、高昉洁、鸿昆） 19:00
+http://192.168.5.35:1234/970237407
+#EXTINF:-1 tvg-id="江苏131-110青岛" tvg-chno="2545" tvg-name="江苏131-110青岛" tvg-group="聚合台" group-title="聚合台",CBDL 江苏131-110青岛 全场赛事（赛场原声） 16:50
 http://192.168.5.35:1234/970236784
-#EXTINF:-1 tvg-id="江苏vs青岛" tvg-chno="2579" tvg-name="江苏vs青岛" tvg-group="聚合台" group-title="聚合台",江苏vs青岛·CBDL 江苏vs青岛 26/27赛季CBDL衡水赛区第6轮全场赛事：江苏vs青岛（赛场原声） 16:50
-http://192.168.5.35:1905/970023268
-#EXTINF:-1 tvg-id="高阳索诺天枪VS东京电击" tvg-chno="2580" tvg-name="高阳索诺天枪VS东京电击" tvg-group="聚合台" group-title="聚合台",东亚超级联赛 高阳索诺天枪VS东京电击 徐秦威 17:50
-http://192.168.5.35:1234/970204670
-#EXTINF:-1 tvg-id="高阳索诺天枪VS东京电击" tvg-chno="2580" tvg-name="高阳索诺天枪VS东京电击" tvg-group="聚合台" group-title="聚合台",高阳索诺天枪VS东京电击·东亚超级联赛 高阳索诺天枪VS东京电击 徐秦威 17:50
-http://192.168.5.35:1234/968075260
-#EXTINF:-1 tvg-id="高阳索诺天枪VS东京电击" tvg-chno="2580" tvg-name="高阳索诺天枪VS东京电击" tvg-group="聚合台" group-title="聚合台",高阳索诺天枪VS东京电击·东亚超级联赛 高阳索诺天枪VS东京电击 徐秦威 17:50
-http://192.168.5.35:1234/968075300
-#EXTINF:-1 tvg-id="莎头3-1晋级四强 张本智和迎战林昀儒" tvg-chno="2581" tvg-name="莎头3-1晋级四强 张本智和迎战林昀儒" tvg-group="聚合台" group-title="聚合台",WTT 莎头3-1晋级四强 张本智和迎战林昀儒 周冠达 侯英超 程靖淇 17:00
-http://192.168.5.35:1234/970119778
-#EXTINF:-1 tvg-id="莎头3-1晋级四强 张本智和迎战林昀儒" tvg-chno="2581" tvg-name="莎头3-1晋级四强 张本智和迎战林昀儒" tvg-group="聚合台" group-title="聚合台",莎头3-1晋级四强 张本智和迎战林昀儒·WTT 莎头3-1晋级四强 张本智和迎战林昀儒 周冠达 侯英超 程靖淇 17:00
-http://192.168.5.35:1234/970119834
-#EXTINF:-1 tvg-id="莎头3-1晋级四强 张本智和迎战林昀儒" tvg-chno="2581" tvg-name="莎头3-1晋级四强 张本智和迎战林昀儒" tvg-group="聚合台" group-title="聚合台",莎头3-1晋级四强 张本智和迎战林昀儒·WTT 莎头3-1晋级四强 张本智和迎战林昀儒 周冠达 侯英超 程靖淇 17:00
-http://192.168.5.35:1234/970119859
-#EXTINF:-1 tvg-id="吉林vs辽宁" tvg-chno="2582" tvg-name="吉林vs辽宁" tvg-group="聚合台" group-title="聚合台",CBDL 吉林vs辽宁 赛场原声 17:50
-http://192.168.5.35:1234/970023181
-#EXTINF:-1 tvg-id="吉林vs辽宁" tvg-chno="2582" tvg-name="吉林vs辽宁" tvg-group="聚合台" group-title="聚合台",吉林vs辽宁·CBDL 吉林vs辽宁 赛场原声 17:50
-http://192.168.5.35:1905/970023181
-#EXTINF:-1 tvg-id="浙证vs浙江" tvg-chno="2583" tvg-name="浙证vs浙江" tvg-group="聚合台" group-title="聚合台",CBDL 浙证vs浙江 赛场原声 17:50
-http://192.168.5.35:1234/970023407
-#EXTINF:-1 tvg-id="浙证vs浙江" tvg-chno="2583" tvg-name="浙证vs浙江" tvg-group="聚合台" group-title="聚合台",浙证vs浙江·CBDL 浙证vs浙江 赛场原声 17:50
-http://192.168.5.35:1905/970023407
-#EXTINF:-1 tvg-id="NBA精彩重播：马刺vs灰熊" tvg-chno="2584" tvg-name="NBA精彩重播：马刺vs灰熊" tvg-group="聚合台" group-title="聚合台",NBA经典赛事 NBA精彩重播：马刺vs灰熊 杨健 丁彦雨航 曾令旭 18:00
-http://192.168.5.35:1234/970230803
-#EXTINF:-1 tvg-id="琉球黄金国王VS阿布拉织匠" tvg-chno="2585" tvg-name="琉球黄金国王VS阿布拉织匠" tvg-group="聚合台" group-title="聚合台",东亚超级联赛 琉球黄金国王VS阿布拉织匠 季孟年 18:20
-http://192.168.5.35:1234/970204653
-#EXTINF:-1 tvg-id="琉球黄金国王VS阿布拉织匠" tvg-chno="2585" tvg-name="琉球黄金国王VS阿布拉织匠" tvg-group="聚合台" group-title="聚合台",琉球黄金国王VS阿布拉织匠·东亚超级联赛 琉球黄金国王VS阿布拉织匠 季孟年 18:20
-http://192.168.5.35:1234/968075331
-#EXTINF:-1 tvg-id="琉球黄金国王VS阿布拉织匠" tvg-chno="2585" tvg-name="琉球黄金国王VS阿布拉织匠" tvg-group="聚合台" group-title="聚合台",琉球黄金国王VS阿布拉织匠·东亚超级联赛 琉球黄金国王VS阿布拉织匠 季孟年 18:20
-http://192.168.5.35:1234/968075342
-#EXTINF:-1 tvg-id="台北富邦勇士VS长崎维尔卡" tvg-chno="2586" tvg-name="台北富邦勇士VS长崎维尔卡" tvg-group="聚合台" group-title="聚合台",东亚超级联赛 台北富邦勇士VS长崎维尔卡 石楷文 18:50
-http://192.168.5.35:1234/970204657
-#EXTINF:-1 tvg-id="台北富邦勇士VS长崎维尔卡" tvg-chno="2586" tvg-name="台北富邦勇士VS长崎维尔卡" tvg-group="聚合台" group-title="聚合台",台北富邦勇士VS长崎维尔卡·东亚超级联赛 台北富邦勇士VS长崎维尔卡 石楷文 18:50
-http://192.168.5.35:1234/968075371
-#EXTINF:-1 tvg-id="台北富邦勇士VS长崎维尔卡" tvg-chno="2586" tvg-name="台北富邦勇士VS长崎维尔卡" tvg-group="聚合台" group-title="聚合台",台北富邦勇士VS长崎维尔卡·东亚超级联赛 台北富邦勇士VS长崎维尔卡 石楷文 18:50
-http://192.168.5.35:1234/968075378
-#EXTINF:-1 tvg-id="北京老男孩足球队VS广州传承明星队" tvg-chno="2587" tvg-name="北京老男孩足球队VS广州传承明星队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 北京老男孩足球队VS广州传承明星队 解说 18:50
-http://192.168.5.35:1234/969943978
-#EXTINF:-1 tvg-id="北京老男孩足球队VS广州传承明星队" tvg-chno="2587" tvg-name="北京老男孩足球队VS广州传承明星队" tvg-group="聚合台" group-title="聚合台",北京老男孩足球队VS广州传承明星队·中国传承足球明星联赛 北京老男孩足球队VS广州传承明星队 解说 18:50
-http://192.168.5.35:1234/969943994
-#EXTINF:-1 tvg-id="北京老男孩足球队VS广州传承明星队" tvg-chno="2587" tvg-name="北京老男孩足球队VS广州传承明星队" tvg-group="聚合台" group-title="聚合台",北京老男孩足球队VS广州传承明星队·中国传承足球明星联赛 北京老男孩足球队VS广州传承明星队 解说 18:50
-http://192.168.5.35:1905/969944014
-#EXTINF:-1 tvg-id="辽宁足球明星队VS湖北思翰传承足球队" tvg-chno="2588" tvg-name="辽宁足球明星队VS湖北思翰传承足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 辽宁足球明星队VS湖北思翰传承足球队 解说 18:50
-http://192.168.5.35:1234/969944042
-#EXTINF:-1 tvg-id="辽宁足球明星队VS湖北思翰传承足球队" tvg-chno="2588" tvg-name="辽宁足球明星队VS湖北思翰传承足球队" tvg-group="聚合台" group-title="聚合台",辽宁足球明星队VS湖北思翰传承足球队·中国传承足球明星联赛 辽宁足球明星队VS湖北思翰传承足球队 解说 18:50
-http://192.168.5.35:1234/969944055
-#EXTINF:-1 tvg-id="山西vs山东" tvg-chno="2589" tvg-name="山西vs山东" tvg-group="聚合台" group-title="聚合台",CBDL 山西vs山东 赛场原声 18:50
-http://192.168.5.35:1234/970023293
-#EXTINF:-1 tvg-id="山西vs山东" tvg-chno="2589" tvg-name="山西vs山东" tvg-group="聚合台" group-title="聚合台",山西vs山东·CBDL 山西vs山东 赛场原声 18:50
-http://192.168.5.35:1905/970023293
-#EXTINF:-1 tvg-id="江苏南钢VS山东赤水河酒" tvg-chno="2590" tvg-name="江苏南钢VS山东赤水河酒" tvg-group="聚合台" group-title="聚合台",WCBA 江苏南钢VS山东赤水河酒 解说 19:20
-http://192.168.5.35:1234/969324266
-#EXTINF:-1 tvg-id="江苏南钢VS山东赤水河酒" tvg-chno="2590" tvg-name="江苏南钢VS山东赤水河酒" tvg-group="聚合台" group-title="聚合台",江苏南钢VS山东赤水河酒·WCBA 江苏南钢VS山东赤水河酒 解说 19:20
-http://192.168.5.35:1234/969324281
-#EXTINF:-1 tvg-id="江苏南钢VS山东赤水河酒" tvg-chno="2590" tvg-name="江苏南钢VS山东赤水河酒" tvg-group="聚合台" group-title="聚合台",江苏南钢VS山东赤水河酒·WCBA 江苏南钢VS山东赤水河酒 解说 19:20
-http://192.168.5.35:1905/969324266
-#EXTINF:-1 tvg-id="四川远达美乐VS山西竹叶青酒" tvg-chno="2591" tvg-name="四川远达美乐VS山西竹叶青酒" tvg-group="聚合台" group-title="聚合台",WCBA 四川远达美乐VS山西竹叶青酒 解说 19:20
-http://192.168.5.35:1234/969324531
-#EXTINF:-1 tvg-id="四川远达美乐VS山西竹叶青酒" tvg-chno="2591" tvg-name="四川远达美乐VS山西竹叶青酒" tvg-group="聚合台" group-title="聚合台",四川远达美乐VS山西竹叶青酒·WCBA 四川远达美乐VS山西竹叶青酒 解说 19:20
-http://192.168.5.35:1234/969324553
-#EXTINF:-1 tvg-id="四川远达美乐VS山西竹叶青酒" tvg-chno="2591" tvg-name="四川远达美乐VS山西竹叶青酒" tvg-group="聚合台" group-title="聚合台",四川远达美乐VS山西竹叶青酒·WCBA 四川远达美乐VS山西竹叶青酒 解说 19:20
-http://192.168.5.35:1905/969324531
-#EXTINF:-1 tvg-id="河南豫光金铅VS大连文体旅" tvg-chno="2592" tvg-name="河南豫光金铅VS大连文体旅" tvg-group="聚合台" group-title="聚合台",WCBA 河南豫光金铅VS大连文体旅 解说 19:20
-http://192.168.5.35:1234/969324307
-#EXTINF:-1 tvg-id="河南豫光金铅VS大连文体旅" tvg-chno="2592" tvg-name="河南豫光金铅VS大连文体旅" tvg-group="聚合台" group-title="聚合台",河南豫光金铅VS大连文体旅·WCBA 河南豫光金铅VS大连文体旅 解说 19:20
-http://192.168.5.35:1234/969324322
-#EXTINF:-1 tvg-id="河南豫光金铅VS大连文体旅" tvg-chno="2592" tvg-name="河南豫光金铅VS大连文体旅" tvg-group="聚合台" group-title="聚合台",河南豫光金铅VS大连文体旅·WCBA 河南豫光金铅VS大连文体旅 解说 19:20
-http://192.168.5.35:1905/969324307
-#EXTINF:-1 tvg-id="浙江稠州金租VS宁波町渥" tvg-chno="2593" tvg-name="浙江稠州金租VS宁波町渥" tvg-group="聚合台" group-title="聚合台",CBA 浙江稠州金租VS宁波町渥 吴博文 19:20
-http://192.168.5.35:1234/970173101
-#EXTINF:-1 tvg-id="浙江稠州金租VS宁波町渥" tvg-chno="2593" tvg-name="浙江稠州金租VS宁波町渥" tvg-group="聚合台" group-title="聚合台",浙江稠州金租VS宁波町渥·CBA 浙江稠州金租VS宁波町渥 吴博文 19:20
-http://192.168.5.35:1234/970173778
-#EXTINF:-1 tvg-id="浙江稠州金租VS宁波町渥" tvg-chno="2593" tvg-name="浙江稠州金租VS宁波町渥" tvg-group="聚合台" group-title="聚合台",浙江稠州金租VS宁波町渥·CBA 浙江稠州金租VS宁波町渥 吴博文 19:20
-http://192.168.5.35:1234/970173582
-#EXTINF:-1 tvg-id="深圳马可波罗VS江苏肯帝亚" tvg-chno="2594" tvg-name="深圳马可波罗VS江苏肯帝亚" tvg-group="聚合台" group-title="聚合台",CBA 深圳马可波罗VS江苏肯帝亚 王冠证 19:20
-http://192.168.5.35:1234/970173193
-#EXTINF:-1 tvg-id="深圳马可波罗VS江苏肯帝亚" tvg-chno="2594" tvg-name="深圳马可波罗VS江苏肯帝亚" tvg-group="聚合台" group-title="聚合台",深圳马可波罗VS江苏肯帝亚·CBA 深圳马可波罗VS江苏肯帝亚 王冠证 19:20
-http://192.168.5.35:1234/970173582
-#EXTINF:-1 tvg-id="深圳马可波罗VS江苏肯帝亚" tvg-chno="2594" tvg-name="深圳马可波罗VS江苏肯帝亚" tvg-group="聚合台" group-title="聚合台",深圳马可波罗VS江苏肯帝亚·CBA 深圳马可波罗VS江苏肯帝亚 王冠证 19:20
-http://192.168.5.35:1234/970173778
-#EXTINF:-1 tvg-id="北京控股VS福建晋江文旅" tvg-chno="2595" tvg-name="北京控股VS福建晋江文旅" tvg-group="聚合台" group-title="聚合台",CBA 北京控股VS福建晋江文旅 蔡凯臣 19:20
-http://192.168.5.35:1234/970173253
-#EXTINF:-1 tvg-id="北京控股VS福建晋江文旅" tvg-chno="2595" tvg-name="北京控股VS福建晋江文旅" tvg-group="聚合台" group-title="聚合台",北京控股VS福建晋江文旅·CBA 北京控股VS福建晋江文旅 蔡凯臣 19:20
-http://192.168.5.35:1234/970173778
-#EXTINF:-1 tvg-id="北京控股VS福建晋江文旅" tvg-chno="2595" tvg-name="北京控股VS福建晋江文旅" tvg-group="聚合台" group-title="聚合台",北京控股VS福建晋江文旅·CBA 北京控股VS福建晋江文旅 蔡凯臣 19:20
-http://192.168.5.35:1234/970173292
-#EXTINF:-1 tvg-id="广州智都集团VS新疆广汇能源" tvg-chno="2596" tvg-name="广州智都集团VS新疆广汇能源" tvg-group="聚合台" group-title="聚合台",CBA 广州智都集团VS新疆广汇能源 连睿 丁彦雨航 周鹏 19:00
-http://192.168.5.35:1234/970173327
-#EXTINF:-1 tvg-id="广州智都集团VS新疆广汇能源" tvg-chno="2596" tvg-name="广州智都集团VS新疆广汇能源" tvg-group="聚合台" group-title="聚合台",广州智都集团VS新疆广汇能源·CBA 广州智都集团VS新疆广汇能源 连睿 丁彦雨航 周鹏 19:00
-http://192.168.5.35:1234/970173778
-#EXTINF:-1 tvg-id="广州智都集团VS新疆广汇能源" tvg-chno="2596" tvg-name="广州智都集团VS新疆广汇能源" tvg-group="聚合台" group-title="聚合台",广州智都集团VS新疆广汇能源·CBA 广州智都集团VS新疆广汇能源 连睿 丁彦雨航 周鹏 19:00
-http://192.168.5.35:1234/970173582
-#EXTINF:-1 tvg-id="青岛崂山啤酒VS南京同曦宙光" tvg-chno="2597" tvg-name="青岛崂山啤酒VS南京同曦宙光" tvg-group="聚合台" group-title="聚合台",CBA 青岛崂山啤酒VS南京同曦宙光 孙博 闫宇峰 19:20
-http://192.168.5.35:1234/970173705
-#EXTINF:-1 tvg-id="青岛崂山啤酒VS南京同曦宙光" tvg-chno="2597" tvg-name="青岛崂山啤酒VS南京同曦宙光" tvg-group="聚合台" group-title="聚合台",青岛崂山啤酒VS南京同曦宙光·CBA 青岛崂山啤酒VS南京同曦宙光 孙博 闫宇峰 19:20
-http://192.168.5.35:1234/970173778
-#EXTINF:-1 tvg-id="青岛崂山啤酒VS南京同曦宙光" tvg-chno="2597" tvg-name="青岛崂山啤酒VS南京同曦宙光" tvg-group="聚合台" group-title="聚合台",青岛崂山啤酒VS南京同曦宙光·CBA 青岛崂山啤酒VS南京同曦宙光 孙博 闫宇峰 19:20
-http://192.168.5.35:1234/970173430
-#EXTINF:-1 tvg-id="上海久事VS山西汾酒" tvg-chno="2598" tvg-name="上海久事VS山西汾酒" tvg-group="聚合台" group-title="聚合台",CBA 上海久事VS山西汾酒 李天宇 于德豪 陈正昊 19:20
-http://192.168.5.35:1234/970173778
-#EXTINF:-1 tvg-id="上海久事VS山西汾酒" tvg-chno="2598" tvg-name="上海久事VS山西汾酒" tvg-group="聚合台" group-title="聚合台",上海久事VS山西汾酒·CBA 上海久事VS山西汾酒 李天宇 于德豪 陈正昊 19:20
-http://192.168.5.35:1234/970173582
-#EXTINF:-1 tvg-id="上海久事VS山西汾酒" tvg-chno="2598" tvg-name="上海久事VS山西汾酒" tvg-group="聚合台" group-title="聚合台",上海久事VS山西汾酒·CBA 上海久事VS山西汾酒 李天宇 于德豪 陈正昊 19:20
-http://192.168.5.35:1234/970173530
-#EXTINF:-1 tvg-id="四川锦城VS广东东阳光" tvg-chno="2599" tvg-name="四川锦城VS广东东阳光" tvg-group="聚合台" group-title="聚合台",CBA 四川锦城VS广东东阳光 吕程 曾令旭 19:15
-http://192.168.5.35:1234/970173582
-#EXTINF:-1 tvg-id="四川锦城VS广东东阳光" tvg-chno="2599" tvg-name="四川锦城VS广东东阳光" tvg-group="聚合台" group-title="聚合台",四川锦城VS广东东阳光·CBA 四川锦城VS广东东阳光 吕程 曾令旭 19:15
-http://192.168.5.35:1234/970173778
-#EXTINF:-1 tvg-id="四川锦城VS广东东阳光" tvg-chno="2599" tvg-name="四川锦城VS广东东阳光" tvg-group="聚合台" group-title="聚合台",四川锦城VS广东东阳光·CBA 四川锦城VS广东东阳光 吕程 曾令旭 19:15
-http://192.168.5.35:1234/970173327
-#EXTINF:-1 tvg-id="北京vs天津" tvg-chno="2600" tvg-name="北京vs天津" tvg-group="聚合台" group-title="聚合台",CBDL 北京vs天津 赛场原声 19:50
-http://192.168.5.35:1234/970023220
-#EXTINF:-1 tvg-id="北京vs天津" tvg-chno="2600" tvg-name="北京vs天津" tvg-group="聚合台" group-title="聚合台",北京vs天津·CBDL 北京vs天津 赛场原声 19:50
-http://192.168.5.35:1905/970023220
-#EXTINF:-1 tvg-id="福建vs宁波" tvg-chno="2601" tvg-name="福建vs宁波" tvg-group="聚合台" group-title="聚合台",CBDL 福建vs宁波 赛场原声 19:50
-http://192.168.5.35:1234/970023423
-#EXTINF:-1 tvg-id="福建vs宁波" tvg-chno="2601" tvg-name="福建vs宁波" tvg-group="聚合台" group-title="聚合台",福建vs宁波·CBDL 福建vs宁波 赛场原声 19:50
-http://192.168.5.35:1905/970023423
-#EXTINF:-1 tvg-id="常冰玉、马克·艾伦、张安达出战" tvg-chno="2602" tvg-name="常冰玉、马克·艾伦、张安达出战" tvg-group="聚合台" group-title="聚合台",斯诺克 常冰玉、马克·艾伦、张安达出战 解说：朱峰立 21:00
-http://192.168.5.35:1234/970197815
-#EXTINF:-1 tvg-id="常冰玉、马克·艾伦、张安达出战" tvg-chno="2602" tvg-name="常冰玉、马克·艾伦、张安达出战" tvg-group="聚合台" group-title="聚合台",常冰玉、马克·艾伦、张安达出战·斯诺克 常冰玉、马克·艾伦、张安达出战 解说：朱峰立 21:00
-http://192.168.5.35:1234/970197781
-#EXTINF:-1 tvg-id="常冰玉、马克·艾伦、张安达出战" tvg-chno="2602" tvg-name="常冰玉、马克·艾伦、张安达出战" tvg-group="聚合台" group-title="聚合台",常冰玉、马克·艾伦、张安达出战·斯诺克 常冰玉、马克·艾伦、张安达出战 解说：朱峰立 21:00
-http://192.168.5.35:1234/970197835
-#EXTINF:-1 tvg-id="《球你别说了》山西队进入争冠行列？" tvg-chno="2603" tvg-name="《球你别说了》山西队进入争冠行列？" tvg-group="聚合台" group-title="聚合台",CBA 《球你别说了》山西队进入争冠行列？ 邵化谦 季孟年 霍楠 21:30
-http://192.168.5.35:1234/970177571
-#EXTINF:-1 tvg-id="阿尔卡达格VS阿布扎比半岛足球俱乐部" tvg-chno="2604" tvg-name="阿尔卡达格VS阿布扎比半岛足球俱乐部" tvg-group="聚合台" group-title="聚合台",亚冠二级 阿尔卡达格VS阿布扎比半岛足球俱乐部 周楚雄 21:30
-http://192.168.5.35:1234/970017357
-#EXTINF:-1 tvg-id="阿尔卡达格VS阿布扎比半岛足球俱乐部" tvg-chno="2604" tvg-name="阿尔卡达格VS阿布扎比半岛足球俱乐部" tvg-group="聚合台" group-title="聚合台",阿尔卡达格VS阿布扎比半岛足球俱乐部·亚冠二级 阿尔卡达格VS阿布扎比半岛足球俱乐部 周楚雄 21:30
-http://192.168.5.35:1234/970017319
-#EXTINF:-1 tvg-id="阿尔卡达格VS阿布扎比半岛足球俱乐部" tvg-chno="2604" tvg-name="阿尔卡达格VS阿布扎比半岛足球俱乐部" tvg-group="聚合台" group-title="聚合台",阿尔卡达格VS阿布扎比半岛足球俱乐部·亚冠二级 阿尔卡达格VS阿布扎比半岛足球俱乐部 周楚雄 21:30
-http://192.168.5.35:1905/970017357
-#EXTINF:-1 tvg-id="戈尔戈哈尔锡尔詹VS穆哈拉格" tvg-chno="2605" tvg-name="戈尔戈哈尔锡尔詹VS穆哈拉格" tvg-group="聚合台" group-title="聚合台",亚冠二级 戈尔戈哈尔锡尔詹VS穆哈拉格 乔迁 21:30
-http://192.168.5.35:1234/970017413
-#EXTINF:-1 tvg-id="戈尔戈哈尔锡尔詹VS穆哈拉格" tvg-chno="2605" tvg-name="戈尔戈哈尔锡尔詹VS穆哈拉格" tvg-group="聚合台" group-title="聚合台",戈尔戈哈尔锡尔詹VS穆哈拉格·亚冠二级 戈尔戈哈尔锡尔詹VS穆哈拉格 乔迁 21:30
-http://192.168.5.35:1234/970017392
-#EXTINF:-1 tvg-id="戈尔戈哈尔锡尔詹VS穆哈拉格" tvg-chno="2605" tvg-name="戈尔戈哈尔锡尔詹VS穆哈拉格" tvg-group="聚合台" group-title="聚合台",戈尔戈哈尔锡尔詹VS穆哈拉格·亚冠二级 戈尔戈哈尔锡尔詹VS穆哈拉格 乔迁 21:30
-http://192.168.5.35:1234/970026136
-#EXTINF:-1 tvg-id="荷兰海伦芬站 1" tvg-chno="2606" tvg-name="荷兰海伦芬站 1" tvg-group="聚合台" group-title="聚合台",速度滑冰世界杯 荷兰海伦芬站 1 解说 22:35
-http://192.168.5.35:1234/970206708
-#EXTINF:-1 tvg-id="荷兰海伦芬站 1" tvg-chno="2606" tvg-name="荷兰海伦芬站 1" tvg-group="聚合台" group-title="聚合台",荷兰海伦芬站 1·速度滑冰世界杯 荷兰海伦芬站 1 解说 22:35
-http://192.168.5.35:1234/970233505
-#EXTINF:-1 tvg-id="荷兰海伦芬站 1" tvg-chno="2606" tvg-name="荷兰海伦芬站 1" tvg-group="聚合台" group-title="聚合台",荷兰海伦芬站 1·速度滑冰世界杯 荷兰海伦芬站 1 解说 22:35
-http://192.168.5.35:1905/970206708
-#EXTINF:-1 tvg-id="赖扬VS布赖代合作" tvg-chno="2607" tvg-name="赖扬VS布赖代合作" tvg-group="聚合台" group-title="聚合台",亚冠二级 赖扬VS布赖代合作 鹿中原 23:45
-http://192.168.5.35:1234/970017585
-#EXTINF:-1 tvg-id="赖扬VS布赖代合作" tvg-chno="2607" tvg-name="赖扬VS布赖代合作" tvg-group="聚合台" group-title="聚合台",赖扬VS布赖代合作·亚冠二级 赖扬VS布赖代合作 鹿中原 23:45
-http://192.168.5.35:1234/970017553
-#EXTINF:-1 tvg-id="赖扬VS布赖代合作" tvg-chno="2607" tvg-name="赖扬VS布赖代合作" tvg-group="聚合台" group-title="聚合台",赖扬VS布赖代合作·亚冠二级 赖扬VS布赖代合作 鹿中原 23:45
-http://192.168.5.35:1905/970017585
-#EXTINF:-1 tvg-id="阿尔纳达VS费萨里体育" tvg-chno="2608" tvg-name="阿尔纳达VS费萨里体育" tvg-group="聚合台" group-title="聚合台",亚冠二级 阿尔纳达VS费萨里体育 洪宇青 23:45
-http://192.168.5.35:1234/970017626
-#EXTINF:-1 tvg-id="阿尔纳达VS费萨里体育" tvg-chno="2608" tvg-name="阿尔纳达VS费萨里体育" tvg-group="聚合台" group-title="聚合台",阿尔纳达VS费萨里体育·亚冠二级 阿尔纳达VS费萨里体育 洪宇青 23:45
-http://192.168.5.35:1234/970017600
-#EXTINF:-1 tvg-id="阿尔纳达VS费萨里体育" tvg-chno="2608" tvg-name="阿尔纳达VS费萨里体育" tvg-group="聚合台" group-title="聚合台",阿尔纳达VS费萨里体育·亚冠二级 阿尔纳达VS费萨里体育 洪宇青 23:45
-http://192.168.5.35:1905/970017626
-#EXTINF:-1 tvg-id="阿布扎比统一VS纳萨夫" tvg-chno="2609" tvg-name="阿布扎比统一VS纳萨夫" tvg-group="聚合台" group-title="聚合台",亚冠二级 阿布扎比统一VS纳萨夫 吴子越 23:45
-http://192.168.5.35:1234/970017497
-#EXTINF:-1 tvg-id="阿布扎比统一VS纳萨夫" tvg-chno="2609" tvg-name="阿布扎比统一VS纳萨夫" tvg-group="聚合台" group-title="聚合台",阿布扎比统一VS纳萨夫·亚冠二级 阿布扎比统一VS纳萨夫 吴子越 23:45
-http://192.168.5.35:1234/970017485
-#EXTINF:-1 tvg-id="阿布扎比统一VS纳萨夫" tvg-chno="2609" tvg-name="阿布扎比统一VS纳萨夫" tvg-group="聚合台" group-title="聚合台",阿布扎比统一VS纳萨夫·亚冠二级 阿布扎比统一VS纳萨夫 吴子越 23:45
-http://192.168.5.35:1234/970026168
-#EXTINF:-1 tvg-id="永恒体育VS科威特竞技" tvg-chno="2610" tvg-name="永恒体育VS科威特竞技" tvg-group="聚合台" group-title="聚合台",亚冠二级 永恒体育VS科威特竞技 刘一臻 23:45
-http://192.168.5.35:1234/970017441
-#EXTINF:-1 tvg-id="永恒体育VS科威特竞技" tvg-chno="2610" tvg-name="永恒体育VS科威特竞技" tvg-group="聚合台" group-title="聚合台",永恒体育VS科威特竞技·亚冠二级 永恒体育VS科威特竞技 刘一臻 23:45
-http://192.168.5.35:1234/970017426
-#EXTINF:-1 tvg-id="永恒体育VS科威特竞技" tvg-chno="2610" tvg-name="永恒体育VS科威特竞技" tvg-group="聚合台" group-title="聚合台",永恒体育VS科威特竞技·亚冠二级 永恒体育VS科威特竞技 刘一臻 23:45
-http://192.168.5.35:1234/970026249
-#EXTINF:-1 tvg-id="巴列卡诺VS毕尔巴鄂竞技" tvg-chno="2611" tvg-name="巴列卡诺VS毕尔巴鄂竞技" tvg-group="聚合台" group-title="聚合台",西甲 巴列卡诺VS毕尔巴鄂竞技 鹿中原 02:45
-http://192.168.5.35:1234/970010820
-#EXTINF:-1 tvg-id="巴列卡诺VS毕尔巴鄂竞技" tvg-chno="2611" tvg-name="巴列卡诺VS毕尔巴鄂竞技" tvg-group="聚合台" group-title="聚合台",巴列卡诺VS毕尔巴鄂竞技·西甲 巴列卡诺VS毕尔巴鄂竞技 鹿中原 02:45
-http://192.168.5.35:1234/970010836
-#EXTINF:-1 tvg-id="巴列卡诺VS毕尔巴鄂竞技" tvg-chno="2611" tvg-name="巴列卡诺VS毕尔巴鄂竞技" tvg-group="聚合台" group-title="聚合台",巴列卡诺VS毕尔巴鄂竞技·西甲 巴列卡诺VS毕尔巴鄂竞技 鹿中原 02:45
-http://192.168.5.35:1234/970051025
-#EXTINF:-1 tvg-id="白雨露VS吴宜泽 肖国栋出战" tvg-chno="2612" tvg-name="白雨露VS吴宜泽 肖国栋出战" tvg-group="聚合台" group-title="聚合台",斯诺克 白雨露VS吴宜泽 肖国栋出战 现场原声 03:00
-http://192.168.5.35:1234/970197890
-#EXTINF:-1 tvg-id="白雨露VS吴宜泽 肖国栋出战" tvg-chno="2612" tvg-name="白雨露VS吴宜泽 肖国栋出战" tvg-group="聚合台" group-title="聚合台",白雨露VS吴宜泽 肖国栋出战·斯诺克 白雨露VS吴宜泽 肖国栋出战 现场原声 03:00
-http://192.168.5.35:1234/970197911
-#EXTINF:-1 tvg-id="白雨露VS吴宜泽 肖国栋出战" tvg-chno="2612" tvg-name="白雨露VS吴宜泽 肖国栋出战" tvg-group="聚合台" group-title="聚合台",白雨露VS吴宜泽 肖国栋出战·斯诺克 白雨露VS吴宜泽 肖国栋出战 现场原声 03:00
-http://192.168.5.35:1234/970197953
-#EXTINF:-1 tvg-id="undefined" tvg-chno="2613" tvg-name="undefined" tvg-group="聚合台" group-title="聚合台",咪咕体育日报 undefined 咪咕体育日报 第267期 08:00
+#EXTINF:-1 tvg-id="江苏131-110青岛" tvg-chno="2545" tvg-name="江苏131-110青岛" tvg-group="聚合台" group-title="聚合台",江苏131-110青岛·CBDL 江苏131-110青岛 全场赛事（赛场原声） 16:50
+http://192.168.5.35:1905/970236784
+#EXTINF:-1 tvg-id="高阳索诺天枪VS东京电击" tvg-chno="2546" tvg-name="高阳索诺天枪VS东京电击" tvg-group="聚合台" group-title="聚合台",东亚超级联赛 高阳索诺天枪VS东京电击 全场赛事（徐秦威） 17:50
+http://192.168.5.35:1234/970238688
+#EXTINF:-1 tvg-id="高阳索诺天枪VS东京电击" tvg-chno="2546" tvg-name="高阳索诺天枪VS东京电击" tvg-group="聚合台" group-title="聚合台",高阳索诺天枪VS东京电击·东亚超级联赛 高阳索诺天枪VS东京电击 全场赛事（徐秦威） 17:50
+http://192.168.5.35:1234/970239872
+#EXTINF:-1 tvg-id="高阳索诺天枪VS东京电击" tvg-chno="2546" tvg-name="高阳索诺天枪VS东京电击" tvg-group="聚合台" group-title="聚合台",高阳索诺天枪VS东京电击·东亚超级联赛 高阳索诺天枪VS东京电击 全场赛事（徐秦威） 17:50
+http://192.168.5.35:1234/970240838
+#EXTINF:-1 tvg-id="莎头3-1晋级四强 张本智和七局取胜" tvg-chno="2547" tvg-name="莎头3-1晋级四强 张本智和七局取胜" tvg-group="聚合台" group-title="聚合台",WTT 莎头3-1晋级四强 张本智和七局取胜 全场赛事（周冠达、侯英超、程靖淇） 18:00
+http://192.168.5.35:1234/970240687
+#EXTINF:-1 tvg-id="莎头3-1晋级四强 张本智和七局取胜" tvg-chno="2547" tvg-name="莎头3-1晋级四强 张本智和七局取胜" tvg-group="聚合台" group-title="聚合台",莎头3-1晋级四强 张本智和七局取胜·WTT 莎头3-1晋级四强 张本智和七局取胜 全场赛事（周冠达、侯英超、程靖淇） 18:00
+http://192.168.5.35:1234/970237342
+#EXTINF:-1 tvg-id="莎头3-1晋级四强 张本智和七局取胜" tvg-chno="2547" tvg-name="莎头3-1晋级四强 张本智和七局取胜" tvg-group="聚合台" group-title="聚合台",莎头3-1晋级四强 张本智和七局取胜·WTT 莎头3-1晋级四强 张本智和七局取胜 全场赛事（周冠达、侯英超、程靖淇） 18:00
+http://192.168.5.35:1234/970240432
+#EXTINF:-1 tvg-id="吉林98-75辽宁" tvg-chno="2548" tvg-name="吉林98-75辽宁" tvg-group="聚合台" group-title="聚合台",CBDL 吉林98-75辽宁 全场赛事（赛场原声） 17:50
+http://192.168.5.35:1234/970238604
+#EXTINF:-1 tvg-id="吉林98-75辽宁" tvg-chno="2548" tvg-name="吉林98-75辽宁" tvg-group="聚合台" group-title="聚合台",吉林98-75辽宁·CBDL 吉林98-75辽宁 全场赛事（赛场原声） 17:50
+http://192.168.5.35:1905/970238604
+#EXTINF:-1 tvg-id="浙证86-73浙江" tvg-chno="2549" tvg-name="浙证86-73浙江" tvg-group="聚合台" group-title="聚合台",CBDL 浙证86-73浙江 全场赛事（赛场原声） 17:50
+http://192.168.5.35:1234/970237662
+#EXTINF:-1 tvg-id="浙证86-73浙江" tvg-chno="2549" tvg-name="浙证86-73浙江" tvg-group="聚合台" group-title="聚合台",浙证86-73浙江·CBDL 浙证86-73浙江 全场赛事（赛场原声） 17:50
+http://192.168.5.35:1905/970237662
+#EXTINF:-1 tvg-id="NBA精彩重播：马刺vs灰熊" tvg-chno="2550" tvg-name="NBA精彩重播：马刺vs灰熊" tvg-group="聚合台" group-title="聚合台",NBA经典赛事 NBA精彩重播：马刺vs灰熊 全场赛事（ 杨健、丁彦雨航、曾令旭、秋童） 18:00
+http://192.168.5.35:1234/970227692
+#EXTINF:-1 tvg-id="NBA精彩重播：马刺vs灰熊" tvg-chno="2550" tvg-name="NBA精彩重播：马刺vs灰熊" tvg-group="聚合台" group-title="聚合台",NBA精彩重播：马刺vs灰熊·NBA经典赛事 NBA精彩重播：马刺vs灰熊 全场赛事（ 杨健、丁彦雨航、曾令旭、秋童） 18:00
+http://192.168.5.35:1905/970227692
+#EXTINF:-1 tvg-id="琉球黄金国王VS阿布拉织匠" tvg-chno="2551" tvg-name="琉球黄金国王VS阿布拉织匠" tvg-group="聚合台" group-title="聚合台",东亚超级联赛 琉球黄金国王VS阿布拉织匠 全场赛事（季孟年） 18:20
+http://192.168.5.35:1234/970241691
+#EXTINF:-1 tvg-id="琉球黄金国王VS阿布拉织匠" tvg-chno="2551" tvg-name="琉球黄金国王VS阿布拉织匠" tvg-group="聚合台" group-title="聚合台",琉球黄金国王VS阿布拉织匠·东亚超级联赛 琉球黄金国王VS阿布拉织匠 全场赛事（季孟年） 18:20
+http://192.168.5.35:1234/970242683
+#EXTINF:-1 tvg-id="琉球黄金国王VS阿布拉织匠" tvg-chno="2551" tvg-name="琉球黄金国王VS阿布拉织匠" tvg-group="聚合台" group-title="聚合台",琉球黄金国王VS阿布拉织匠·东亚超级联赛 琉球黄金国王VS阿布拉织匠 全场赛事（季孟年） 18:20
+http://192.168.5.35:1234/970245336
+#EXTINF:-1 tvg-id="台北富邦勇士VS长崎维尔卡" tvg-chno="2552" tvg-name="台北富邦勇士VS长崎维尔卡" tvg-group="聚合台" group-title="聚合台",东亚超级联赛 台北富邦勇士VS长崎维尔卡 全场赛事（石楷文） 18:50
+http://192.168.5.35:1234/970240918
+#EXTINF:-1 tvg-id="台北富邦勇士VS长崎维尔卡" tvg-chno="2552" tvg-name="台北富邦勇士VS长崎维尔卡" tvg-group="聚合台" group-title="聚合台",台北富邦勇士VS长崎维尔卡·东亚超级联赛 台北富邦勇士VS长崎维尔卡 全场赛事（石楷文） 18:50
+http://192.168.5.35:1234/970242216
+#EXTINF:-1 tvg-id="台北富邦勇士VS长崎维尔卡" tvg-chno="2552" tvg-name="台北富邦勇士VS长崎维尔卡" tvg-group="聚合台" group-title="聚合台",台北富邦勇士VS长崎维尔卡·东亚超级联赛 台北富邦勇士VS长崎维尔卡 全场赛事（石楷文） 18:50
+http://192.168.5.35:1234/970242913
+#EXTINF:-1 tvg-id="北京老男孩足球队VS广州传承明星队" tvg-chno="2553" tvg-name="北京老男孩足球队VS广州传承明星队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 北京老男孩足球队VS广州传承明星队 全场赛事（官方解说） 18:50
+http://192.168.5.35:1234/970240786
+#EXTINF:-1 tvg-id="北京老男孩足球队VS广州传承明星队" tvg-chno="2553" tvg-name="北京老男孩足球队VS广州传承明星队" tvg-group="聚合台" group-title="聚合台",北京老男孩足球队VS广州传承明星队·中国传承足球明星联赛 北京老男孩足球队VS广州传承明星队 全场赛事（官方解说） 18:50
+http://192.168.5.35:1905/970240786
+#EXTINF:-1 tvg-id="辽宁足球明星队VS湖北思翰传承足球队" tvg-chno="2554" tvg-name="辽宁足球明星队VS湖北思翰传承足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 辽宁足球明星队VS湖北思翰传承足球队 全场赛事 18:50
+http://192.168.5.35:1234/970245436
+#EXTINF:-1 tvg-id="辽宁足球明星队VS湖北思翰传承足球队" tvg-chno="2554" tvg-name="辽宁足球明星队VS湖北思翰传承足球队" tvg-group="聚合台" group-title="聚合台",辽宁足球明星队VS湖北思翰传承足球队·中国传承足球明星联赛 辽宁足球明星队VS湖北思翰传承足球队 全场赛事 18:50
+http://192.168.5.35:1905/970245436
+#EXTINF:-1 tvg-id="山西80-96山东" tvg-chno="2555" tvg-name="山西80-96山东" tvg-group="聚合台" group-title="聚合台",CBDL 山西80-96山东 全场赛事（赛场原声） 18:50
+http://192.168.5.35:1234/970239134
+#EXTINF:-1 tvg-id="山西80-96山东" tvg-chno="2555" tvg-name="山西80-96山东" tvg-group="聚合台" group-title="聚合台",山西80-96山东·CBDL 山西80-96山东 全场赛事（赛场原声） 18:50
+http://192.168.5.35:1905/970239134
+#EXTINF:-1 tvg-id="江苏南钢VS山东赤水河酒" tvg-chno="2556" tvg-name="江苏南钢VS山东赤水河酒" tvg-group="聚合台" group-title="聚合台",WCBA 江苏南钢VS山东赤水河酒 全场赛事（官方解说） 19:20
+http://192.168.5.35:1234/970242669
+#EXTINF:-1 tvg-id="江苏南钢VS山东赤水河酒" tvg-chno="2556" tvg-name="江苏南钢VS山东赤水河酒" tvg-group="聚合台" group-title="聚合台",江苏南钢VS山东赤水河酒·WCBA 江苏南钢VS山东赤水河酒 全场赛事（官方解说） 19:20
+http://192.168.5.35:1234/970242705
+#EXTINF:-1 tvg-id="江苏南钢VS山东赤水河酒" tvg-chno="2556" tvg-name="江苏南钢VS山东赤水河酒" tvg-group="聚合台" group-title="聚合台",江苏南钢VS山东赤水河酒·WCBA 江苏南钢VS山东赤水河酒 全场赛事（官方解说） 19:20
+http://192.168.5.35:1905/970242669
+#EXTINF:-1 tvg-id="四川远达美乐VS山西竹叶青酒" tvg-chno="2557" tvg-name="四川远达美乐VS山西竹叶青酒" tvg-group="聚合台" group-title="聚合台",WCBA 四川远达美乐VS山西竹叶青酒 全场赛事（官方解说） 19:20
+http://192.168.5.35:1234/970242557
+#EXTINF:-1 tvg-id="四川远达美乐VS山西竹叶青酒" tvg-chno="2557" tvg-name="四川远达美乐VS山西竹叶青酒" tvg-group="聚合台" group-title="聚合台",四川远达美乐VS山西竹叶青酒·WCBA 四川远达美乐VS山西竹叶青酒 全场赛事（官方解说） 19:20
+http://192.168.5.35:1234/970242245
+#EXTINF:-1 tvg-id="四川远达美乐VS山西竹叶青酒" tvg-chno="2557" tvg-name="四川远达美乐VS山西竹叶青酒" tvg-group="聚合台" group-title="聚合台",四川远达美乐VS山西竹叶青酒·WCBA 四川远达美乐VS山西竹叶青酒 全场赛事（官方解说） 19:20
+http://192.168.5.35:1905/970242557
+#EXTINF:-1 tvg-id="河南豫光金铅VS大连文体旅" tvg-chno="2558" tvg-name="河南豫光金铅VS大连文体旅" tvg-group="聚合台" group-title="聚合台",WCBA 河南豫光金铅VS大连文体旅 全场赛事（官方解说） 19:20
+http://192.168.5.35:1234/970242667
+#EXTINF:-1 tvg-id="河南豫光金铅VS大连文体旅" tvg-chno="2558" tvg-name="河南豫光金铅VS大连文体旅" tvg-group="聚合台" group-title="聚合台",河南豫光金铅VS大连文体旅·WCBA 河南豫光金铅VS大连文体旅 全场赛事（官方解说） 19:20
+http://192.168.5.35:1234/970242239
+#EXTINF:-1 tvg-id="河南豫光金铅VS大连文体旅" tvg-chno="2558" tvg-name="河南豫光金铅VS大连文体旅" tvg-group="聚合台" group-title="聚合台",河南豫光金铅VS大连文体旅·WCBA 河南豫光金铅VS大连文体旅 全场赛事（官方解说） 19:20
+http://192.168.5.35:1905/970242667
+#EXTINF:-1 tvg-id="浙江稠州金租VS宁波町渥" tvg-chno="2559" tvg-name="浙江稠州金租VS宁波町渥" tvg-group="聚合台" group-title="聚合台",CBA 浙江稠州金租VS宁波町渥 全场赛事（吴博文） 19:25
+http://192.168.5.35:1234/970240857
+#EXTINF:-1 tvg-id="浙江稠州金租VS宁波町渥" tvg-chno="2559" tvg-name="浙江稠州金租VS宁波町渥" tvg-group="聚合台" group-title="聚合台",浙江稠州金租VS宁波町渥·CBA 浙江稠州金租VS宁波町渥 全场赛事（吴博文） 19:25
+http://192.168.5.35:1234/970240822
+#EXTINF:-1 tvg-id="浙江稠州金租VS宁波町渥" tvg-chno="2559" tvg-name="浙江稠州金租VS宁波町渥" tvg-group="聚合台" group-title="聚合台",浙江稠州金租VS宁波町渥·CBA 浙江稠州金租VS宁波町渥 全场赛事（吴博文） 19:25
+http://192.168.5.35:1234/970240861
+#EXTINF:-1 tvg-id="深圳马可波罗VS江苏肯帝亚" tvg-chno="2560" tvg-name="深圳马可波罗VS江苏肯帝亚" tvg-group="聚合台" group-title="聚合台",CBA 深圳马可波罗VS江苏肯帝亚 全场赛事（王冠证） 19:25
+http://192.168.5.35:1234/970239963
+#EXTINF:-1 tvg-id="深圳马可波罗VS江苏肯帝亚" tvg-chno="2560" tvg-name="深圳马可波罗VS江苏肯帝亚" tvg-group="聚合台" group-title="聚合台",深圳马可波罗VS江苏肯帝亚·CBA 深圳马可波罗VS江苏肯帝亚 全场赛事（王冠证） 19:25
+http://192.168.5.35:1234/970242209
+#EXTINF:-1 tvg-id="深圳马可波罗VS江苏肯帝亚" tvg-chno="2560" tvg-name="深圳马可波罗VS江苏肯帝亚" tvg-group="聚合台" group-title="聚合台",深圳马可波罗VS江苏肯帝亚·CBA 深圳马可波罗VS江苏肯帝亚 全场赛事（王冠证） 19:25
+http://192.168.5.35:1905/970239963
+#EXTINF:-1 tvg-id="北京控股VS福建晋江文旅" tvg-chno="2561" tvg-name="北京控股VS福建晋江文旅" tvg-group="聚合台" group-title="聚合台",CBA 北京控股VS福建晋江文旅 全场赛事（蔡凯臣） 19:25
+http://192.168.5.35:1234/970240593
+#EXTINF:-1 tvg-id="北京控股VS福建晋江文旅" tvg-chno="2561" tvg-name="北京控股VS福建晋江文旅" tvg-group="聚合台" group-title="聚合台",北京控股VS福建晋江文旅·CBA 北京控股VS福建晋江文旅 全场赛事（蔡凯臣） 19:25
+http://192.168.5.35:1234/970240580
+#EXTINF:-1 tvg-id="北京控股VS福建晋江文旅" tvg-chno="2561" tvg-name="北京控股VS福建晋江文旅" tvg-group="聚合台" group-title="聚合台",北京控股VS福建晋江文旅·CBA 北京控股VS福建晋江文旅 全场赛事（蔡凯臣） 19:25
+http://192.168.5.35:1234/970240680
+#EXTINF:-1 tvg-id="广州智都集团VS新疆广汇能源" tvg-chno="2562" tvg-name="广州智都集团VS新疆广汇能源" tvg-group="聚合台" group-title="聚合台",CBA 广州智都集团VS新疆广汇能源 全场赛事（连睿、丁彦雨航、周鹏） 19:25
+http://192.168.5.35:1234/970240330
+#EXTINF:-1 tvg-id="广州智都集团VS新疆广汇能源" tvg-chno="2562" tvg-name="广州智都集团VS新疆广汇能源" tvg-group="聚合台" group-title="聚合台",广州智都集团VS新疆广汇能源·CBA 广州智都集团VS新疆广汇能源 全场赛事（连睿、丁彦雨航、周鹏） 19:25
+http://192.168.5.35:1234/970240146
+#EXTINF:-1 tvg-id="广州智都集团VS新疆广汇能源" tvg-chno="2562" tvg-name="广州智都集团VS新疆广汇能源" tvg-group="聚合台" group-title="聚合台",广州智都集团VS新疆广汇能源·CBA 广州智都集团VS新疆广汇能源 全场赛事（连睿、丁彦雨航、周鹏） 19:25
+http://192.168.5.35:1234/970240201
+#EXTINF:-1 tvg-id="青岛崂山啤酒VS南京同曦宙光" tvg-chno="2563" tvg-name="青岛崂山啤酒VS南京同曦宙光" tvg-group="聚合台" group-title="聚合台",CBA 青岛崂山啤酒VS南京同曦宙光 全场赛事（孙博、闫宇峰） 19:25
+http://192.168.5.35:1234/970240772
+#EXTINF:-1 tvg-id="青岛崂山啤酒VS南京同曦宙光" tvg-chno="2563" tvg-name="青岛崂山啤酒VS南京同曦宙光" tvg-group="聚合台" group-title="聚合台",青岛崂山啤酒VS南京同曦宙光·CBA 青岛崂山啤酒VS南京同曦宙光 全场赛事（孙博、闫宇峰） 19:25
+http://192.168.5.35:1234/970240449
+#EXTINF:-1 tvg-id="青岛崂山啤酒VS南京同曦宙光" tvg-chno="2563" tvg-name="青岛崂山啤酒VS南京同曦宙光" tvg-group="聚合台" group-title="聚合台",青岛崂山啤酒VS南京同曦宙光·CBA 青岛崂山啤酒VS南京同曦宙光 全场赛事（孙博、闫宇峰） 19:25
+http://192.168.5.35:1234/970240459
+#EXTINF:-1 tvg-id="上海久事VS山西汾酒" tvg-chno="2564" tvg-name="上海久事VS山西汾酒" tvg-group="聚合台" group-title="聚合台",CBA 上海久事VS山西汾酒 全场赛事（李天宇、于德豪、陈正昊） 19:25
+http://192.168.5.35:1234/970240736
+#EXTINF:-1 tvg-id="上海久事VS山西汾酒" tvg-chno="2564" tvg-name="上海久事VS山西汾酒" tvg-group="聚合台" group-title="聚合台",上海久事VS山西汾酒·CBA 上海久事VS山西汾酒 全场赛事（李天宇、于德豪、陈正昊） 19:25
+http://192.168.5.35:1234/970240626
+#EXTINF:-1 tvg-id="上海久事VS山西汾酒" tvg-chno="2564" tvg-name="上海久事VS山西汾酒" tvg-group="聚合台" group-title="聚合台",上海久事VS山西汾酒·CBA 上海久事VS山西汾酒 全场赛事（李天宇、于德豪、陈正昊） 19:25
+http://192.168.5.35:1234/970240654
+#EXTINF:-1 tvg-id="四川锦城VS广东东阳光" tvg-chno="2565" tvg-name="四川锦城VS广东东阳光" tvg-group="聚合台" group-title="聚合台",CBA 四川锦城VS广东东阳光 全场赛事（吕程、曾令旭） 19:25
+http://192.168.5.35:1234/970240351
+#EXTINF:-1 tvg-id="四川锦城VS广东东阳光" tvg-chno="2565" tvg-name="四川锦城VS广东东阳光" tvg-group="聚合台" group-title="聚合台",四川锦城VS广东东阳光·CBA 四川锦城VS广东东阳光 全场赛事（吕程、曾令旭） 19:25
+http://192.168.5.35:1234/970240196
+#EXTINF:-1 tvg-id="四川锦城VS广东东阳光" tvg-chno="2565" tvg-name="四川锦城VS广东东阳光" tvg-group="聚合台" group-title="聚合台",四川锦城VS广东东阳光·CBA 四川锦城VS广东东阳光 全场赛事（吕程、曾令旭） 19:25
+http://192.168.5.35:1234/970240457
+#EXTINF:-1 tvg-id="北京73-99天津" tvg-chno="2566" tvg-name="北京73-99天津" tvg-group="聚合台" group-title="聚合台",CBDL 北京73-99天津 全场赛事（赛场原声） 19:50
+http://192.168.5.35:1234/970241628
+#EXTINF:-1 tvg-id="北京73-99天津" tvg-chno="2566" tvg-name="北京73-99天津" tvg-group="聚合台" group-title="聚合台",北京73-99天津·CBDL 北京73-99天津 全场赛事（赛场原声） 19:50
+http://192.168.5.35:1905/970241628
+#EXTINF:-1 tvg-id="福建105-103宁波" tvg-chno="2567" tvg-name="福建105-103宁波" tvg-group="聚合台" group-title="聚合台",CBDL 福建105-103宁波 全场赛事（赛场原声） 19:50
+http://192.168.5.35:1234/970242860
+#EXTINF:-1 tvg-id="福建105-103宁波" tvg-chno="2567" tvg-name="福建105-103宁波" tvg-group="聚合台" group-title="聚合台",福建105-103宁波·CBDL 福建105-103宁波 全场赛事（赛场原声） 19:50
+http://192.168.5.35:1905/970242860
+#EXTINF:-1 tvg-id="张安达轻松晋级 江俊、常冰玉出局" tvg-chno="2568" tvg-name="张安达轻松晋级 江俊、常冰玉出局" tvg-group="聚合台" group-title="聚合台",斯诺克 张安达轻松晋级 江俊、常冰玉出局 【全场赛事】2026斯诺克单局限时赛day1晚场（朱峰立） 21:00
+http://192.168.5.35:1234/970245043
+#EXTINF:-1 tvg-id="张安达轻松晋级 江俊、常冰玉出局" tvg-chno="2568" tvg-name="张安达轻松晋级 江俊、常冰玉出局" tvg-group="聚合台" group-title="聚合台",张安达轻松晋级 江俊、常冰玉出局·斯诺克 张安达轻松晋级 江俊、常冰玉出局 【全场赛事】2026斯诺克单局限时赛day1晚场（朱峰立） 21:00
+http://192.168.5.35:1234/970245713
+#EXTINF:-1 tvg-id="张安达轻松晋级 江俊、常冰玉出局" tvg-chno="2568" tvg-name="张安达轻松晋级 江俊、常冰玉出局" tvg-group="聚合台" group-title="聚合台",张安达轻松晋级 江俊、常冰玉出局·斯诺克 张安达轻松晋级 江俊、常冰玉出局 【全场赛事】2026斯诺克单局限时赛day1晚场（朱峰立） 21:00
+http://192.168.5.35:1905/970245043
+#EXTINF:-1 tvg-id="阿尔卡达格VS阿布扎比半岛足球俱乐部" tvg-chno="2569" tvg-name="阿尔卡达格VS阿布扎比半岛足球俱乐部" tvg-group="聚合台" group-title="聚合台",亚冠二级 阿尔卡达格VS阿布扎比半岛足球俱乐部 全场赛事（周楚雄） 21:30
+http://192.168.5.35:1234/970242637
+#EXTINF:-1 tvg-id="阿尔卡达格VS阿布扎比半岛足球俱乐部" tvg-chno="2569" tvg-name="阿尔卡达格VS阿布扎比半岛足球俱乐部" tvg-group="聚合台" group-title="聚合台",阿尔卡达格VS阿布扎比半岛足球俱乐部·亚冠二级 阿尔卡达格VS阿布扎比半岛足球俱乐部 全场赛事（周楚雄） 21:30
+http://192.168.5.35:1905/970242637
+#EXTINF:-1 tvg-id="戈尔戈哈尔锡尔詹VS穆哈拉格" tvg-chno="2570" tvg-name="戈尔戈哈尔锡尔詹VS穆哈拉格" tvg-group="聚合台" group-title="聚合台",亚冠二级 戈尔戈哈尔锡尔詹VS穆哈拉格 全场赛事（乔迁） 21:40
+http://192.168.5.35:1234/970242548
+#EXTINF:-1 tvg-id="戈尔戈哈尔锡尔詹VS穆哈拉格" tvg-chno="2570" tvg-name="戈尔戈哈尔锡尔詹VS穆哈拉格" tvg-group="聚合台" group-title="聚合台",戈尔戈哈尔锡尔詹VS穆哈拉格·亚冠二级 戈尔戈哈尔锡尔詹VS穆哈拉格 全场赛事（乔迁） 21:40
+http://192.168.5.35:1905/970242548
+#EXTINF:-1 tvg-id="赖扬VS布赖代合作" tvg-chno="2571" tvg-name="赖扬VS布赖代合作" tvg-group="聚合台" group-title="聚合台",亚冠二级 赖扬VS布赖代合作 全场赛事（鹿中原） 23:45
+http://192.168.5.35:1234/970245822
+#EXTINF:-1 tvg-id="赖扬VS布赖代合作" tvg-chno="2571" tvg-name="赖扬VS布赖代合作" tvg-group="聚合台" group-title="聚合台",赖扬VS布赖代合作·亚冠二级 赖扬VS布赖代合作 全场赛事（鹿中原） 23:45
+http://192.168.5.35:1905/970245822
+#EXTINF:-1 tvg-id="阿尔纳达VS费萨里体育" tvg-chno="2572" tvg-name="阿尔纳达VS费萨里体育" tvg-group="聚合台" group-title="聚合台",亚冠二级 阿尔纳达VS费萨里体育 全场赛事（洪宇青） 23:45
+http://192.168.5.35:1234/970245538
+#EXTINF:-1 tvg-id="阿尔纳达VS费萨里体育" tvg-chno="2572" tvg-name="阿尔纳达VS费萨里体育" tvg-group="聚合台" group-title="聚合台",阿尔纳达VS费萨里体育·亚冠二级 阿尔纳达VS费萨里体育 全场赛事（洪宇青） 23:45
+http://192.168.5.35:1905/970245538
+#EXTINF:-1 tvg-id="阿布扎比统一VS纳萨夫" tvg-chno="2573" tvg-name="阿布扎比统一VS纳萨夫" tvg-group="聚合台" group-title="聚合台",亚冠二级 阿布扎比统一VS纳萨夫 全场赛事（吴子越） 23:55
+http://192.168.5.35:1234/970245568
+#EXTINF:-1 tvg-id="阿布扎比统一VS纳萨夫" tvg-chno="2573" tvg-name="阿布扎比统一VS纳萨夫" tvg-group="聚合台" group-title="聚合台",阿布扎比统一VS纳萨夫·亚冠二级 阿布扎比统一VS纳萨夫 全场赛事（吴子越） 23:55
+http://192.168.5.35:1905/970245568
+#EXTINF:-1 tvg-id="永恒体育VS科威特竞技" tvg-chno="2574" tvg-name="永恒体育VS科威特竞技" tvg-group="聚合台" group-title="聚合台",亚冠二级 永恒体育VS科威特竞技 全场赛事（刘一臻） 23:55
+http://192.168.5.35:1234/970245602
+#EXTINF:-1 tvg-id="永恒体育VS科威特竞技" tvg-chno="2574" tvg-name="永恒体育VS科威特竞技" tvg-group="聚合台" group-title="聚合台",永恒体育VS科威特竞技·亚冠二级 永恒体育VS科威特竞技 全场赛事（刘一臻） 23:55
+http://192.168.5.35:1905/970245602
+#EXTINF:-1 tvg-id="巴列卡诺VS毕尔巴鄂竞技" tvg-chno="2575" tvg-name="巴列卡诺VS毕尔巴鄂竞技" tvg-group="聚合台" group-title="聚合台",西甲 巴列卡诺VS毕尔巴鄂竞技 全场赛事（AI观赛） 02:45
+http://192.168.5.35:1234/970246118
+#EXTINF:-1 tvg-id="巴列卡诺VS毕尔巴鄂竞技" tvg-chno="2575" tvg-name="巴列卡诺VS毕尔巴鄂竞技" tvg-group="聚合台" group-title="聚合台",巴列卡诺VS毕尔巴鄂竞技·西甲 巴列卡诺VS毕尔巴鄂竞技 全场赛事（AI观赛） 02:45
+http://192.168.5.35:1234/970246112
+#EXTINF:-1 tvg-id="巴列卡诺VS毕尔巴鄂竞技" tvg-chno="2575" tvg-name="巴列卡诺VS毕尔巴鄂竞技" tvg-group="聚合台" group-title="聚合台",巴列卡诺VS毕尔巴鄂竞技·西甲 巴列卡诺VS毕尔巴鄂竞技 全场赛事（AI观赛） 02:45
+http://192.168.5.35:1905/970246118
+#EXTINF:-1 tvg-id="白雨露战胜吴宜泽 罗泽涛晋级" tvg-chno="2576" tvg-name="白雨露战胜吴宜泽 罗泽涛晋级" tvg-group="聚合台" group-title="聚合台",斯诺克 白雨露战胜吴宜泽 罗泽涛晋级 2026斯诺克单局限时赛day1凌晨场全场赛事（卢正浩） 03:00
+http://192.168.5.35:1234/970246719
+#EXTINF:-1 tvg-id="白雨露战胜吴宜泽 罗泽涛晋级" tvg-chno="2576" tvg-name="白雨露战胜吴宜泽 罗泽涛晋级" tvg-group="聚合台" group-title="聚合台",白雨露战胜吴宜泽 罗泽涛晋级·斯诺克 白雨露战胜吴宜泽 罗泽涛晋级 2026斯诺克单局限时赛day1凌晨场全场赛事（卢正浩） 03:00
+http://192.168.5.35:1905/970246719
+#EXTINF:-1 tvg-id="undefined" tvg-chno="2577" tvg-name="undefined" tvg-group="聚合台" group-title="聚合台",咪咕体育日报 undefined 咪咕体育日报 第267期 08:00
 http://192.168.5.35:1234/969920618
-#EXTINF:-1 tvg-id="undefined" tvg-chno="2613" tvg-name="undefined" tvg-group="聚合台" group-title="聚合台",undefined·咪咕体育日报 undefined 咪咕体育日报 第267期 08:00
+#EXTINF:-1 tvg-id="undefined" tvg-chno="2577" tvg-name="undefined" tvg-group="聚合台" group-title="聚合台",undefined·咪咕体育日报 undefined 咪咕体育日报 第267期 08:00
+http://192.168.5.35:1234/969920118
+#EXTINF:-1 tvg-id="undefined" tvg-chno="2577" tvg-name="undefined" tvg-group="聚合台" group-title="聚合台",undefined·咪咕体育日报 undefined 咪咕体育日报 第267期 08:00
 http://192.168.5.35:1905/969920618
-#EXTINF:-1 tvg-id="NBA精彩重播：2025年杯赛决赛" tvg-chno="2614" tvg-name="NBA精彩重播：2025年杯赛决赛" tvg-group="聚合台" group-title="聚合台",NBA经典赛事 NBA精彩重播：2025年杯赛决赛 杨健 曾令旭 秋童 09:00
+#EXTINF:-1 tvg-id="荷兰海伦芬站 1" tvg-chno="2578" tvg-name="荷兰海伦芬站 1" tvg-group="聚合台" group-title="聚合台",速度滑冰世界杯 荷兰海伦芬站 1 解说 08:03
+http://192.168.5.35:1234/970233505
+#EXTINF:-1 tvg-id="荷兰海伦芬站 1" tvg-chno="2578" tvg-name="荷兰海伦芬站 1" tvg-group="聚合台" group-title="聚合台",荷兰海伦芬站 1·速度滑冰世界杯 荷兰海伦芬站 1 解说 08:03
+http://192.168.5.35:1905/970233505
+#EXTINF:-1 tvg-id="NBA精彩重播：2025年杯赛决赛" tvg-chno="2579" tvg-name="NBA精彩重播：2025年杯赛决赛" tvg-group="聚合台" group-title="聚合台",NBA经典赛事 NBA精彩重播：2025年杯赛决赛 杨健 曾令旭 秋童 09:00
 http://192.168.5.35:1234/970230946
-#EXTINF:-1 tvg-id="BWF世界巡回赛总决赛第二日" tvg-chno="2615" tvg-name="BWF世界巡回赛总决赛第二日" tvg-group="聚合台" group-title="聚合台",BWF BWF世界巡回赛总决赛第二日 1号场地 09:30
+#EXTINF:-1 tvg-id="NBA精彩重播：2025年杯赛决赛" tvg-chno="2579" tvg-name="NBA精彩重播：2025年杯赛决赛" tvg-group="聚合台" group-title="聚合台",NBA精彩重播：2025年杯赛决赛·NBA经典赛事 NBA精彩重播：2025年杯赛决赛 杨健 曾令旭 秋童 09:00
+http://192.168.5.35:1905/970230946
+#EXTINF:-1 tvg-id="王祉怡PK因达农 丫邦冲击首胜" tvg-chno="2580" tvg-name="王祉怡PK因达农 丫邦冲击首胜" tvg-group="聚合台" group-title="聚合台",BWF 王祉怡PK因达农 丫邦冲击首胜 吴世飞/伊祖丁VS本·莱恩/文迪 09:30
+http://192.168.5.35:1234/970208569
+#EXTINF:-1 tvg-id="王祉怡PK因达农 丫邦冲击首胜" tvg-chno="2580" tvg-name="王祉怡PK因达农 丫邦冲击首胜" tvg-group="聚合台" group-title="聚合台",王祉怡PK因达农 丫邦冲击首胜·BWF 王祉怡PK因达农 丫邦冲击首胜 吴世飞/伊祖丁VS本·莱恩/文迪 09:30
+http://192.168.5.35:1234/970208537
+#EXTINF:-1 tvg-id="王祉怡PK因达农 丫邦冲击首胜" tvg-chno="2580" tvg-name="王祉怡PK因达农 丫邦冲击首胜" tvg-group="聚合台" group-title="聚合台",王祉怡PK因达农 丫邦冲击首胜·BWF 王祉怡PK因达农 丫邦冲击首胜 吴世飞/伊祖丁VS本·莱恩/文迪 09:30
 http://192.168.5.35:1234/970119019
-#EXTINF:-1 tvg-id="BWF世界巡回赛总决赛第二日" tvg-chno="2615" tvg-name="BWF世界巡回赛总决赛第二日" tvg-group="聚合台" group-title="聚合台",BWF世界巡回赛总决赛第二日·BWF BWF世界巡回赛总决赛第二日 1号场地 09:30
-http://192.168.5.35:1234/970119048
-#EXTINF:-1 tvg-id="BWF世界巡回赛总决赛第二日" tvg-chno="2615" tvg-name="BWF世界巡回赛总决赛第二日" tvg-group="聚合台" group-title="聚合台",BWF世界巡回赛总决赛第二日·BWF BWF世界巡回赛总决赛第二日 1号场地 09:30
-http://192.168.5.35:1234/970119081
-#EXTINF:-1 tvg-id="上海老甲A明星足球队VS山东泰山传承足球队" tvg-chno="2616" tvg-name="上海老甲A明星足球队VS山东泰山传承足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 上海老甲A明星足球队VS山东泰山传承足球队 解说 09:50
+#EXTINF:-1 tvg-id="上海老甲A明星足球队VS山东泰山传承足球队" tvg-chno="2581" tvg-name="上海老甲A明星足球队VS山东泰山传承足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 上海老甲A明星足球队VS山东泰山传承足球队 解说 09:50
 http://192.168.5.35:1234/969944077
-#EXTINF:-1 tvg-id="上海老甲A明星足球队VS山东泰山传承足球队" tvg-chno="2616" tvg-name="上海老甲A明星足球队VS山东泰山传承足球队" tvg-group="聚合台" group-title="聚合台",上海老甲A明星足球队VS山东泰山传承足球队·中国传承足球明星联赛 上海老甲A明星足球队VS山东泰山传承足球队 解说 09:50
+#EXTINF:-1 tvg-id="上海老甲A明星足球队VS山东泰山传承足球队" tvg-chno="2581" tvg-name="上海老甲A明星足球队VS山东泰山传承足球队" tvg-group="聚合台" group-title="聚合台",上海老甲A明星足球队VS山东泰山传承足球队·中国传承足球明星联赛 上海老甲A明星足球队VS山东泰山传承足球队 解说 09:50
 http://192.168.5.35:1234/969944091
-#EXTINF:-1 tvg-id="上海老甲A明星足球队VS山东泰山传承足球队" tvg-chno="2616" tvg-name="上海老甲A明星足球队VS山东泰山传承足球队" tvg-group="聚合台" group-title="聚合台",上海老甲A明星足球队VS山东泰山传承足球队·中国传承足球明星联赛 上海老甲A明星足球队VS山东泰山传承足球队 解说 09:50
+#EXTINF:-1 tvg-id="上海老甲A明星足球队VS山东泰山传承足球队" tvg-chno="2581" tvg-name="上海老甲A明星足球队VS山东泰山传承足球队" tvg-group="聚合台" group-title="聚合台",上海老甲A明星足球队VS山东泰山传承足球队·中国传承足球明星联赛 上海老甲A明星足球队VS山东泰山传承足球队 解说 09:50
 http://192.168.5.35:1905/969944077
-#EXTINF:-1 tvg-id="中国上海站 25分钟版" tvg-chno="2617" tvg-name="中国上海站 25分钟版" tvg-group="聚合台" group-title="聚合台",短道速滑世界巡回赛 中国上海站 25分钟版 解说 10:00
+#EXTINF:-1 tvg-id="中国上海站 25分钟版" tvg-chno="2582" tvg-name="中国上海站 25分钟版" tvg-group="聚合台" group-title="聚合台",短道速滑世界巡回赛 中国上海站 25分钟版 解说 10:00
 http://192.168.5.35:1234/970233893
-#EXTINF:-1 tvg-id="蒯曼迎首秀 周启豪对决雨果" tvg-chno="2618" tvg-name="蒯曼迎首秀 周启豪对决雨果" tvg-group="聚合台" group-title="聚合台",WTT 蒯曼迎首秀 周启豪对决雨果 徐晨皓 12:00
+#EXTINF:-1 tvg-id="中国上海站 25分钟版" tvg-chno="2582" tvg-name="中国上海站 25分钟版" tvg-group="聚合台" group-title="聚合台",中国上海站 25分钟版·短道速滑世界巡回赛 中国上海站 25分钟版 解说 10:00
+http://192.168.5.35:1905/970233893
+#EXTINF:-1 tvg-id="蒯曼迎首秀 周启豪对决雨果" tvg-chno="2583" tvg-name="蒯曼迎首秀 周启豪对决雨果" tvg-group="聚合台" group-title="聚合台",WTT 蒯曼迎首秀 周启豪对决雨果 徐晨皓 12:00
 http://192.168.5.35:1234/970119990
-#EXTINF:-1 tvg-id="蒯曼迎首秀 周启豪对决雨果" tvg-chno="2618" tvg-name="蒯曼迎首秀 周启豪对决雨果" tvg-group="聚合台" group-title="聚合台",蒯曼迎首秀 周启豪对决雨果·WTT 蒯曼迎首秀 周启豪对决雨果 徐晨皓 12:00
+#EXTINF:-1 tvg-id="蒯曼迎首秀 周启豪对决雨果" tvg-chno="2583" tvg-name="蒯曼迎首秀 周启豪对决雨果" tvg-group="聚合台" group-title="聚合台",蒯曼迎首秀 周启豪对决雨果·WTT 蒯曼迎首秀 周启豪对决雨果 徐晨皓 12:00
 http://192.168.5.35:1234/970233969
-#EXTINF:-1 tvg-id="蒯曼迎首秀 周启豪对决雨果" tvg-chno="2618" tvg-name="蒯曼迎首秀 周启豪对决雨果" tvg-group="聚合台" group-title="聚合台",蒯曼迎首秀 周启豪对决雨果·WTT 蒯曼迎首秀 周启豪对决雨果 徐晨皓 12:00
+#EXTINF:-1 tvg-id="蒯曼迎首秀 周启豪对决雨果" tvg-chno="2583" tvg-name="蒯曼迎首秀 周启豪对决雨果" tvg-group="聚合台" group-title="聚合台",蒯曼迎首秀 周启豪对决雨果·WTT 蒯曼迎首秀 周启豪对决雨果 徐晨皓 12:00
 http://192.168.5.35:1234/970119880
-#EXTINF:-1 tvg-id="精彩回顾：萨巴伦卡 vs 拉克西莫娃" tvg-chno="2619" tvg-name="精彩回顾：萨巴伦卡 vs 拉克西莫娃" tvg-group="聚合台" group-title="聚合台",美国网球公开赛 精彩回顾：萨巴伦卡 vs 拉克西莫娃 萨巴伦卡vs拉克西莫娃 12:00
+#EXTINF:-1 tvg-id="精彩回顾：萨巴伦卡 vs 拉克西莫娃" tvg-chno="2584" tvg-name="精彩回顾：萨巴伦卡 vs 拉克西莫娃" tvg-group="聚合台" group-title="聚合台",美国网球公开赛 精彩回顾：萨巴伦卡 vs 拉克西莫娃 萨巴伦卡vs拉克西莫娃 12:00
 http://192.168.5.35:1234/970050119
-#EXTINF:-1 tvg-id="精彩回顾：萨巴伦卡 vs 拉克西莫娃" tvg-chno="2619" tvg-name="精彩回顾：萨巴伦卡 vs 拉克西莫娃" tvg-group="聚合台" group-title="聚合台",精彩回顾：萨巴伦卡 vs 拉克西莫娃·美国网球公开赛 精彩回顾：萨巴伦卡 vs 拉克西莫娃 萨巴伦卡vs拉克西莫娃 12:00
+#EXTINF:-1 tvg-id="精彩回顾：萨巴伦卡 vs 拉克西莫娃" tvg-chno="2584" tvg-name="精彩回顾：萨巴伦卡 vs 拉克西莫娃" tvg-group="聚合台" group-title="聚合台",精彩回顾：萨巴伦卡 vs 拉克西莫娃·美国网球公开赛 精彩回顾：萨巴伦卡 vs 拉克西莫娃 萨巴伦卡vs拉克西莫娃 12:00
 http://192.168.5.35:1234/970202313
-#EXTINF:-1 tvg-id="精彩回顾：萨巴伦卡 vs 拉克西莫娃" tvg-chno="2619" tvg-name="精彩回顾：萨巴伦卡 vs 拉克西莫娃" tvg-group="聚合台" group-title="聚合台",精彩回顾：萨巴伦卡 vs 拉克西莫娃·美国网球公开赛 精彩回顾：萨巴伦卡 vs 拉克西莫娃 萨巴伦卡vs拉克西莫娃 12:00
+#EXTINF:-1 tvg-id="精彩回顾：萨巴伦卡 vs 拉克西莫娃" tvg-chno="2584" tvg-name="精彩回顾：萨巴伦卡 vs 拉克西莫娃" tvg-group="聚合台" group-title="聚合台",精彩回顾：萨巴伦卡 vs 拉克西莫娃·美国网球公开赛 精彩回顾：萨巴伦卡 vs 拉克西莫娃 萨巴伦卡vs拉克西莫娃 12:00
 http://192.168.5.35:1905/970050119
-#EXTINF:-1 tvg-id="深圳传承明星足球队VS四川兴元传承明星队" tvg-chno="2620" tvg-name="深圳传承明星足球队VS四川兴元传承明星队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 深圳传承明星足球队VS四川兴元传承明星队 解说 13:50
+#EXTINF:-1 tvg-id="深圳传承明星足球队VS四川兴元传承明星队" tvg-chno="2585" tvg-name="深圳传承明星足球队VS四川兴元传承明星队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 深圳传承明星足球队VS四川兴元传承明星队 解说 13:50
 http://192.168.5.35:1234/969944112
-#EXTINF:-1 tvg-id="深圳传承明星足球队VS四川兴元传承明星队" tvg-chno="2620" tvg-name="深圳传承明星足球队VS四川兴元传承明星队" tvg-group="聚合台" group-title="聚合台",深圳传承明星足球队VS四川兴元传承明星队·中国传承足球明星联赛 深圳传承明星足球队VS四川兴元传承明星队 解说 13:50
+#EXTINF:-1 tvg-id="深圳传承明星足球队VS四川兴元传承明星队" tvg-chno="2585" tvg-name="深圳传承明星足球队VS四川兴元传承明星队" tvg-group="聚合台" group-title="聚合台",深圳传承明星足球队VS四川兴元传承明星队·中国传承足球明星联赛 深圳传承明星足球队VS四川兴元传承明星队 解说 13:50
 http://192.168.5.35:1234/969944127
-#EXTINF:-1 tvg-id="深圳传承明星足球队VS四川兴元传承明星队" tvg-chno="2620" tvg-name="深圳传承明星足球队VS四川兴元传承明星队" tvg-group="聚合台" group-title="聚合台",深圳传承明星足球队VS四川兴元传承明星队·中国传承足球明星联赛 深圳传承明星足球队VS四川兴元传承明星队 解说 13:50
+#EXTINF:-1 tvg-id="深圳传承明星足球队VS四川兴元传承明星队" tvg-chno="2585" tvg-name="深圳传承明星足球队VS四川兴元传承明星队" tvg-group="聚合台" group-title="聚合台",深圳传承明星足球队VS四川兴元传承明星队·中国传承足球明星联赛 深圳传承明星足球队VS四川兴元传承明星队 解说 13:50
 http://192.168.5.35:1905/969944112
-#EXTINF:-1 tvg-id="北京老男孩足球队VS辽宁足球明星队" tvg-chno="2621" tvg-name="北京老男孩足球队VS辽宁足球明星队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 北京老男孩足球队VS辽宁足球明星队 解说 13:50
+#EXTINF:-1 tvg-id="北京老男孩足球队VS辽宁足球明星队" tvg-chno="2586" tvg-name="北京老男孩足球队VS辽宁足球明星队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 北京老男孩足球队VS辽宁足球明星队 解说 13:50
 http://192.168.5.35:1234/969944163
-#EXTINF:-1 tvg-id="北京老男孩足球队VS辽宁足球明星队" tvg-chno="2621" tvg-name="北京老男孩足球队VS辽宁足球明星队" tvg-group="聚合台" group-title="聚合台",北京老男孩足球队VS辽宁足球明星队·中国传承足球明星联赛 北京老男孩足球队VS辽宁足球明星队 解说 13:50
+#EXTINF:-1 tvg-id="北京老男孩足球队VS辽宁足球明星队" tvg-chno="2586" tvg-name="北京老男孩足球队VS辽宁足球明星队" tvg-group="聚合台" group-title="聚合台",北京老男孩足球队VS辽宁足球明星队·中国传承足球明星联赛 北京老男孩足球队VS辽宁足球明星队 解说 13:50
 http://192.168.5.35:1234/969944173
-#EXTINF:-1 tvg-id="北京老男孩足球队VS辽宁足球明星队" tvg-chno="2621" tvg-name="北京老男孩足球队VS辽宁足球明星队" tvg-group="聚合台" group-title="聚合台",北京老男孩足球队VS辽宁足球明星队·中国传承足球明星联赛 北京老男孩足球队VS辽宁足球明星队 解说 13:50
+#EXTINF:-1 tvg-id="北京老男孩足球队VS辽宁足球明星队" tvg-chno="2586" tvg-name="北京老男孩足球队VS辽宁足球明星队" tvg-group="聚合台" group-title="聚合台",北京老男孩足球队VS辽宁足球明星队·中国传承足球明星联赛 北京老男孩足球队VS辽宁足球明星队 解说 13:50
 http://192.168.5.35:1905/969944163
-#EXTINF:-1 tvg-id="中国队两金一铜" tvg-chno="2622" tvg-name="中国队两金一铜" tvg-group="聚合台" group-title="聚合台",国际自盟场地自行车世锦赛 中国队两金一铜 解说 14:50
+#EXTINF:-1 tvg-id="中国队两金一铜" tvg-chno="2587" tvg-name="中国队两金一铜" tvg-group="聚合台" group-title="聚合台",国际自盟场地自行车世锦赛 中国队两金一铜 解说 14:50
 http://192.168.5.35:1234/970234029
-#EXTINF:-1 tvg-id="精彩回顾：吴易昺 vs 阿尔卡拉斯" tvg-chno="2623" tvg-name="精彩回顾：吴易昺 vs 阿尔卡拉斯" tvg-group="聚合台" group-title="聚合台",美国网球公开赛 精彩回顾：吴易昺 vs 阿尔卡拉斯 吴易昺 vs 阿尔卡拉斯 15:00
+#EXTINF:-1 tvg-id="中国队两金一铜" tvg-chno="2587" tvg-name="中国队两金一铜" tvg-group="聚合台" group-title="聚合台",中国队两金一铜·国际自盟场地自行车世锦赛 中国队两金一铜 解说 14:50
+http://192.168.5.35:1905/970234029
+#EXTINF:-1 tvg-id="精彩回顾：吴易昺 vs 阿尔卡拉斯" tvg-chno="2588" tvg-name="精彩回顾：吴易昺 vs 阿尔卡拉斯" tvg-group="聚合台" group-title="聚合台",美国网球公开赛 精彩回顾：吴易昺 vs 阿尔卡拉斯 吴易昺 vs 阿尔卡拉斯 15:00
 http://192.168.5.35:1234/970050136
-#EXTINF:-1 tvg-id="精彩回顾：吴易昺 vs 阿尔卡拉斯" tvg-chno="2623" tvg-name="精彩回顾：吴易昺 vs 阿尔卡拉斯" tvg-group="聚合台" group-title="聚合台",精彩回顾：吴易昺 vs 阿尔卡拉斯·美国网球公开赛 精彩回顾：吴易昺 vs 阿尔卡拉斯 吴易昺 vs 阿尔卡拉斯 15:00
+#EXTINF:-1 tvg-id="精彩回顾：吴易昺 vs 阿尔卡拉斯" tvg-chno="2588" tvg-name="精彩回顾：吴易昺 vs 阿尔卡拉斯" tvg-group="聚合台" group-title="聚合台",精彩回顾：吴易昺 vs 阿尔卡拉斯·美国网球公开赛 精彩回顾：吴易昺 vs 阿尔卡拉斯 吴易昺 vs 阿尔卡拉斯 15:00
 http://192.168.5.35:1234/970202325
-#EXTINF:-1 tvg-id="精彩回顾：吴易昺 vs 阿尔卡拉斯" tvg-chno="2623" tvg-name="精彩回顾：吴易昺 vs 阿尔卡拉斯" tvg-group="聚合台" group-title="聚合台",精彩回顾：吴易昺 vs 阿尔卡拉斯·美国网球公开赛 精彩回顾：吴易昺 vs 阿尔卡拉斯 吴易昺 vs 阿尔卡拉斯 15:00
+#EXTINF:-1 tvg-id="精彩回顾：吴易昺 vs 阿尔卡拉斯" tvg-chno="2588" tvg-name="精彩回顾：吴易昺 vs 阿尔卡拉斯" tvg-group="聚合台" group-title="聚合台",精彩回顾：吴易昺 vs 阿尔卡拉斯·美国网球公开赛 精彩回顾：吴易昺 vs 阿尔卡拉斯 吴易昺 vs 阿尔卡拉斯 15:00
 http://192.168.5.35:1905/970050136
-#EXTINF:-1 tvg-id="荷兰海伦芬站 2" tvg-chno="2624" tvg-name="荷兰海伦芬站 2" tvg-group="聚合台" group-title="聚合台",速度滑冰世界杯 荷兰海伦芬站 2 解说 15:05
+#EXTINF:-1 tvg-id="荷兰海伦芬站 2" tvg-chno="2589" tvg-name="荷兰海伦芬站 2" tvg-group="聚合台" group-title="聚合台",速度滑冰世界杯 荷兰海伦芬站 2 解说 15:05
 http://192.168.5.35:1234/970234096
-#EXTINF:-1 tvg-id="佛山传承足球队VS云南省昆明凤凰橡胶足球队" tvg-chno="2625" tvg-name="佛山传承足球队VS云南省昆明凤凰橡胶足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 佛山传承足球队VS云南省昆明凤凰橡胶足球队 解说 15:50
+#EXTINF:-1 tvg-id="荷兰海伦芬站 2" tvg-chno="2589" tvg-name="荷兰海伦芬站 2" tvg-group="聚合台" group-title="聚合台",荷兰海伦芬站 2·速度滑冰世界杯 荷兰海伦芬站 2 解说 15:05
+http://192.168.5.35:1905/970234096
+#EXTINF:-1 tvg-id="佛山传承足球队VS云南省昆明凤凰橡胶足球队" tvg-chno="2590" tvg-name="佛山传承足球队VS云南省昆明凤凰橡胶足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 佛山传承足球队VS云南省昆明凤凰橡胶足球队 解说 15:50
 http://192.168.5.35:1234/969943770
-#EXTINF:-1 tvg-id="佛山传承足球队VS云南省昆明凤凰橡胶足球队" tvg-chno="2625" tvg-name="佛山传承足球队VS云南省昆明凤凰橡胶足球队" tvg-group="聚合台" group-title="聚合台",佛山传承足球队VS云南省昆明凤凰橡胶足球队·中国传承足球明星联赛 佛山传承足球队VS云南省昆明凤凰橡胶足球队 解说 15:50
+#EXTINF:-1 tvg-id="佛山传承足球队VS云南省昆明凤凰橡胶足球队" tvg-chno="2590" tvg-name="佛山传承足球队VS云南省昆明凤凰橡胶足球队" tvg-group="聚合台" group-title="聚合台",佛山传承足球队VS云南省昆明凤凰橡胶足球队·中国传承足球明星联赛 佛山传承足球队VS云南省昆明凤凰橡胶足球队 解说 15:50
 http://192.168.5.35:1234/969943776
-#EXTINF:-1 tvg-id="佛山传承足球队VS云南省昆明凤凰橡胶足球队" tvg-chno="2625" tvg-name="佛山传承足球队VS云南省昆明凤凰橡胶足球队" tvg-group="聚合台" group-title="聚合台",佛山传承足球队VS云南省昆明凤凰橡胶足球队·中国传承足球明星联赛 佛山传承足球队VS云南省昆明凤凰橡胶足球队 解说 15:50
+#EXTINF:-1 tvg-id="佛山传承足球队VS云南省昆明凤凰橡胶足球队" tvg-chno="2590" tvg-name="佛山传承足球队VS云南省昆明凤凰橡胶足球队" tvg-group="聚合台" group-title="聚合台",佛山传承足球队VS云南省昆明凤凰橡胶足球队·中国传承足球明星联赛 佛山传承足球队VS云南省昆明凤凰橡胶足球队 解说 15:50
 http://192.168.5.35:1905/969943770
-#EXTINF:-1 tvg-id="广州传承明星队VS湖北思翰传承足球队" tvg-chno="2626" tvg-name="广州传承明星队VS湖北思翰传承足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 广州传承明星队VS湖北思翰传承足球队 解说 15:50
+#EXTINF:-1 tvg-id="广州传承明星队VS湖北思翰传承足球队" tvg-chno="2591" tvg-name="广州传承明星队VS湖北思翰传承足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 广州传承明星队VS湖北思翰传承足球队 解说 15:50
 http://192.168.5.35:1234/970083478
-#EXTINF:-1 tvg-id="广州传承明星队VS湖北思翰传承足球队" tvg-chno="2626" tvg-name="广州传承明星队VS湖北思翰传承足球队" tvg-group="聚合台" group-title="聚合台",广州传承明星队VS湖北思翰传承足球队·中国传承足球明星联赛 广州传承明星队VS湖北思翰传承足球队 解说 15:50
+#EXTINF:-1 tvg-id="广州传承明星队VS湖北思翰传承足球队" tvg-chno="2591" tvg-name="广州传承明星队VS湖北思翰传承足球队" tvg-group="聚合台" group-title="聚合台",广州传承明星队VS湖北思翰传承足球队·中国传承足球明星联赛 广州传承明星队VS湖北思翰传承足球队 解说 15:50
 http://192.168.5.35:1234/970083484
-#EXTINF:-1 tvg-id="广州传承明星队VS湖北思翰传承足球队" tvg-chno="2626" tvg-name="广州传承明星队VS湖北思翰传承足球队" tvg-group="聚合台" group-title="聚合台",广州传承明星队VS湖北思翰传承足球队·中国传承足球明星联赛 广州传承明星队VS湖北思翰传承足球队 解说 15:50
+#EXTINF:-1 tvg-id="广州传承明星队VS湖北思翰传承足球队" tvg-chno="2591" tvg-name="广州传承明星队VS湖北思翰传承足球队" tvg-group="聚合台" group-title="聚合台",广州传承明星队VS湖北思翰传承足球队·中国传承足球明星联赛 广州传承明星队VS湖北思翰传承足球队 解说 15:50
 http://192.168.5.35:1905/970083478
-#EXTINF:-1 tvg-id="青岛vs山东" tvg-chno="2627" tvg-name="青岛vs山东" tvg-group="聚合台" group-title="聚合台",CBDL 青岛vs山东 赛场原声 16:50
+#EXTINF:-1 tvg-id="青岛vs山东" tvg-chno="2592" tvg-name="青岛vs山东" tvg-group="聚合台" group-title="聚合台",CBDL 青岛vs山东 赛场原声 16:50
 http://192.168.5.35:1234/970023326
-#EXTINF:-1 tvg-id="青岛vs山东" tvg-chno="2627" tvg-name="青岛vs山东" tvg-group="聚合台" group-title="聚合台",青岛vs山东·CBDL 青岛vs山东 赛场原声 16:50
+#EXTINF:-1 tvg-id="青岛vs山东" tvg-chno="2592" tvg-name="青岛vs山东" tvg-group="聚合台" group-title="聚合台",青岛vs山东·CBDL 青岛vs山东 赛场原声 16:50
 http://192.168.5.35:1905/970023326
-#EXTINF:-1 tvg-id="《篮色狂想》第八期" tvg-chno="2628" tvg-name="《篮色狂想》第八期" tvg-group="聚合台" group-title="聚合台",CBA 《篮色狂想》第八期 篮色狂想 17:30
+#EXTINF:-1 tvg-id="《篮色狂想》第八期" tvg-chno="2593" tvg-name="《篮色狂想》第八期" tvg-group="聚合台" group-title="聚合台",CBA 《篮色狂想》第八期 篮色狂想 17:30
 http://192.168.5.35:1234/970173259
-#EXTINF:-1 tvg-id="《篮色狂想》第八期" tvg-chno="2628" tvg-name="《篮色狂想》第八期" tvg-group="聚合台" group-title="聚合台",《篮色狂想》第八期·CBA 《篮色狂想》第八期 篮色狂想 17:30
+#EXTINF:-1 tvg-id="《篮色狂想》第八期" tvg-chno="2593" tvg-name="《篮色狂想》第八期" tvg-group="聚合台" group-title="聚合台",《篮色狂想》第八期·CBA 《篮色狂想》第八期 篮色狂想 17:30
 http://192.168.5.35:1905/970173259
-#EXTINF:-1 tvg-id="孙颖莎vs陈幸同 莫雷加德对决小布" tvg-chno="2629" tvg-name="孙颖莎vs陈幸同 莫雷加德对决小布" tvg-group="聚合台" group-title="聚合台",WTT 孙颖莎vs陈幸同 莫雷加德对决小布 周冠达 侯英超 程靖淇 17:00
+#EXTINF:-1 tvg-id="孙颖莎vs陈幸同 莫雷加德对决小布" tvg-chno="2594" tvg-name="孙颖莎vs陈幸同 莫雷加德对决小布" tvg-group="聚合台" group-title="聚合台",WTT 孙颖莎vs陈幸同 莫雷加德对决小布 周冠达 侯英超 程靖淇 17:00
 http://192.168.5.35:1234/970120047
-#EXTINF:-1 tvg-id="孙颖莎vs陈幸同 莫雷加德对决小布" tvg-chno="2629" tvg-name="孙颖莎vs陈幸同 莫雷加德对决小布" tvg-group="聚合台" group-title="聚合台",孙颖莎vs陈幸同 莫雷加德对决小布·WTT 孙颖莎vs陈幸同 莫雷加德对决小布 周冠达 侯英超 程靖淇 17:00
+#EXTINF:-1 tvg-id="孙颖莎vs陈幸同 莫雷加德对决小布" tvg-chno="2594" tvg-name="孙颖莎vs陈幸同 莫雷加德对决小布" tvg-group="聚合台" group-title="聚合台",孙颖莎vs陈幸同 莫雷加德对决小布·WTT 孙颖莎vs陈幸同 莫雷加德对决小布 周冠达 侯英超 程靖淇 17:00
 http://192.168.5.35:1234/970233544
-#EXTINF:-1 tvg-id="孙颖莎vs陈幸同 莫雷加德对决小布" tvg-chno="2629" tvg-name="孙颖莎vs陈幸同 莫雷加德对决小布" tvg-group="聚合台" group-title="聚合台",孙颖莎vs陈幸同 莫雷加德对决小布·WTT 孙颖莎vs陈幸同 莫雷加德对决小布 周冠达 侯英超 程靖淇 17:00
+#EXTINF:-1 tvg-id="孙颖莎vs陈幸同 莫雷加德对决小布" tvg-chno="2594" tvg-name="孙颖莎vs陈幸同 莫雷加德对决小布" tvg-group="聚合台" group-title="聚合台",孙颖莎vs陈幸同 莫雷加德对决小布·WTT 孙颖莎vs陈幸同 莫雷加德对决小布 周冠达 侯英超 程靖淇 17:00
 http://192.168.5.35:1234/970120072
-#EXTINF:-1 tvg-id="北控vs吉林" tvg-chno="2630" tvg-name="北控vs吉林" tvg-group="聚合台" group-title="聚合台",CBDL 北控vs吉林 赛场原声 17:50
+#EXTINF:-1 tvg-id="北控vs吉林" tvg-chno="2595" tvg-name="北控vs吉林" tvg-group="聚合台" group-title="聚合台",CBDL 北控vs吉林 赛场原声 17:50
 http://192.168.5.35:1234/970023257
-#EXTINF:-1 tvg-id="北控vs吉林" tvg-chno="2630" tvg-name="北控vs吉林" tvg-group="聚合台" group-title="聚合台",北控vs吉林·CBDL 北控vs吉林 赛场原声 17:50
+#EXTINF:-1 tvg-id="北控vs吉林" tvg-chno="2595" tvg-name="北控vs吉林" tvg-group="聚合台" group-title="聚合台",北控vs吉林·CBDL 北控vs吉林 赛场原声 17:50
 http://192.168.5.35:1905/970023257
-#EXTINF:-1 tvg-id="宁波vs浙江" tvg-chno="2631" tvg-name="宁波vs浙江" tvg-group="聚合台" group-title="聚合台",CBDL 宁波vs浙江 赛场原声 17:50
+#EXTINF:-1 tvg-id="宁波vs浙江" tvg-chno="2596" tvg-name="宁波vs浙江" tvg-group="聚合台" group-title="聚合台",CBDL 宁波vs浙江 赛场原声 17:50
 http://192.168.5.35:1234/970023434
-#EXTINF:-1 tvg-id="宁波vs浙江" tvg-chno="2631" tvg-name="宁波vs浙江" tvg-group="聚合台" group-title="聚合台",宁波vs浙江·CBDL 宁波vs浙江 赛场原声 17:50
+#EXTINF:-1 tvg-id="宁波vs浙江" tvg-chno="2596" tvg-name="宁波vs浙江" tvg-group="聚合台" group-title="聚合台",宁波vs浙江·CBDL 宁波vs浙江 赛场原声 17:50
 http://192.168.5.35:1905/970023434
-#EXTINF:-1 tvg-id="NBA精彩重播：凯尔特人vs马刺" tvg-chno="2632" tvg-name="NBA精彩重播：凯尔特人vs马刺" tvg-group="聚合台" group-title="聚合台",NBA经典赛事 NBA精彩重播：凯尔特人vs马刺 蔡凯臣 季孟年 18:00
+#EXTINF:-1 tvg-id="NBA精彩重播：凯尔特人vs马刺" tvg-chno="2597" tvg-name="NBA精彩重播：凯尔特人vs马刺" tvg-group="聚合台" group-title="聚合台",NBA经典赛事 NBA精彩重播：凯尔特人vs马刺 蔡凯臣 季孟年 18:00
 http://192.168.5.35:1234/970230950
-#EXTINF:-1 tvg-id="青岛海浪明星联足球队VS广西传承明星足球队" tvg-chno="2633" tvg-name="青岛海浪明星联足球队VS广西传承明星足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 青岛海浪明星联足球队VS广西传承明星足球队 解说 18:50
+#EXTINF:-1 tvg-id="NBA精彩重播：凯尔特人vs马刺" tvg-chno="2597" tvg-name="NBA精彩重播：凯尔特人vs马刺" tvg-group="聚合台" group-title="聚合台",NBA精彩重播：凯尔特人vs马刺·NBA经典赛事 NBA精彩重播：凯尔特人vs马刺 蔡凯臣 季孟年 18:00
+http://192.168.5.35:1905/970230950
+#EXTINF:-1 tvg-id="青岛海浪明星联足球队VS广西传承明星足球队" tvg-chno="2598" tvg-name="青岛海浪明星联足球队VS广西传承明星足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 青岛海浪明星联足球队VS广西传承明星足球队 解说 18:50
 http://192.168.5.35:1234/969943791
-#EXTINF:-1 tvg-id="青岛海浪明星联足球队VS广西传承明星足球队" tvg-chno="2633" tvg-name="青岛海浪明星联足球队VS广西传承明星足球队" tvg-group="聚合台" group-title="聚合台",青岛海浪明星联足球队VS广西传承明星足球队·中国传承足球明星联赛 青岛海浪明星联足球队VS广西传承明星足球队 解说 18:50
+#EXTINF:-1 tvg-id="青岛海浪明星联足球队VS广西传承明星足球队" tvg-chno="2598" tvg-name="青岛海浪明星联足球队VS广西传承明星足球队" tvg-group="聚合台" group-title="聚合台",青岛海浪明星联足球队VS广西传承明星足球队·中国传承足球明星联赛 青岛海浪明星联足球队VS广西传承明星足球队 解说 18:50
 http://192.168.5.35:1234/969943812
-#EXTINF:-1 tvg-id="青岛海浪明星联足球队VS广西传承明星足球队" tvg-chno="2633" tvg-name="青岛海浪明星联足球队VS广西传承明星足球队" tvg-group="聚合台" group-title="聚合台",青岛海浪明星联足球队VS广西传承明星足球队·中国传承足球明星联赛 青岛海浪明星联足球队VS广西传承明星足球队 解说 18:50
+#EXTINF:-1 tvg-id="青岛海浪明星联足球队VS广西传承明星足球队" tvg-chno="2598" tvg-name="青岛海浪明星联足球队VS广西传承明星足球队" tvg-group="聚合台" group-title="聚合台",青岛海浪明星联足球队VS广西传承明星足球队·中国传承足球明星联赛 青岛海浪明星联足球队VS广西传承明星足球队 解说 18:50
 http://192.168.5.35:1905/969943791
-#EXTINF:-1 tvg-id="广东嘉瀚科技明星队VS陕西佳鑫伟业足球队" tvg-chno="2634" tvg-name="广东嘉瀚科技明星队VS陕西佳鑫伟业足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 广东嘉瀚科技明星队VS陕西佳鑫伟业足球队 解说 18:50
+#EXTINF:-1 tvg-id="广东嘉瀚科技明星队VS陕西佳鑫伟业足球队" tvg-chno="2599" tvg-name="广东嘉瀚科技明星队VS陕西佳鑫伟业足球队" tvg-group="聚合台" group-title="聚合台",中国传承足球明星联赛 广东嘉瀚科技明星队VS陕西佳鑫伟业足球队 解说 18:50
 http://192.168.5.35:1234/969943532
-#EXTINF:-1 tvg-id="广东嘉瀚科技明星队VS陕西佳鑫伟业足球队" tvg-chno="2634" tvg-name="广东嘉瀚科技明星队VS陕西佳鑫伟业足球队" tvg-group="聚合台" group-title="聚合台",广东嘉瀚科技明星队VS陕西佳鑫伟业足球队·中国传承足球明星联赛 广东嘉瀚科技明星队VS陕西佳鑫伟业足球队 解说 18:50
+#EXTINF:-1 tvg-id="广东嘉瀚科技明星队VS陕西佳鑫伟业足球队" tvg-chno="2599" tvg-name="广东嘉瀚科技明星队VS陕西佳鑫伟业足球队" tvg-group="聚合台" group-title="聚合台",广东嘉瀚科技明星队VS陕西佳鑫伟业足球队·中国传承足球明星联赛 广东嘉瀚科技明星队VS陕西佳鑫伟业足球队 解说 18:50
 http://192.168.5.35:1234/969943580
-#EXTINF:-1 tvg-id="广东嘉瀚科技明星队VS陕西佳鑫伟业足球队" tvg-chno="2634" tvg-name="广东嘉瀚科技明星队VS陕西佳鑫伟业足球队" tvg-group="聚合台" group-title="聚合台",广东嘉瀚科技明星队VS陕西佳鑫伟业足球队·中国传承足球明星联赛 广东嘉瀚科技明星队VS陕西佳鑫伟业足球队 解说 18:50
+#EXTINF:-1 tvg-id="广东嘉瀚科技明星队VS陕西佳鑫伟业足球队" tvg-chno="2599" tvg-name="广东嘉瀚科技明星队VS陕西佳鑫伟业足球队" tvg-group="聚合台" group-title="聚合台",广东嘉瀚科技明星队VS陕西佳鑫伟业足球队·中国传承足球明星联赛 广东嘉瀚科技明星队VS陕西佳鑫伟业足球队 解说 18:50
 http://192.168.5.35:1905/969943532
-#EXTINF:-1 tvg-id="合肥文旅VS石家庄英励" tvg-chno="2635" tvg-name="合肥文旅VS石家庄英励" tvg-group="聚合台" group-title="聚合台",WCBA 合肥文旅VS石家庄英励 解说 19:20
+#EXTINF:-1 tvg-id="合肥文旅VS石家庄英励" tvg-chno="2600" tvg-name="合肥文旅VS石家庄英励" tvg-group="聚合台" group-title="聚合台",WCBA 合肥文旅VS石家庄英励 解说 19:20
 http://192.168.5.35:1234/969324592
-#EXTINF:-1 tvg-id="合肥文旅VS石家庄英励" tvg-chno="2635" tvg-name="合肥文旅VS石家庄英励" tvg-group="聚合台" group-title="聚合台",合肥文旅VS石家庄英励·WCBA 合肥文旅VS石家庄英励 解说 19:20
+#EXTINF:-1 tvg-id="合肥文旅VS石家庄英励" tvg-chno="2600" tvg-name="合肥文旅VS石家庄英励" tvg-group="聚合台" group-title="聚合台",合肥文旅VS石家庄英励·WCBA 合肥文旅VS石家庄英励 解说 19:20
 http://192.168.5.35:1234/969324616
-#EXTINF:-1 tvg-id="合肥文旅VS石家庄英励" tvg-chno="2635" tvg-name="合肥文旅VS石家庄英励" tvg-group="聚合台" group-title="聚合台",合肥文旅VS石家庄英励·WCBA 合肥文旅VS石家庄英励 解说 19:20
+#EXTINF:-1 tvg-id="合肥文旅VS石家庄英励" tvg-chno="2600" tvg-name="合肥文旅VS石家庄英励" tvg-group="聚合台" group-title="聚合台",合肥文旅VS石家庄英励·WCBA 合肥文旅VS石家庄英励 解说 19:20
 http://192.168.5.35:1905/969324592
-#EXTINF:-1 tvg-id="贵州三力VS广西中桂金海" tvg-chno="2636" tvg-name="贵州三力VS广西中桂金海" tvg-group="聚合台" group-title="聚合台",WCBA 贵州三力VS广西中桂金海 赛场原声 19:05
+#EXTINF:-1 tvg-id="贵州三力VS广西中桂金海" tvg-chno="2601" tvg-name="贵州三力VS广西中桂金海" tvg-group="聚合台" group-title="聚合台",WCBA 贵州三力VS广西中桂金海 赛场原声 19:05
 http://192.168.5.35:1234/969324757
-#EXTINF:-1 tvg-id="贵州三力VS广西中桂金海" tvg-chno="2636" tvg-name="贵州三力VS广西中桂金海" tvg-group="聚合台" group-title="聚合台",贵州三力VS广西中桂金海·WCBA 贵州三力VS广西中桂金海 赛场原声 19:05
+#EXTINF:-1 tvg-id="贵州三力VS广西中桂金海" tvg-chno="2601" tvg-name="贵州三力VS广西中桂金海" tvg-group="聚合台" group-title="聚合台",贵州三力VS广西中桂金海·WCBA 贵州三力VS广西中桂金海 赛场原声 19:05
 http://192.168.5.35:1905/969324757
-#EXTINF:-1 tvg-id="厦门银行VS北京首钢" tvg-chno="2637" tvg-name="厦门银行VS北京首钢" tvg-group="聚合台" group-title="聚合台",WCBA 厦门银行VS北京首钢 解说 19:20
+#EXTINF:-1 tvg-id="厦门银行VS北京首钢" tvg-chno="2602" tvg-name="厦门银行VS北京首钢" tvg-group="聚合台" group-title="聚合台",WCBA 厦门银行VS北京首钢 解说 19:20
 http://192.168.5.35:1234/969324791
-#EXTINF:-1 tvg-id="厦门银行VS北京首钢" tvg-chno="2637" tvg-name="厦门银行VS北京首钢" tvg-group="聚合台" group-title="聚合台",厦门银行VS北京首钢·WCBA 厦门银行VS北京首钢 解说 19:20
+#EXTINF:-1 tvg-id="厦门银行VS北京首钢" tvg-chno="2602" tvg-name="厦门银行VS北京首钢" tvg-group="聚合台" group-title="聚合台",厦门银行VS北京首钢·WCBA 厦门银行VS北京首钢 解说 19:20
 http://192.168.5.35:1234/969324795
-#EXTINF:-1 tvg-id="厦门银行VS北京首钢" tvg-chno="2637" tvg-name="厦门银行VS北京首钢" tvg-group="聚合台" group-title="聚合台",厦门银行VS北京首钢·WCBA 厦门银行VS北京首钢 解说 19:20
+#EXTINF:-1 tvg-id="厦门银行VS北京首钢" tvg-chno="2602" tvg-name="厦门银行VS北京首钢" tvg-group="聚合台" group-title="聚合台",厦门银行VS北京首钢·WCBA 厦门银行VS北京首钢 解说 19:20
 http://192.168.5.35:1905/969324791
-#EXTINF:-1 tvg-id="武汉盛帆黄鹤VS上海浦发银行" tvg-chno="2638" tvg-name="武汉盛帆黄鹤VS上海浦发银行" tvg-group="聚合台" group-title="聚合台",WCBA 武汉盛帆黄鹤VS上海浦发银行 解说 19:20
+#EXTINF:-1 tvg-id="武汉盛帆黄鹤VS上海浦发银行" tvg-chno="2603" tvg-name="武汉盛帆黄鹤VS上海浦发银行" tvg-group="聚合台" group-title="聚合台",WCBA 武汉盛帆黄鹤VS上海浦发银行 解说 19:20
 http://192.168.5.35:1234/969324628
-#EXTINF:-1 tvg-id="武汉盛帆黄鹤VS上海浦发银行" tvg-chno="2638" tvg-name="武汉盛帆黄鹤VS上海浦发银行" tvg-group="聚合台" group-title="聚合台",武汉盛帆黄鹤VS上海浦发银行·WCBA 武汉盛帆黄鹤VS上海浦发银行 解说 19:20
+#EXTINF:-1 tvg-id="武汉盛帆黄鹤VS上海浦发银行" tvg-chno="2603" tvg-name="武汉盛帆黄鹤VS上海浦发银行" tvg-group="聚合台" group-title="聚合台",武汉盛帆黄鹤VS上海浦发银行·WCBA 武汉盛帆黄鹤VS上海浦发银行 解说 19:20
 http://192.168.5.35:1234/969324650
-#EXTINF:-1 tvg-id="武汉盛帆黄鹤VS上海浦发银行" tvg-chno="2638" tvg-name="武汉盛帆黄鹤VS上海浦发银行" tvg-group="聚合台" group-title="聚合台",武汉盛帆黄鹤VS上海浦发银行·WCBA 武汉盛帆黄鹤VS上海浦发银行 解说 19:20
+#EXTINF:-1 tvg-id="武汉盛帆黄鹤VS上海浦发银行" tvg-chno="2603" tvg-name="武汉盛帆黄鹤VS上海浦发银行" tvg-group="聚合台" group-title="聚合台",武汉盛帆黄鹤VS上海浦发银行·WCBA 武汉盛帆黄鹤VS上海浦发银行 解说 19:20
 http://192.168.5.35:1905/969324628
-#EXTINF:-1 tvg-id="广东奥普特VS新疆天山" tvg-chno="2639" tvg-name="广东奥普特VS新疆天山" tvg-group="聚合台" group-title="聚合台",WCBA 广东奥普特VS新疆天山 赛场原声 19:20
+#EXTINF:-1 tvg-id="广东奥普特VS新疆天山" tvg-chno="2604" tvg-name="广东奥普特VS新疆天山" tvg-group="聚合台" group-title="聚合台",WCBA 广东奥普特VS新疆天山 赛场原声 19:20
 http://192.168.5.35:1234/969324697
-#EXTINF:-1 tvg-id="广东奥普特VS新疆天山" tvg-chno="2639" tvg-name="广东奥普特VS新疆天山" tvg-group="聚合台" group-title="聚合台",广东奥普特VS新疆天山·WCBA 广东奥普特VS新疆天山 赛场原声 19:20
+#EXTINF:-1 tvg-id="广东奥普特VS新疆天山" tvg-chno="2604" tvg-name="广东奥普特VS新疆天山" tvg-group="聚合台" group-title="聚合台",广东奥普特VS新疆天山·WCBA 广东奥普特VS新疆天山 赛场原声 19:20
 http://192.168.5.35:1905/969324697
-#EXTINF:-1 tvg-id="苍南VS临海" tvg-chno="2640" tvg-name="苍南VS临海" tvg-group="聚合台" group-title="聚合台",浙BA 苍南VS临海 赛场原声 19:30
+#EXTINF:-1 tvg-id="苍南VS临海" tvg-chno="2605" tvg-name="苍南VS临海" tvg-group="聚合台" group-title="聚合台",浙BA 苍南VS临海 赛场原声 19:30
 http://192.168.5.35:1234/970198676
-#EXTINF:-1 tvg-id="苍南VS临海" tvg-chno="2640" tvg-name="苍南VS临海" tvg-group="聚合台" group-title="聚合台",苍南VS临海·浙BA 苍南VS临海 赛场原声 19:30
+#EXTINF:-1 tvg-id="苍南VS临海" tvg-chno="2605" tvg-name="苍南VS临海" tvg-group="聚合台" group-title="聚合台",苍南VS临海·浙BA 苍南VS临海 赛场原声 19:30
 http://192.168.5.35:1905/970198676
-#EXTINF:-1 tvg-id="杭州VS宁波" tvg-chno="2641" tvg-name="杭州VS宁波" tvg-group="聚合台" group-title="聚合台",浙BA 杭州VS宁波 赛场原声 19:30
+#EXTINF:-1 tvg-id="杭州VS宁波" tvg-chno="2606" tvg-name="杭州VS宁波" tvg-group="聚合台" group-title="聚合台",浙BA 杭州VS宁波 赛场原声 19:30
 http://192.168.5.35:1234/970198693
-#EXTINF:-1 tvg-id="杭州VS宁波" tvg-chno="2641" tvg-name="杭州VS宁波" tvg-group="聚合台" group-title="聚合台",杭州VS宁波·浙BA 杭州VS宁波 赛场原声 19:30
+#EXTINF:-1 tvg-id="杭州VS宁波" tvg-chno="2606" tvg-name="杭州VS宁波" tvg-group="聚合台" group-title="聚合台",杭州VS宁波·浙BA 杭州VS宁波 赛场原声 19:30
 http://192.168.5.35:1905/970198693
-#EXTINF:-1 tvg-id="永康VS金华" tvg-chno="2642" tvg-name="永康VS金华" tvg-group="聚合台" group-title="聚合台",浙BA 永康VS金华 赛场原声 19:30
+#EXTINF:-1 tvg-id="永康VS金华" tvg-chno="2607" tvg-name="永康VS金华" tvg-group="聚合台" group-title="聚合台",浙BA 永康VS金华 赛场原声 19:30
 http://192.168.5.35:1234/970198732
-#EXTINF:-1 tvg-id="永康VS金华" tvg-chno="2642" tvg-name="永康VS金华" tvg-group="聚合台" group-title="聚合台",永康VS金华·浙BA 永康VS金华 赛场原声 19:30
+#EXTINF:-1 tvg-id="永康VS金华" tvg-chno="2607" tvg-name="永康VS金华" tvg-group="聚合台" group-title="聚合台",永康VS金华·浙BA 永康VS金华 赛场原声 19:30
 http://192.168.5.35:1905/970198732
-#EXTINF:-1 tvg-id="北京首钢VS长白山恩都里" tvg-chno="2643" tvg-name="北京首钢VS长白山恩都里" tvg-group="聚合台" group-title="聚合台",CBA 北京首钢VS长白山恩都里 孙博 焦健 19:15
+#EXTINF:-1 tvg-id="北京首钢VS长白山恩都里" tvg-chno="2608" tvg-name="北京首钢VS长白山恩都里" tvg-group="聚合台" group-title="聚合台",CBA 北京首钢VS长白山恩都里 孙博 焦健 19:15
 http://192.168.5.35:1234/970173183
-#EXTINF:-1 tvg-id="北京首钢VS长白山恩都里" tvg-chno="2643" tvg-name="北京首钢VS长白山恩都里" tvg-group="聚合台" group-title="聚合台",北京首钢VS长白山恩都里·CBA 北京首钢VS长白山恩都里 孙博 焦健 19:15
+#EXTINF:-1 tvg-id="北京首钢VS长白山恩都里" tvg-chno="2608" tvg-name="北京首钢VS长白山恩都里" tvg-group="聚合台" group-title="聚合台",北京首钢VS长白山恩都里·CBA 北京首钢VS长白山恩都里 孙博 焦健 19:15
 http://192.168.5.35:1234/970173132
-#EXTINF:-1 tvg-id="北京首钢VS长白山恩都里" tvg-chno="2643" tvg-name="北京首钢VS长白山恩都里" tvg-group="聚合台" group-title="聚合台",北京首钢VS长白山恩都里·CBA 北京首钢VS长白山恩都里 孙博 焦健 19:15
+#EXTINF:-1 tvg-id="北京首钢VS长白山恩都里" tvg-chno="2608" tvg-name="北京首钢VS长白山恩都里" tvg-group="聚合台" group-title="聚合台",北京首钢VS长白山恩都里·CBA 北京首钢VS长白山恩都里 孙博 焦健 19:15
 http://192.168.5.35:1234/970173106
-#EXTINF:-1 tvg-id="天津先行者VS辽宁本钢" tvg-chno="2644" tvg-name="天津先行者VS辽宁本钢" tvg-group="聚合台" group-title="聚合台",CBA 天津先行者VS辽宁本钢 杨健 孙悦 霍楠 17:30
+#EXTINF:-1 tvg-id="天津先行者VS辽宁本钢" tvg-chno="2609" tvg-name="天津先行者VS辽宁本钢" tvg-group="聚合台" group-title="聚合台",CBA 天津先行者VS辽宁本钢 杨健 孙悦 霍楠 17:30
 http://192.168.5.35:1234/970173368
-#EXTINF:-1 tvg-id="天津先行者VS辽宁本钢" tvg-chno="2644" tvg-name="天津先行者VS辽宁本钢" tvg-group="聚合台" group-title="聚合台",天津先行者VS辽宁本钢·CBA 天津先行者VS辽宁本钢 杨健 孙悦 霍楠 17:30
+#EXTINF:-1 tvg-id="天津先行者VS辽宁本钢" tvg-chno="2609" tvg-name="天津先行者VS辽宁本钢" tvg-group="聚合台" group-title="聚合台",天津先行者VS辽宁本钢·CBA 天津先行者VS辽宁本钢 杨健 孙悦 霍楠 17:30
 http://192.168.5.35:1234/970173291
-#EXTINF:-1 tvg-id="天津先行者VS辽宁本钢" tvg-chno="2644" tvg-name="天津先行者VS辽宁本钢" tvg-group="聚合台" group-title="聚合台",天津先行者VS辽宁本钢·CBA 天津先行者VS辽宁本钢 杨健 孙悦 霍楠 17:30
+#EXTINF:-1 tvg-id="天津先行者VS辽宁本钢" tvg-chno="2609" tvg-name="天津先行者VS辽宁本钢" tvg-group="聚合台" group-title="聚合台",天津先行者VS辽宁本钢·CBA 天津先行者VS辽宁本钢 杨健 孙悦 霍楠 17:30
 http://192.168.5.35:1234/970173273
-#EXTINF:-1 tvg-id="辽宁vs天津" tvg-chno="2645" tvg-name="辽宁vs天津" tvg-group="聚合台" group-title="聚合台",CBDL 辽宁vs天津 赛场原声 19:50
+#EXTINF:-1 tvg-id="辽宁vs天津" tvg-chno="2610" tvg-name="辽宁vs天津" tvg-group="聚合台" group-title="聚合台",CBDL 辽宁vs天津 赛场原声 19:50
 http://192.168.5.35:1234/970023275
-#EXTINF:-1 tvg-id="辽宁vs天津" tvg-chno="2645" tvg-name="辽宁vs天津" tvg-group="聚合台" group-title="聚合台",辽宁vs天津·CBDL 辽宁vs天津 赛场原声 19:50
+#EXTINF:-1 tvg-id="辽宁vs天津" tvg-chno="2610" tvg-name="辽宁vs天津" tvg-group="聚合台" group-title="聚合台",辽宁vs天津·CBDL 辽宁vs天津 赛场原声 19:50
 http://192.168.5.35:1905/970023275
-#EXTINF:-1 tvg-id="上海vs浙证" tvg-chno="2646" tvg-name="上海vs浙证" tvg-group="聚合台" group-title="聚合台",CBDL 上海vs浙证 赛场原声 19:50
+#EXTINF:-1 tvg-id="上海vs浙证" tvg-chno="2611" tvg-name="上海vs浙证" tvg-group="聚合台" group-title="聚合台",CBDL 上海vs浙证 赛场原声 19:50
 http://192.168.5.35:1234/970023442
-#EXTINF:-1 tvg-id="上海vs浙证" tvg-chno="2646" tvg-name="上海vs浙证" tvg-group="聚合台" group-title="聚合台",上海vs浙证·CBDL 上海vs浙证 赛场原声 19:50
+#EXTINF:-1 tvg-id="上海vs浙证" tvg-chno="2611" tvg-name="上海vs浙证" tvg-group="聚合台" group-title="聚合台",上海vs浙证·CBDL 上海vs浙证 赛场原声 19:50
 http://192.168.5.35:1905/970023442
-#EXTINF:-1 tvg-id="周跃龙、斯佳辉登场" tvg-chno="2647" tvg-name="周跃龙、斯佳辉登场" tvg-group="聚合台" group-title="聚合台",斯诺克 周跃龙、斯佳辉登场 现场原声 21:00
+#EXTINF:-1 tvg-id="周跃龙、斯佳辉登场" tvg-chno="2612" tvg-name="周跃龙、斯佳辉登场" tvg-group="聚合台" group-title="聚合台",斯诺克 周跃龙、斯佳辉登场 现场原声 21:00
 http://192.168.5.35:1234/970197998
-#EXTINF:-1 tvg-id="周跃龙、斯佳辉登场" tvg-chno="2647" tvg-name="周跃龙、斯佳辉登场" tvg-group="聚合台" group-title="聚合台",周跃龙、斯佳辉登场·斯诺克 周跃龙、斯佳辉登场 现场原声 21:00
+#EXTINF:-1 tvg-id="周跃龙、斯佳辉登场" tvg-chno="2612" tvg-name="周跃龙、斯佳辉登场" tvg-group="聚合台" group-title="聚合台",周跃龙、斯佳辉登场·斯诺克 周跃龙、斯佳辉登场 现场原声 21:00
 http://192.168.5.35:1234/970198037
-#EXTINF:-1 tvg-id="周跃龙、斯佳辉登场" tvg-chno="2647" tvg-name="周跃龙、斯佳辉登场" tvg-group="聚合台" group-title="聚合台",周跃龙、斯佳辉登场·斯诺克 周跃龙、斯佳辉登场 现场原声 21:00
+#EXTINF:-1 tvg-id="周跃龙、斯佳辉登场" tvg-chno="2612" tvg-name="周跃龙、斯佳辉登场" tvg-group="聚合台" group-title="聚合台",周跃龙、斯佳辉登场·斯诺克 周跃龙、斯佳辉登场 现场原声 21:00
 http://192.168.5.35:1234/970198077
-#EXTINF:-1 tvg-id="法国VS意大利" tvg-chno="2648" tvg-name="法国VS意大利" tvg-group="聚合台" group-title="聚合台",U17世界杯 法国VS意大利 2026国际足联U17世界杯-半决赛（法国队-意大利队） 22:55
+#EXTINF:-1 tvg-id="法国VS意大利" tvg-chno="2613" tvg-name="法国VS意大利" tvg-group="聚合台" group-title="聚合台",U17世界杯 法国VS意大利 CCTV5+ 22:55
 http://192.168.5.35:1234/970234341
-#EXTINF:-1 tvg-id="纬来体育" tvg-chno="2649" tvg-name="纬来体育" tvg-group="聚合台" group-title="聚合台",纬来体育
+#EXTINF:-1 tvg-id="法国VS意大利" tvg-chno="2613" tvg-name="法国VS意大利" tvg-group="聚合台" group-title="聚合台",法国VS意大利·U17世界杯 法国VS意大利 CCTV5+ 22:55
+http://192.168.5.35:1905/970234341
+#EXTINF:-1 tvg-id="庞俊旭VS威廉姆斯 赵心童登场！" tvg-chno="2614" tvg-name="庞俊旭VS威廉姆斯 赵心童登场！" tvg-group="聚合台" group-title="聚合台",斯诺克 庞俊旭VS威廉姆斯 赵心童登场！ 现场原声 03:00
+http://192.168.5.35:1234/970198113
+#EXTINF:-1 tvg-id="庞俊旭VS威廉姆斯 赵心童登场！" tvg-chno="2614" tvg-name="庞俊旭VS威廉姆斯 赵心童登场！" tvg-group="聚合台" group-title="聚合台",庞俊旭VS威廉姆斯 赵心童登场！·斯诺克 庞俊旭VS威廉姆斯 赵心童登场！ 现场原声 03:00
+http://192.168.5.35:1234/970198141
+#EXTINF:-1 tvg-id="庞俊旭VS威廉姆斯 赵心童登场！" tvg-chno="2614" tvg-name="庞俊旭VS威廉姆斯 赵心童登场！" tvg-group="聚合台" group-title="聚合台",庞俊旭VS威廉姆斯 赵心童登场！·斯诺克 庞俊旭VS威廉姆斯 赵心童登场！ 现场原声 03:00
+http://192.168.5.35:1234/970198163
+#EXTINF:-1 tvg-id="奇才VS步行者" tvg-chno="2615" tvg-name="奇才VS步行者" tvg-group="聚合台" group-title="聚合台",NBA 奇才VS步行者 罗森 07:55
+http://192.168.5.35:1234/970054791
+#EXTINF:-1 tvg-id="奇才VS步行者" tvg-chno="2615" tvg-name="奇才VS步行者" tvg-group="聚合台" group-title="聚合台",奇才VS步行者·NBA 奇才VS步行者 罗森 07:55
+http://192.168.5.35:1234/970054724
+#EXTINF:-1 tvg-id="奇才VS步行者" tvg-chno="2615" tvg-name="奇才VS步行者" tvg-group="聚合台" group-title="聚合台",奇才VS步行者·NBA 奇才VS步行者 罗森 07:55
+http://192.168.5.35:1905/970054791
+#EXTINF:-1 tvg-id="黄蜂VS尼克斯" tvg-chno="2616" tvg-name="黄蜂VS尼克斯" tvg-group="聚合台" group-title="聚合台",NBA 黄蜂VS尼克斯 刘芳宇 07:55
+http://192.168.5.35:1234/970055904
+#EXTINF:-1 tvg-id="黄蜂VS尼克斯" tvg-chno="2616" tvg-name="黄蜂VS尼克斯" tvg-group="聚合台" group-title="聚合台",黄蜂VS尼克斯·NBA 黄蜂VS尼克斯 刘芳宇 07:55
+http://192.168.5.35:1234/970055949
+#EXTINF:-1 tvg-id="黄蜂VS尼克斯" tvg-chno="2616" tvg-name="黄蜂VS尼克斯" tvg-group="聚合台" group-title="聚合台",黄蜂VS尼克斯·NBA 黄蜂VS尼克斯 刘芳宇 07:55
+http://192.168.5.35:1905/970055904
+#EXTINF:-1 tvg-id="魔术VS公牛" tvg-chno="2617" tvg-name="魔术VS公牛" tvg-group="聚合台" group-title="聚合台",NBA 魔术VS公牛 吴博文 07:55
+http://192.168.5.35:1234/970054603
+#EXTINF:-1 tvg-id="魔术VS公牛" tvg-chno="2617" tvg-name="魔术VS公牛" tvg-group="聚合台" group-title="聚合台",魔术VS公牛·NBA 魔术VS公牛 吴博文 07:55
+http://192.168.5.35:1234/970054572
+#EXTINF:-1 tvg-id="魔术VS公牛" tvg-chno="2617" tvg-name="魔术VS公牛" tvg-group="聚合台" group-title="聚合台",魔术VS公牛·NBA 魔术VS公牛 吴博文 07:55
+http://192.168.5.35:1905/970054603
+#EXTINF:-1 tvg-id="76人VS活塞" tvg-chno="2618" tvg-name="76人VS活塞" tvg-group="聚合台" group-title="聚合台",NBA 76人VS活塞 孙博 霍楠 盛哲 07:30
+http://192.168.5.35:1234/970180432
+#EXTINF:-1 tvg-id="76人VS活塞" tvg-chno="2618" tvg-name="76人VS活塞" tvg-group="聚合台" group-title="聚合台",76人VS活塞·NBA 76人VS活塞 孙博 霍楠 盛哲 07:30
+http://192.168.5.35:1234/970196105
+#EXTINF:-1 tvg-id="76人VS活塞" tvg-chno="2618" tvg-name="76人VS活塞" tvg-group="聚合台" group-title="聚合台",76人VS活塞·NBA 76人VS活塞 孙博 霍楠 盛哲 07:30
+http://192.168.5.35:1905/970180432
+#EXTINF:-1 tvg-id="篮网VS鹈鹕" tvg-chno="2619" tvg-name="篮网VS鹈鹕" tvg-group="聚合台" group-title="聚合台",NBA 篮网VS鹈鹕 宋俊潼 08:25
+http://192.168.5.35:1234/970054942
+#EXTINF:-1 tvg-id="篮网VS鹈鹕" tvg-chno="2619" tvg-name="篮网VS鹈鹕" tvg-group="聚合台" group-title="聚合台",篮网VS鹈鹕·NBA 篮网VS鹈鹕 宋俊潼 08:25
+http://192.168.5.35:1234/970054893
+#EXTINF:-1 tvg-id="篮网VS鹈鹕" tvg-chno="2619" tvg-name="篮网VS鹈鹕" tvg-group="聚合台" group-title="聚合台",篮网VS鹈鹕·NBA 篮网VS鹈鹕 宋俊潼 08:25
+http://192.168.5.35:1905/970054942
+#EXTINF:-1 tvg-id="热火VS骑士" tvg-chno="2620" tvg-name="热火VS骑士" tvg-group="聚合台" group-title="聚合台",NBA 热火VS骑士 刘圳展 08:25
+http://192.168.5.35:1234/970180412
+#EXTINF:-1 tvg-id="热火VS骑士" tvg-chno="2620" tvg-name="热火VS骑士" tvg-group="聚合台" group-title="聚合台",热火VS骑士·NBA 热火VS骑士 刘圳展 08:25
+http://192.168.5.35:1234/970055138
+#EXTINF:-1 tvg-id="热火VS骑士" tvg-chno="2620" tvg-name="热火VS骑士" tvg-group="聚合台" group-title="聚合台",热火VS骑士·NBA 热火VS骑士 刘圳展 08:25
+http://192.168.5.35:1905/970180412
+#EXTINF:-1 tvg-id="冠军之翼表演舞公开赛" tvg-chno="2621" tvg-name="冠军之翼表演舞公开赛" tvg-group="聚合台" group-title="聚合台",中国体育舞蹈联合会系列赛 冠军之翼表演舞公开赛 解说 08:55
+http://192.168.5.35:1234/970231480
+#EXTINF:-1 tvg-id="冠军之翼表演舞公开赛" tvg-chno="2621" tvg-name="冠军之翼表演舞公开赛" tvg-group="聚合台" group-title="聚合台",冠军之翼表演舞公开赛·中国体育舞蹈联合会系列赛 冠军之翼表演舞公开赛 解说 08:55
+http://192.168.5.35:1905/970231480
+#EXTINF:-1 tvg-id="雄鹿VS猛龙" tvg-chno="2622" tvg-name="雄鹿VS猛龙" tvg-group="聚合台" group-title="聚合台",NBA 雄鹿VS猛龙 董倡硕 08:55
+http://192.168.5.35:1234/970055460
+#EXTINF:-1 tvg-id="雄鹿VS猛龙" tvg-chno="2622" tvg-name="雄鹿VS猛龙" tvg-group="聚合台" group-title="聚合台",雄鹿VS猛龙·NBA 雄鹿VS猛龙 董倡硕 08:55
+http://192.168.5.35:1234/970055385
+#EXTINF:-1 tvg-id="雄鹿VS猛龙" tvg-chno="2622" tvg-name="雄鹿VS猛龙" tvg-group="聚合台" group-title="聚合台",雄鹿VS猛龙·NBA 雄鹿VS猛龙 董倡硕 08:55
+http://192.168.5.35:1905/970055460
+#EXTINF:-1 tvg-id="独行侠VS开拓者" tvg-chno="2623" tvg-name="独行侠VS开拓者" tvg-group="聚合台" group-title="聚合台",NBA 独行侠VS开拓者 蔡凯臣 季孟年 08:55
+http://192.168.5.35:1234/970196483
+#EXTINF:-1 tvg-id="独行侠VS开拓者" tvg-chno="2623" tvg-name="独行侠VS开拓者" tvg-group="聚合台" group-title="聚合台",独行侠VS开拓者·NBA 独行侠VS开拓者 蔡凯臣 季孟年 08:55
+http://192.168.5.35:1234/970196445
+#EXTINF:-1 tvg-id="独行侠VS开拓者" tvg-chno="2623" tvg-name="独行侠VS开拓者" tvg-group="聚合台" group-title="聚合台",独行侠VS开拓者·NBA 独行侠VS开拓者 蔡凯臣 季孟年 08:55
+http://192.168.5.35:1905/970196483
+#EXTINF:-1 tvg-id="BWF世界巡回赛总决赛第三日" tvg-chno="2624" tvg-name="BWF世界巡回赛总决赛第三日" tvg-group="聚合台" group-title="聚合台",BWF BWF世界巡回赛总决赛第三日 1号场地 09:30
+http://192.168.5.35:1234/970119115
+#EXTINF:-1 tvg-id="BWF世界巡回赛总决赛第三日" tvg-chno="2624" tvg-name="BWF世界巡回赛总决赛第三日" tvg-group="聚合台" group-title="聚合台",BWF世界巡回赛总决赛第三日·BWF BWF世界巡回赛总决赛第三日 1号场地 09:30
+http://192.168.5.35:1234/970119136
+#EXTINF:-1 tvg-id="BWF世界巡回赛总决赛第三日" tvg-chno="2624" tvg-name="BWF世界巡回赛总决赛第三日" tvg-group="聚合台" group-title="聚合台",BWF世界巡回赛总决赛第三日·BWF BWF世界巡回赛总决赛第三日 1号场地 09:30
+http://192.168.5.35:1234/970119154
+#EXTINF:-1 tvg-id="全球华人匹克球锦标赛Day1" tvg-chno="2625" tvg-name="全球华人匹克球锦标赛Day1" tvg-group="聚合台" group-title="聚合台",全球华人匹克球锦标赛 全球华人匹克球锦标赛Day1 清流播出 09:30
+http://192.168.5.35:1234/970196714
+#EXTINF:-1 tvg-id="全球华人匹克球锦标赛Day1" tvg-chno="2625" tvg-name="全球华人匹克球锦标赛Day1" tvg-group="聚合台" group-title="聚合台",全球华人匹克球锦标赛Day1·全球华人匹克球锦标赛 全球华人匹克球锦标赛Day1 清流播出 09:30
+http://192.168.5.35:1905/970196714
+#EXTINF:-1 tvg-id="太阳VS雷霆" tvg-chno="2626" tvg-name="太阳VS雷霆" tvg-group="聚合台" group-title="聚合台",NBA 太阳VS雷霆 王冠证 殷文玉 09:55
+http://192.168.5.35:1234/970055663
+#EXTINF:-1 tvg-id="太阳VS雷霆" tvg-chno="2626" tvg-name="太阳VS雷霆" tvg-group="聚合台" group-title="聚合台",太阳VS雷霆·NBA 太阳VS雷霆 王冠证 殷文玉 09:55
+http://192.168.5.35:1234/970055582
+#EXTINF:-1 tvg-id="太阳VS雷霆" tvg-chno="2626" tvg-name="太阳VS雷霆" tvg-group="聚合台" group-title="聚合台",太阳VS雷霆·NBA 太阳VS雷霆 王冠证 殷文玉 09:55
+http://192.168.5.35:1905/970055663
+#EXTINF:-1 tvg-id="湖人VS爵士" tvg-chno="2627" tvg-name="湖人VS爵士" tvg-group="聚合台" group-title="聚合台",NBA 湖人VS爵士 庄宁宇 于德豪 徐咏 10:30
+http://192.168.5.35:1234/970054641
+#EXTINF:-1 tvg-id="湖人VS爵士" tvg-chno="2627" tvg-name="湖人VS爵士" tvg-group="聚合台" group-title="聚合台",湖人VS爵士·NBA 湖人VS爵士 庄宁宇 于德豪 徐咏 10:30
+http://192.168.5.35:1234/970054680
+#EXTINF:-1 tvg-id="湖人VS爵士" tvg-chno="2627" tvg-name="湖人VS爵士" tvg-group="聚合台" group-title="聚合台",湖人VS爵士·NBA 湖人VS爵士 庄宁宇 于德豪 徐咏 10:30
+http://192.168.5.35:1234/970054719
+#EXTINF:-1 tvg-id="勇士VS掘金" tvg-chno="2628" tvg-name="勇士VS掘金" tvg-group="聚合台" group-title="聚合台",NBA 勇士VS掘金 姜帆 王润陶 闫宇峰 10:30
+http://192.168.5.35:1234/970180418
+#EXTINF:-1 tvg-id="勇士VS掘金" tvg-chno="2628" tvg-name="勇士VS掘金" tvg-group="聚合台" group-title="聚合台",勇士VS掘金·NBA 勇士VS掘金 姜帆 王润陶 闫宇峰 10:30
+http://192.168.5.35:1234/970054526
+#EXTINF:-1 tvg-id="勇士VS掘金" tvg-chno="2628" tvg-name="勇士VS掘金" tvg-group="聚合台" group-title="聚合台",勇士VS掘金·NBA 勇士VS掘金 姜帆 王润陶 闫宇峰 10:30
+http://192.168.5.35:1234/970078645
+#EXTINF:-1 tvg-id="国王VS森林狼" tvg-chno="2629" tvg-name="国王VS森林狼" tvg-group="聚合台" group-title="聚合台",NBA 国王VS森林狼 王凯 10:55
+http://192.168.5.35:1234/970054915
+#EXTINF:-1 tvg-id="国王VS森林狼" tvg-chno="2629" tvg-name="国王VS森林狼" tvg-group="聚合台" group-title="聚合台",国王VS森林狼·NBA 国王VS森林狼 王凯 10:55
+http://192.168.5.35:1234/970054986
+#EXTINF:-1 tvg-id="国王VS森林狼" tvg-chno="2629" tvg-name="国王VS森林狼" tvg-group="聚合台" group-title="聚合台",国王VS森林狼·NBA 国王VS森林狼 王凯 10:55
+http://192.168.5.35:1905/970054915
+#EXTINF:-1 tvg-id="快船VS火箭" tvg-chno="2630" tvg-name="快船VS火箭" tvg-group="聚合台" group-title="聚合台",NBA 快船VS火箭 连睿 马健 周鹏 11:00
+http://192.168.5.35:1234/970055104
+#EXTINF:-1 tvg-id="快船VS火箭" tvg-chno="2630" tvg-name="快船VS火箭" tvg-group="聚合台" group-title="聚合台",快船VS火箭·NBA 快船VS火箭 连睿 马健 周鹏 11:00
+http://192.168.5.35:1234/970055122
+#EXTINF:-1 tvg-id="快船VS火箭" tvg-chno="2630" tvg-name="快船VS火箭" tvg-group="聚合台" group-title="聚合台",快船VS火箭·NBA 快船VS火箭 连睿 马健 周鹏 11:00
+http://192.168.5.35:1905/970055104
+#EXTINF:-1 tvg-id="王曼昱PK早田希娜 王楚钦/孙颖莎冲决赛" tvg-chno="2631" tvg-name="王曼昱PK早田希娜 王楚钦/孙颖莎冲决赛" tvg-group="聚合台" group-title="聚合台",WTT 王曼昱PK早田希娜 王楚钦/孙颖莎冲决赛 徐晨皓 12:00
+http://192.168.5.35:1234/970120182
+#EXTINF:-1 tvg-id="王曼昱PK早田希娜 王楚钦/孙颖莎冲决赛" tvg-chno="2631" tvg-name="王曼昱PK早田希娜 王楚钦/孙颖莎冲决赛" tvg-group="聚合台" group-title="聚合台",王曼昱PK早田希娜 王楚钦/孙颖莎冲决赛·WTT 王曼昱PK早田希娜 王楚钦/孙颖莎冲决赛 徐晨皓 12:00
+http://192.168.5.35:1234/970120146
+#EXTINF:-1 tvg-id="王曼昱PK早田希娜 王楚钦/孙颖莎冲决赛" tvg-chno="2631" tvg-name="王曼昱PK早田希娜 王楚钦/孙颖莎冲决赛" tvg-group="聚合台" group-title="聚合台",王曼昱PK早田希娜 王楚钦/孙颖莎冲决赛·WTT 王曼昱PK早田希娜 王楚钦/孙颖莎冲决赛 徐晨皓 12:00
+http://192.168.5.35:1234/970195402
+#EXTINF:-1 tvg-id="精彩回顾：凯斯 vs 郑钦文" tvg-chno="2632" tvg-name="精彩回顾：凯斯 vs 郑钦文" tvg-group="聚合台" group-title="聚合台",美国网球公开赛 精彩回顾：凯斯 vs 郑钦文 凯斯 vs 郑钦文 12:00
+http://192.168.5.35:1234/970050170
+#EXTINF:-1 tvg-id="精彩回顾：凯斯 vs 郑钦文" tvg-chno="2632" tvg-name="精彩回顾：凯斯 vs 郑钦文" tvg-group="聚合台" group-title="聚合台",精彩回顾：凯斯 vs 郑钦文·美国网球公开赛 精彩回顾：凯斯 vs 郑钦文 凯斯 vs 郑钦文 12:00
+http://192.168.5.35:1234/970202356
+#EXTINF:-1 tvg-id="精彩回顾：凯斯 vs 郑钦文" tvg-chno="2632" tvg-name="精彩回顾：凯斯 vs 郑钦文" tvg-group="聚合台" group-title="聚合台",精彩回顾：凯斯 vs 郑钦文·美国网球公开赛 精彩回顾：凯斯 vs 郑钦文 凯斯 vs 郑钦文 12:00
+http://192.168.5.35:1905/970050170
+#EXTINF:-1 tvg-id="第16届“春兰杯”世界围棋锦标赛半决赛" tvg-chno="2633" tvg-name="第16届“春兰杯”世界围棋锦标赛半决赛" tvg-group="聚合台" group-title="聚合台",中国围棋协会系列赛事 第16届“春兰杯”世界围棋锦标赛半决赛 解说 12:30
+http://192.168.5.35:1234/970170762
+#EXTINF:-1 tvg-id="第16届“春兰杯”世界围棋锦标赛半决赛" tvg-chno="2633" tvg-name="第16届“春兰杯”世界围棋锦标赛半决赛" tvg-group="聚合台" group-title="聚合台",第16届“春兰杯”世界围棋锦标赛半决赛·中国围棋协会系列赛事 第16届“春兰杯”世界围棋锦标赛半决赛 解说 12:30
+http://192.168.5.35:1905/970170762
+#EXTINF:-1 tvg-id="精彩回顾：斯塔罗杜布采娃 vs 莱巴金娜" tvg-chno="2634" tvg-name="精彩回顾：斯塔罗杜布采娃 vs 莱巴金娜" tvg-group="聚合台" group-title="聚合台",美国网球公开赛 精彩回顾：斯塔罗杜布采娃 vs 莱巴金娜 斯塔罗杜布采娃 vs 莱巴金娜 16:00
+http://192.168.5.35:1234/970050185
+#EXTINF:-1 tvg-id="精彩回顾：斯塔罗杜布采娃 vs 莱巴金娜" tvg-chno="2634" tvg-name="精彩回顾：斯塔罗杜布采娃 vs 莱巴金娜" tvg-group="聚合台" group-title="聚合台",精彩回顾：斯塔罗杜布采娃 vs 莱巴金娜·美国网球公开赛 精彩回顾：斯塔罗杜布采娃 vs 莱巴金娜 斯塔罗杜布采娃 vs 莱巴金娜 16:00
+http://192.168.5.35:1234/970202459
+#EXTINF:-1 tvg-id="精彩回顾：斯塔罗杜布采娃 vs 莱巴金娜" tvg-chno="2634" tvg-name="精彩回顾：斯塔罗杜布采娃 vs 莱巴金娜" tvg-group="聚合台" group-title="聚合台",精彩回顾：斯塔罗杜布采娃 vs 莱巴金娜·美国网球公开赛 精彩回顾：斯塔罗杜布采娃 vs 莱巴金娜 斯塔罗杜布采娃 vs 莱巴金娜 16:00
+http://192.168.5.35:1905/970050185
+#EXTINF:-1 tvg-id="MLP DAY7" tvg-chno="2635" tvg-name="MLP DAY7" tvg-group="聚合台" group-title="聚合台",MLP亚洲匹克球超级联赛 MLP DAY7 半决赛1 18:00
+http://192.168.5.35:1234/969556543
+#EXTINF:-1 tvg-id="MLP DAY7" tvg-chno="2635" tvg-name="MLP DAY7" tvg-group="聚合台" group-title="聚合台",MLP DAY7·MLP亚洲匹克球超级联赛 MLP DAY7 半决赛1 18:00
+http://192.168.5.35:1905/969556543
+#EXTINF:-1 tvg-id="王楚钦首秀战大布 陈熠vs朱雨玲" tvg-chno="2636" tvg-name="王楚钦首秀战大布 陈熠vs朱雨玲" tvg-group="聚合台" group-title="聚合台",WTT 王楚钦首秀战大布 陈熠vs朱雨玲 徐铭辰 周雨 程靖淇 17:00
+http://192.168.5.35:1234/970119434
+#EXTINF:-1 tvg-id="王楚钦首秀战大布 陈熠vs朱雨玲" tvg-chno="2636" tvg-name="王楚钦首秀战大布 陈熠vs朱雨玲" tvg-group="聚合台" group-title="聚合台",王楚钦首秀战大布 陈熠vs朱雨玲·WTT 王楚钦首秀战大布 陈熠vs朱雨玲 徐铭辰 周雨 程靖淇 17:00
+http://192.168.5.35:1234/970119448
+#EXTINF:-1 tvg-id="王楚钦首秀战大布 陈熠vs朱雨玲" tvg-chno="2636" tvg-name="王楚钦首秀战大布 陈熠vs朱雨玲" tvg-group="聚合台" group-title="聚合台",王楚钦首秀战大布 陈熠vs朱雨玲·WTT 王楚钦首秀战大布 陈熠vs朱雨玲 徐铭辰 周雨 程靖淇 17:00
+http://192.168.5.35:1234/970195379
+#EXTINF:-1 tvg-id="天津vs北控" tvg-chno="2637" tvg-name="天津vs北控" tvg-group="聚合台" group-title="聚合台",CBDL 天津vs北控 赛场原声 17:50
+http://192.168.5.35:1234/970023305
+#EXTINF:-1 tvg-id="天津vs北控" tvg-chno="2637" tvg-name="天津vs北控" tvg-group="聚合台" group-title="聚合台",天津vs北控·CBDL 天津vs北控 赛场原声 17:50
+http://192.168.5.35:1905/970023305
+#EXTINF:-1 tvg-id="福建vs浙江" tvg-chno="2638" tvg-name="福建vs浙江" tvg-group="聚合台" group-title="聚合台",CBDL 福建vs浙江 赛场原声 17:50
+http://192.168.5.35:1234/970023449
+#EXTINF:-1 tvg-id="福建vs浙江" tvg-chno="2638" tvg-name="福建vs浙江" tvg-group="聚合台" group-title="聚合台",福建vs浙江·CBDL 福建vs浙江 赛场原声 17:50
+http://192.168.5.35:1905/970023449
+#EXTINF:-1 tvg-id="山东vs江苏" tvg-chno="2639" tvg-name="山东vs江苏" tvg-group="聚合台" group-title="聚合台",CBDL 山东vs江苏 赛场原声 18:50
+http://192.168.5.35:1234/970023422
+#EXTINF:-1 tvg-id="山东vs江苏" tvg-chno="2639" tvg-name="山东vs江苏" tvg-group="聚合台" group-title="聚合台",山东vs江苏·CBDL 山东vs江苏 赛场原声 18:50
+http://192.168.5.35:1905/970023422
+#EXTINF:-1 tvg-id="唐凯卫冕战 王俊光时隔七年再冲金腰带" tvg-chno="2640" tvg-name="唐凯卫冕战 王俊光时隔七年再冲金腰带" tvg-group="聚合台" group-title="聚合台",ONE冠军赛 唐凯卫冕战 王俊光时隔七年再冲金腰带 王琰博 马嘉文 任中贤 19:20
+http://192.168.5.35:1234/970219235
+#EXTINF:-1 tvg-id="唐凯卫冕战 王俊光时隔七年再冲金腰带" tvg-chno="2640" tvg-name="唐凯卫冕战 王俊光时隔七年再冲金腰带" tvg-group="聚合台" group-title="聚合台",唐凯卫冕战 王俊光时隔七年再冲金腰带·ONE冠军赛 唐凯卫冕战 王俊光时隔七年再冲金腰带 王琰博 马嘉文 任中贤 19:20
+http://192.168.5.35:1234/970219244
+#EXTINF:-1 tvg-id="唐凯卫冕战 王俊光时隔七年再冲金腰带" tvg-chno="2640" tvg-name="唐凯卫冕战 王俊光时隔七年再冲金腰带" tvg-group="聚合台" group-title="聚合台",唐凯卫冕战 王俊光时隔七年再冲金腰带·ONE冠军赛 唐凯卫冕战 王俊光时隔七年再冲金腰带 王琰博 马嘉文 任中贤 19:20
+http://192.168.5.35:1905/970219235
+#EXTINF:-1 tvg-id="浙江稠州银行VS晋江众腾" tvg-chno="2641" tvg-name="浙江稠州银行VS晋江众腾" tvg-group="聚合台" group-title="聚合台",WCBA 浙江稠州银行VS晋江众腾 赛场原声 19:20
+http://192.168.5.35:1234/969324800
+#EXTINF:-1 tvg-id="浙江稠州银行VS晋江众腾" tvg-chno="2641" tvg-name="浙江稠州银行VS晋江众腾" tvg-group="聚合台" group-title="聚合台",浙江稠州银行VS晋江众腾·WCBA 浙江稠州银行VS晋江众腾 赛场原声 19:20
+http://192.168.5.35:1905/969324800
+#EXTINF:-1 tvg-id="北京大学VS建国大学" tvg-chno="2642" tvg-name="北京大学VS建国大学" tvg-group="聚合台" group-title="聚合台",亚洲大学生篮球联赛 北京大学VS建国大学 解说 19:15
+http://192.168.5.35:1234/969587344
+#EXTINF:-1 tvg-id="北京大学VS建国大学" tvg-chno="2642" tvg-name="北京大学VS建国大学" tvg-group="聚合台" group-title="聚合台",北京大学VS建国大学·亚洲大学生篮球联赛 北京大学VS建国大学 解说 19:15
+http://192.168.5.35:1234/969587367
+#EXTINF:-1 tvg-id="北京大学VS建国大学" tvg-chno="2642" tvg-name="北京大学VS建国大学" tvg-group="聚合台" group-title="聚合台",北京大学VS建国大学·亚洲大学生篮球联赛 北京大学VS建国大学 解说 19:15
+http://192.168.5.35:1234/969587400
+#EXTINF:-1 tvg-id="富阳VS丽水" tvg-chno="2643" tvg-name="富阳VS丽水" tvg-group="聚合台" group-title="聚合台",浙BA 富阳VS丽水 赛场原声 19:30
+http://192.168.5.35:1234/970198758
+#EXTINF:-1 tvg-id="富阳VS丽水" tvg-chno="2643" tvg-name="富阳VS丽水" tvg-group="聚合台" group-title="聚合台",富阳VS丽水·浙BA 富阳VS丽水 赛场原声 19:30
+http://192.168.5.35:1905/970198758
+#EXTINF:-1 tvg-id="温州VS江山" tvg-chno="2644" tvg-name="温州VS江山" tvg-group="聚合台" group-title="聚合台",浙BA 温州VS江山 赛场原声 19:30
+http://192.168.5.35:1234/970198771
+#EXTINF:-1 tvg-id="温州VS江山" tvg-chno="2644" tvg-name="温州VS江山" tvg-group="聚合台" group-title="聚合台",温州VS江山·浙BA 温州VS江山 赛场原声 19:30
+http://192.168.5.35:1905/970198771
+#EXTINF:-1 tvg-id="瑞安VS诸暨" tvg-chno="2645" tvg-name="瑞安VS诸暨" tvg-group="聚合台" group-title="聚合台",浙BA 瑞安VS诸暨 赛场原声 19:30
+http://192.168.5.35:1234/970198810
+#EXTINF:-1 tvg-id="瑞安VS诸暨" tvg-chno="2645" tvg-name="瑞安VS诸暨" tvg-group="聚合台" group-title="聚合台",瑞安VS诸暨·浙BA 瑞安VS诸暨 赛场原声 19:30
+http://192.168.5.35:1905/970198810
+#EXTINF:-1 tvg-id="南京同曦宙光VS山西汾酒" tvg-chno="2646" tvg-name="南京同曦宙光VS山西汾酒" tvg-group="聚合台" group-title="聚合台",CBA 南京同曦宙光VS山西汾酒 石楷文 王润陶 19:20
+http://192.168.5.35:1234/970173754
+#EXTINF:-1 tvg-id="南京同曦宙光VS山西汾酒" tvg-chno="2646" tvg-name="南京同曦宙光VS山西汾酒" tvg-group="聚合台" group-title="聚合台",南京同曦宙光VS山西汾酒·CBA 南京同曦宙光VS山西汾酒 石楷文 王润陶 19:20
+http://192.168.5.35:1234/970173167
+#EXTINF:-1 tvg-id="南京同曦宙光VS山西汾酒" tvg-chno="2646" tvg-name="南京同曦宙光VS山西汾酒" tvg-group="聚合台" group-title="聚合台",南京同曦宙光VS山西汾酒·CBA 南京同曦宙光VS山西汾酒 石楷文 王润陶 19:20
+http://192.168.5.35:1234/970173202
+#EXTINF:-1 tvg-id="宁波町渥VS江苏肯帝亚" tvg-chno="2647" tvg-name="宁波町渥VS江苏肯帝亚" tvg-group="聚合台" group-title="聚合台",CBA 宁波町渥VS江苏肯帝亚 蔡凯臣 19:20
+http://192.168.5.35:1234/970173248
+#EXTINF:-1 tvg-id="宁波町渥VS江苏肯帝亚" tvg-chno="2647" tvg-name="宁波町渥VS江苏肯帝亚" tvg-group="聚合台" group-title="聚合台",宁波町渥VS江苏肯帝亚·CBA 宁波町渥VS江苏肯帝亚 蔡凯臣 19:20
+http://192.168.5.35:1234/970173299
+#EXTINF:-1 tvg-id="宁波町渥VS江苏肯帝亚" tvg-chno="2647" tvg-name="宁波町渥VS江苏肯帝亚" tvg-group="聚合台" group-title="聚合台",宁波町渥VS江苏肯帝亚·CBA 宁波町渥VS江苏肯帝亚 蔡凯臣 19:20
+http://192.168.5.35:1905/970173248
+#EXTINF:-1 tvg-id="广州智都集团VS青岛崂山啤酒" tvg-chno="2648" tvg-name="广州智都集团VS青岛崂山啤酒" tvg-group="聚合台" group-title="聚合台",CBA 广州智都集团VS青岛崂山啤酒 寇逸豪 19:20
+http://192.168.5.35:1234/970173322
+#EXTINF:-1 tvg-id="广州智都集团VS青岛崂山啤酒" tvg-chno="2648" tvg-name="广州智都集团VS青岛崂山啤酒" tvg-group="聚合台" group-title="聚合台",广州智都集团VS青岛崂山啤酒·CBA 广州智都集团VS青岛崂山啤酒 寇逸豪 19:20
+http://192.168.5.35:1234/970173397
+#EXTINF:-1 tvg-id="广州智都集团VS青岛崂山啤酒" tvg-chno="2648" tvg-name="广州智都集团VS青岛崂山啤酒" tvg-group="聚合台" group-title="聚合台",广州智都集团VS青岛崂山啤酒·CBA 广州智都集团VS青岛崂山啤酒 寇逸豪 19:20
+http://192.168.5.35:1234/970173416
+#EXTINF:-1 tvg-id="山东高速VS上海久事" tvg-chno="2649" tvg-name="山东高速VS上海久事" tvg-group="聚合台" group-title="聚合台",CBA 山东高速VS上海久事 邵化谦 杨鸣 季孟年 19:00
+http://192.168.5.35:1234/970173485
+#EXTINF:-1 tvg-id="山东高速VS上海久事" tvg-chno="2649" tvg-name="山东高速VS上海久事" tvg-group="聚合台" group-title="聚合台",山东高速VS上海久事·CBA 山东高速VS上海久事 邵化谦 杨鸣 季孟年 19:00
+http://192.168.5.35:1234/970173491
+#EXTINF:-1 tvg-id="山东高速VS上海久事" tvg-chno="2649" tvg-name="山东高速VS上海久事" tvg-group="聚合台" group-title="聚合台",山东高速VS上海久事·CBA 山东高速VS上海久事 邵化谦 杨鸣 季孟年 19:00
+http://192.168.5.35:1234/970173509
+#EXTINF:-1 tvg-id="四川锦城VS深圳马可波罗" tvg-chno="2650" tvg-name="四川锦城VS深圳马可波罗" tvg-group="聚合台" group-title="聚合台",CBA 四川锦城VS深圳马可波罗 刘圳展 19:20
+http://192.168.5.35:1234/970173552
+#EXTINF:-1 tvg-id="四川锦城VS深圳马可波罗" tvg-chno="2650" tvg-name="四川锦城VS深圳马可波罗" tvg-group="聚合台" group-title="聚合台",四川锦城VS深圳马可波罗·CBA 四川锦城VS深圳马可波罗 刘圳展 19:20
+http://192.168.5.35:1234/970173595
+#EXTINF:-1 tvg-id="四川锦城VS深圳马可波罗" tvg-chno="2650" tvg-name="四川锦城VS深圳马可波罗" tvg-group="聚合台" group-title="聚合台",四川锦城VS深圳马可波罗·CBA 四川锦城VS深圳马可波罗 刘圳展 19:20
+http://192.168.5.35:1234/970173603
+#EXTINF:-1 tvg-id="浙江浙商证券VS北京控股" tvg-chno="2651" tvg-name="浙江浙商证券VS北京控股" tvg-group="聚合台" group-title="聚合台",CBA 浙江浙商证券VS北京控股 姜帆 王仕鹏 19:15
+http://192.168.5.35:1234/970173661
+#EXTINF:-1 tvg-id="浙江浙商证券VS北京控股" tvg-chno="2651" tvg-name="浙江浙商证券VS北京控股" tvg-group="聚合台" group-title="聚合台",浙江浙商证券VS北京控股·CBA 浙江浙商证券VS北京控股 姜帆 王仕鹏 19:15
+http://192.168.5.35:1234/970173691
+#EXTINF:-1 tvg-id="浙江浙商证券VS北京控股" tvg-chno="2651" tvg-name="浙江浙商证券VS北京控股" tvg-group="聚合台" group-title="聚合台",浙江浙商证券VS北京控股·CBA 浙江浙商证券VS北京控股 姜帆 王仕鹏 19:15
+http://192.168.5.35:1234/970173724
+#EXTINF:-1 tvg-id="广东东阳光VS新疆广汇能源" tvg-chno="2652" tvg-name="广东东阳光VS新疆广汇能源" tvg-group="聚合台" group-title="聚合台",CBA 广东东阳光VS新疆广汇能源 李天宇 于德豪 陈正昊 19:30
+http://192.168.5.35:1234/970173011
+#EXTINF:-1 tvg-id="广东东阳光VS新疆广汇能源" tvg-chno="2652" tvg-name="广东东阳光VS新疆广汇能源" tvg-group="聚合台" group-title="聚合台",广东东阳光VS新疆广汇能源·CBA 广东东阳光VS新疆广汇能源 李天宇 于德豪 陈正昊 19:30
+http://192.168.5.35:1234/970173050
+#EXTINF:-1 tvg-id="广东东阳光VS新疆广汇能源" tvg-chno="2652" tvg-name="广东东阳光VS新疆广汇能源" tvg-group="聚合台" group-title="聚合台",广东东阳光VS新疆广汇能源·CBA 广东东阳光VS新疆广汇能源 李天宇 于德豪 陈正昊 19:30
+http://192.168.5.35:1234/970173054
+#EXTINF:-1 tvg-id="北京vs辽宁" tvg-chno="2653" tvg-name="北京vs辽宁" tvg-group="聚合台" group-title="聚合台",CBDL 北京vs辽宁 赛场原声 19:50
+http://192.168.5.35:1234/970023331
+#EXTINF:-1 tvg-id="北京vs辽宁" tvg-chno="2653" tvg-name="北京vs辽宁" tvg-group="聚合台" group-title="聚合台",北京vs辽宁·CBDL 北京vs辽宁 赛场原声 19:50
+http://192.168.5.35:1905/970023331
+#EXTINF:-1 tvg-id="宁波vs上海" tvg-chno="2654" tvg-name="宁波vs上海" tvg-group="聚合台" group-title="聚合台",CBDL 宁波vs上海 赛场原声 19:50
+http://192.168.5.35:1234/970023471
+#EXTINF:-1 tvg-id="宁波vs上海" tvg-chno="2654" tvg-name="宁波vs上海" tvg-group="聚合台" group-title="聚合台",宁波vs上海·CBDL 宁波vs上海 赛场原声 19:50
+http://192.168.5.35:1905/970023471
+#EXTINF:-1 tvg-id="64进32" tvg-chno="2655" tvg-name="64进32" tvg-group="聚合台" group-title="聚合台",斯诺克 64进32 现场原声 21:00
+http://192.168.5.35:1234/970198184
+#EXTINF:-1 tvg-id="64进32" tvg-chno="2655" tvg-name="64进32" tvg-group="聚合台" group-title="聚合台",64进32·斯诺克 64进32 现场原声 21:00
+http://192.168.5.35:1234/970198202
+#EXTINF:-1 tvg-id="64进32" tvg-chno="2655" tvg-name="64进32" tvg-group="聚合台" group-title="聚合台",64进32·斯诺克 64进32 现场原声 21:00
+http://192.168.5.35:1234/970198224
+#EXTINF:-1 tvg-id="PFL MENA 12：祖阿德VS迪亚尼" tvg-chno="2656" tvg-name="PFL MENA 12：祖阿德VS迪亚尼" tvg-group="聚合台" group-title="聚合台",PFL PFL MENA 12：祖阿德VS迪亚尼 汪乐 21:55
+http://192.168.5.35:1234/970219178
+#EXTINF:-1 tvg-id="PFL MENA 12：祖阿德VS迪亚尼" tvg-chno="2656" tvg-name="PFL MENA 12：祖阿德VS迪亚尼" tvg-group="聚合台" group-title="聚合台",PFL MENA 12：祖阿德VS迪亚尼·PFL PFL MENA 12：祖阿德VS迪亚尼 汪乐 21:55
+http://192.168.5.35:1234/970219179
+#EXTINF:-1 tvg-id="PFL MENA 12：祖阿德VS迪亚尼" tvg-chno="2656" tvg-name="PFL MENA 12：祖阿德VS迪亚尼" tvg-group="聚合台" group-title="聚合台",PFL MENA 12：祖阿德VS迪亚尼·PFL PFL MENA 12：祖阿德VS迪亚尼 汪乐 21:55
+http://192.168.5.35:1905/970219178
+#EXTINF:-1 tvg-id="纬来体育" tvg-chno="2657" tvg-name="纬来体育" tvg-group="聚合台" group-title="聚合台",纬来体育
 https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89fe644db147552011f972714
-#EXTINF:-1 tvg-id="湖南卫视4K" tvg-chno="2650" tvg-name="湖南卫视4K" tvg-group="聚合台" group-title="聚合台",湖南卫视4K
+#EXTINF:-1 tvg-id="湖南卫视4K" tvg-chno="2658" tvg-name="湖南卫视4K" tvg-group="聚合台" group-title="聚合台",湖南卫视4K
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 tvg-id="浙江卫视4K" tvg-chno="2651" tvg-name="浙江卫视4K" tvg-group="聚合台" group-title="聚合台",浙江卫视4K
+#EXTINF:-1 tvg-id="浙江卫视4K" tvg-chno="2659" tvg-name="浙江卫视4K" tvg-group="聚合台" group-title="聚合台",浙江卫视4K
 http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
-#EXTINF:-1 tvg-id="耀才财经" tvg-chno="2652" tvg-name="耀才财经" tvg-group="聚合台" group-title="聚合台",耀才财经
+#EXTINF:-1 tvg-id="梨园频道" tvg-chno="2660" tvg-name="梨园频道" tvg-group="聚合台" group-title="聚合台",梨园频道
+http://192.168.5.35:1905/961930369
+#EXTINF:-1 tvg-id="耀才财经" tvg-chno="2661" tvg-name="耀才财经" tvg-group="聚合台" group-title="聚合台",耀才财经
 https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTN Documentary" tvg-chno="2653" tvg-name="CGTN Documentary" tvg-group="聚合台" group-title="聚合台",CGTN Documentary
+#EXTINF:-1 tvg-id="CGTN Documentary" tvg-chno="2662" tvg-name="CGTN Documentary" tvg-group="聚合台" group-title="聚合台",CGTN Documentary
 https://english-livebkali.cgtn.com/live/doccgtn.m3u8
-#EXTINF:-1 tvg-id="China Travel" tvg-chno="2654" tvg-name="China Travel" tvg-group="聚合台" group-title="聚合台",China Travel
+#EXTINF:-1 tvg-id="China Travel" tvg-chno="2663" tvg-name="China Travel" tvg-group="聚合台" group-title="聚合台",China Travel
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
-#EXTINF:-1 tvg-id="CNA" tvg-chno="2655" tvg-name="CNA" tvg-group="聚合台" group-title="聚合台",CNA
+#EXTINF:-1 tvg-id="CNA" tvg-chno="2664" tvg-name="CNA" tvg-group="聚合台" group-title="聚合台",CNA
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-#EXTINF:-1 tvg-id="France 24 Français" tvg-chno="2656" tvg-name="France 24 Français" tvg-group="聚合台" group-title="聚合台",France 24 Français
+#EXTINF:-1 tvg-id="France 24 Français" tvg-chno="2665" tvg-name="France 24 Français" tvg-group="聚合台" group-title="聚合台",France 24 Français
 https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="France 24 English" tvg-chno="2657" tvg-name="France 24 English" tvg-group="聚合台" group-title="聚合台",France 24 English
+#EXTINF:-1 tvg-id="France 24 English" tvg-chno="2666" tvg-name="France 24 English" tvg-group="聚合台" group-title="聚合台",France 24 English
 https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="大立电视台" tvg-chno="2658" tvg-name="大立电视台" tvg-group="聚合台" group-title="聚合台",大立电视台
+#EXTINF:-1 tvg-id="大立电视台" tvg-chno="2667" tvg-name="大立电视台" tvg-group="聚合台" group-title="聚合台",大立电视台
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-#EXTINF:-1 tvg-id="苏州新闻综合" tvg-chno="2659" tvg-name="苏州新闻综合" tvg-group="聚合台" group-title="聚合台",苏州新闻综合
+#EXTINF:-1 tvg-id="苏州新闻综合" tvg-chno="2668" tvg-name="苏州新闻综合" tvg-group="聚合台" group-title="聚合台",苏州新闻综合
 https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
-#EXTINF:-1 tvg-id="苏州社会经济" tvg-chno="2660" tvg-name="苏州社会经济" tvg-group="聚合台" group-title="聚合台",苏州社会经济
+#EXTINF:-1 tvg-id="苏州社会经济" tvg-chno="2669" tvg-name="苏州社会经济" tvg-group="聚合台" group-title="聚合台",苏州社会经济
 https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
-#EXTINF:-1 tvg-id="苏州文化生活" tvg-chno="2661" tvg-name="苏州文化生活" tvg-group="聚合台" group-title="聚合台",苏州文化生活
+#EXTINF:-1 tvg-id="苏州文化生活" tvg-chno="2670" tvg-name="苏州文化生活" tvg-group="聚合台" group-title="聚合台",苏州文化生活
 https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
-#EXTINF:-1 tvg-id="苏州电影娱乐" tvg-chno="2662" tvg-name="苏州电影娱乐" tvg-group="聚合台" group-title="聚合台",苏州电影娱乐
+#EXTINF:-1 tvg-id="苏州电影娱乐" tvg-chno="2671" tvg-name="苏州电影娱乐" tvg-group="聚合台" group-title="聚合台",苏州电影娱乐
 https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
-#EXTINF:-1 tvg-id="苏州生活资讯" tvg-chno="2663" tvg-name="苏州生活资讯" tvg-group="聚合台" group-title="聚合台",苏州生活资讯
+#EXTINF:-1 tvg-id="苏州生活资讯" tvg-chno="2672" tvg-name="苏州生活资讯" tvg-group="聚合台" group-title="聚合台",苏州生活资讯
 https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
-#EXTINF:-1 tvg-id="苏州4K" tvg-chno="2664" tvg-name="苏州4K" tvg-group="聚合台" group-title="聚合台",苏州4K
+#EXTINF:-1 tvg-id="苏州4K" tvg-chno="2673" tvg-name="苏州4K" tvg-group="聚合台" group-title="聚合台",苏州4K
 https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
-#EXTINF:-1 tvg-id="德化电视台" tvg-chno="2665" tvg-name="德化电视台" tvg-group="聚合台" group-title="聚合台",德化电视台
+#EXTINF:-1 tvg-id="德化电视台" tvg-chno="2674" tvg-name="德化电视台" tvg-group="聚合台" group-title="聚合台",德化电视台
 https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
-#EXTINF:-1 tvg-id="西宁新闻综合" tvg-chno="2666" tvg-name="西宁新闻综合" tvg-group="聚合台" group-title="聚合台",西宁新闻综合
+#EXTINF:-1 tvg-id="西宁新闻综合" tvg-chno="2675" tvg-name="西宁新闻综合" tvg-group="聚合台" group-title="聚合台",西宁新闻综合
 https://liveout.xntv.tv/a65jur/96iln2.m3u8
-#EXTINF:-1 tvg-id="格尔木新闻综合" tvg-chno="2667" tvg-name="格尔木新闻综合" tvg-group="聚合台" group-title="聚合台",格尔木新闻综合
+#EXTINF:-1 tvg-id="格尔木新闻综合" tvg-chno="2676" tvg-name="格尔木新闻综合" tvg-group="聚合台" group-title="聚合台",格尔木新闻综合
 https://miku-live-hls-gemwkl-tv.geermurmt.cn/gemwkl-tv/xwzh.m3u8?sign=bd290c67d513b07aa49842b8aedd02c2&t=1876791311
-#EXTINF:-1 tvg-id="海东综合频道" tvg-chno="2668" tvg-name="海东综合频道" tvg-group="聚合台" group-title="聚合台",海东综合频道
+#EXTINF:-1 tvg-id="海东综合频道" tvg-chno="2677" tvg-name="海东综合频道" tvg-group="聚合台" group-title="聚合台",海东综合频道
 https://hls-hdapp.hdhhy.cn/ashh-tv/zhds.m3u8?sign=26c873e6e3d94ba02aa78c0fbf326dfd&t=1886228277
-#EXTINF:-1 tvg-id="洛阳新闻综合" tvg-chno="2669" tvg-name="洛阳新闻综合" tvg-group="聚合台" group-title="聚合台",洛阳新闻综合
+#EXTINF:-1 tvg-id="洛阳新闻综合" tvg-chno="2678" tvg-name="洛阳新闻综合" tvg-group="聚合台" group-title="聚合台",洛阳新闻综合
 https://live.lytv.com.cn/live/LYTV1.m3u8
-#EXTINF:-1 tvg-id="洛阳科教" tvg-chno="2670" tvg-name="洛阳科教" tvg-group="聚合台" group-title="聚合台",洛阳科教
+#EXTINF:-1 tvg-id="洛阳科教" tvg-chno="2679" tvg-name="洛阳科教" tvg-group="聚合台" group-title="聚合台",洛阳科教
 https://live.lytv.com.cn/live/LYTV2.m3u8
-#EXTINF:-1 tvg-id="洛阳文旅" tvg-chno="2671" tvg-name="洛阳文旅" tvg-group="聚合台" group-title="聚合台",洛阳文旅
+#EXTINF:-1 tvg-id="洛阳文旅" tvg-chno="2680" tvg-name="洛阳文旅" tvg-group="聚合台" group-title="聚合台",洛阳文旅
 https://live.lytv.com.cn/live/LYTV3.m3u8
-#EXTINF:-1 tvg-id="晚间梁王PK一百分 圣坛组合零封取胜" tvg-chno="2672" tvg-name="晚间梁王PK一百分 圣坛组合零封取胜" tvg-group="聚合台" group-title="聚合台",BWF 晚间梁王PK一百分 圣坛组合零封取胜 1号场地 09:30
-http://192.168.5.35:1905/970118945
-#EXTINF:-1 tvg-id="晚间梁王PK一百分 圣坛组合零封取胜" tvg-chno="2672" tvg-name="晚间梁王PK一百分 圣坛组合零封取胜" tvg-group="聚合台" group-title="聚合台",晚间梁王PK一百分 圣坛组合零封取胜·BWF 晚间梁王PK一百分 圣坛组合零封取胜 1号场地 09:30
-http://192.168.5.35:1905/970118957
-#EXTINF:-1 tvg-id="晚间梁王PK一百分 圣坛组合零封取胜" tvg-chno="2672" tvg-name="晚间梁王PK一百分 圣坛组合零封取胜" tvg-group="聚合台" group-title="聚合台",晚间梁王PK一百分 圣坛组合零封取胜·BWF 晚间梁王PK一百分 圣坛组合零封取胜 1号场地 09:30
-http://192.168.5.35:1905/970118986
-#EXTINF:-1 tvg-id="莎头组合冲四强 张本智和迎战林昀儒" tvg-chno="2673" tvg-name="莎头组合冲四强 张本智和迎战林昀儒" tvg-group="聚合台" group-title="聚合台",WTT 莎头组合冲四强 张本智和迎战林昀儒 周冠达 侯英超 程靖淇 17:00
-http://192.168.5.35:1905/970119778
-#EXTINF:-1 tvg-id="莎头组合冲四强 张本智和迎战林昀儒" tvg-chno="2673" tvg-name="莎头组合冲四强 张本智和迎战林昀儒" tvg-group="聚合台" group-title="聚合台",莎头组合冲四强 张本智和迎战林昀儒·WTT 莎头组合冲四强 张本智和迎战林昀儒 周冠达 侯英超 程靖淇 17:00
-http://192.168.5.35:1905/970206546
-#EXTINF:-1 tvg-id="莎头组合冲四强 张本智和迎战林昀儒" tvg-chno="2673" tvg-name="莎头组合冲四强 张本智和迎战林昀儒" tvg-group="聚合台" group-title="聚合台",莎头组合冲四强 张本智和迎战林昀儒·WTT 莎头组合冲四强 张本智和迎战林昀儒 周冠达 侯英超 程靖淇 17:00
-http://192.168.5.35:1905/970119834
