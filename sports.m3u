@@ -69,15 +69,17 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannel
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 tvg-id="Dota2中文·完美世界" tvg-chno="1401" tvg-name="Dota2中文·完美世界" tvg-group="DOTA2" group-title="DOTA2",Dota2中文·完美世界
 http://127.0.0.1:35455/douyu/6829849
-#EXTINF:-1 tvg-id="12-09 汇众光纤 vs 公路勇士" tvg-chno="1501" tvg-name="12-09 汇众光纤 vs 公路勇士" tvg-group="NBA回放" group-title="NBA回放",12-09 汇众光纤 vs 公路勇士
+#EXTINF:-1 tvg-id="12-09 老鹰 vs 凯尔特人" tvg-chno="1501" tvg-name="12-09 老鹰 vs 凯尔特人" tvg-group="NBA回放" group-title="NBA回放",12-09 老鹰 vs 凯尔特人
+http://192.168.5.35:8098/f/2026-12-09%20%E8%80%81%E9%B9%B0%20vs%20%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA.mkv
+#EXTINF:-1 tvg-id="12-09 汇众光纤 vs 公路勇士" tvg-chno="1502" tvg-name="12-09 汇众光纤 vs 公路勇士" tvg-group="NBA回放" group-title="NBA回放",12-09 汇众光纤 vs 公路勇士
 http://192.168.5.35:8098/f/2026-12-09%20%E6%B1%87%E4%BC%97%E5%85%89%E7%BA%A4%20vs%20%E5%85%AC%E8%B7%AF%E5%8B%87%E5%A3%AB.mkv
-#EXTINF:-1 tvg-id="12-09 柏太阳神 vs 冈山绿雉" tvg-chno="1502" tvg-name="12-09 柏太阳神 vs 冈山绿雉" tvg-group="NBA回放" group-title="NBA回放",12-09 柏太阳神 vs 冈山绿雉
+#EXTINF:-1 tvg-id="12-09 柏太阳神 vs 冈山绿雉" tvg-chno="1503" tvg-name="12-09 柏太阳神 vs 冈山绿雉" tvg-group="NBA回放" group-title="NBA回放",12-09 柏太阳神 vs 冈山绿雉
 http://192.168.5.35:8098/f/2026-12-09%20%E6%9F%8F%E5%A4%AA%E9%98%B3%E7%A5%9E%20vs%20%E5%86%88%E5%B1%B1%E7%BB%BF%E9%9B%89.mkv
-#EXTINF:-1 tvg-id="12-09 基尼巴国王 vs 菲律宾电信TNT" tvg-chno="1503" tvg-name="12-09 基尼巴国王 vs 菲律宾电信TNT" tvg-group="NBA回放" group-title="NBA回放",12-09 基尼巴国王 vs 菲律宾电信TNT
+#EXTINF:-1 tvg-id="12-09 基尼巴国王 vs 菲律宾电信TNT" tvg-chno="1504" tvg-name="12-09 基尼巴国王 vs 菲律宾电信TNT" tvg-group="NBA回放" group-title="NBA回放",12-09 基尼巴国王 vs 菲律宾电信TNT
 http://192.168.5.35:8098/f/2026-12-09%20%E5%9F%BA%E5%B0%BC%E5%B7%B4%E5%9B%BD%E7%8E%8B%20vs%20%E8%8F%B2%E5%BE%8B%E5%AE%BE%E7%94%B5%E4%BF%A1TNT.mkv
-#EXTINF:-1 tvg-id="12-08 焦作云台山 vs 贵州猛龙" tvg-chno="1504" tvg-name="12-08 焦作云台山 vs 贵州猛龙" tvg-group="NBA回放" group-title="NBA回放",12-08 焦作云台山 vs 贵州猛龙
+#EXTINF:-1 tvg-id="12-08 焦作云台山 vs 贵州猛龙" tvg-chno="1505" tvg-name="12-08 焦作云台山 vs 贵州猛龙" tvg-group="NBA回放" group-title="NBA回放",12-08 焦作云台山 vs 贵州猛龙
 http://192.168.5.35:8098/f/2026-12-08%20%E7%84%A6%E4%BD%9C%E4%BA%91%E5%8F%B0%E5%B1%B1%20vs%20%E8%B4%B5%E5%B7%9E%E7%8C%9B%E9%BE%99.mkv
-#EXTINF:-1 tvg-id="12-08 澳门黑骑士 vs 武里南野马" tvg-chno="1505" tvg-name="12-08 澳门黑骑士 vs 武里南野马" tvg-group="NBA回放" group-title="NBA回放",12-08 澳门黑骑士 vs 武里南野马
+#EXTINF:-1 tvg-id="12-08 澳门黑骑士 vs 武里南野马" tvg-chno="1506" tvg-name="12-08 澳门黑骑士 vs 武里南野马" tvg-group="NBA回放" group-title="NBA回放",12-08 澳门黑骑士 vs 武里南野马
 http://192.168.5.35:8098/f/2026-12-08%20%E6%BE%B3%E9%97%A8%E9%BB%91%E9%AA%91%E5%A3%AB%20vs%20%E6%AD%A6%E9%87%8C%E5%8D%97%E9%87%8E%E9%A9%AC.mkv
-#EXTINF:-1 tvg-id="12-06 活塞 vs 凯尔特人" tvg-chno="1506" tvg-name="12-06 活塞 vs 凯尔特人" tvg-group="NBA回放" group-title="NBA回放",12-06 活塞 vs 凯尔特人
+#EXTINF:-1 tvg-id="12-06 活塞 vs 凯尔特人" tvg-chno="1507" tvg-name="12-06 活塞 vs 凯尔特人" tvg-group="NBA回放" group-title="NBA回放",12-06 活塞 vs 凯尔特人
 http://192.168.5.35:8098/f/2026-12-06%20%E6%B4%BB%E5%A1%9E%20vs%20%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA.mkv
