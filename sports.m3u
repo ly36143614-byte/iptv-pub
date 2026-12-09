@@ -33,6 +33,10 @@ http://192.168.5.35:35456/jh/%E9%9D%92%E5%B2%9B%20vs%20%E5%90%8C%E6%9B%A6%C2%B7%
 http://192.168.5.35:35456/jh/%E4%B8%8A%E6%B5%B7%20vs%20%E5%B1%B1%E8%A5%BF%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="四川 vs 广东·咪咕高清·720P" tvg-chno="1109" tvg-name="四川 vs 广东·咪咕高清·720P" tvg-group="篮球" group-title="篮球",四川 vs 广东·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E5%9B%9B%E5%B7%9D%20vs%20%E5%B9%BF%E4%B8%9C%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="高尔高赫 vs 穆哈拉格·咪咕高清·720P" tvg-chno="1201" tvg-name="高尔高赫 vs 穆哈拉格·咪咕高清·720P" tvg-group="足球" group-title="足球",高尔高赫 vs 穆哈拉格·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E9%AB%98%E5%B0%94%E9%AB%98%E8%B5%AB%20vs%20%E7%A9%86%E5%93%88%E6%8B%89%E6%A0%BC%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="阿卡达格 vs 阿布扎比半岛·咪咕高清·720P" tvg-chno="1202" tvg-name="阿卡达格 vs 阿布扎比半岛·咪咕高清·720P" tvg-group="足球" group-title="足球",阿卡达格 vs 阿布扎比半岛·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E9%98%BF%E5%8D%A1%E8%BE%BE%E6%A0%BC%20vs%20%E9%98%BF%E5%B8%83%E6%89%8E%E6%AF%94%E5%8D%8A%E5%B2%9B%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NFL·NBC" tvg-chno="1302" tvg-name="NFL·NBC" tvg-group="综合体育" group-title="综合体育",NFL·NBC
@@ -59,8 +63,8 @@ http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
 #EXTINF:-1 tvg-id="F1·Formula" tvg-chno="1355" tvg-name="F1·Formula" tvg-group="体育综合" group-title="体育综合",F1·Formula
 https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
-#EXTINF:-1 tvg-id="CCTV高尔夫·网球" tvg-chno="1356" tvg-name="CCTV高尔夫·网球" tvg-group="体育综合" group-title="体育综合",CCTV高尔夫·网球
-http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="F1·TeleFormula" tvg-chno="1356" tvg-name="F1·TeleFormula" tvg-group="体育综合" group-title="体育综合",F1·TeleFormula
+https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 #EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1357" tvg-name="Tennis Channel" tvg-group="体育综合" group-title="体育综合",Tennis Channel
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
 #EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1358" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
