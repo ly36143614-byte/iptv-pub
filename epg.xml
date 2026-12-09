@@ -95,8 +95,12 @@
     <title>布莱顿：布莱顿 vs 摩纳哥；本菲卡：本菲卡 vs OFI克里特；欧联杯：勒沃库森 vs 贝西克塔斯；欧联杯：AC米兰 vs 桑德兰；欧联杯：萨尔茨堡红牛 vs 布拉格斯巴达；欧联杯：皇家社会 vs 杜连斯；欧联杯：里昂 vs 圣吉罗斯；欧联杯：索菲亚列夫斯基 vs 利勒斯特罗姆；欧联杯：波兹南莱赫 vs 费伦茨瓦罗斯；欧联杯：伯恩茅斯 vs 比尔森胜利</title>
     <category>体育</category>
   </programme>
-  <programme start="20261211080000 +0800" stop="20261211100000 +0800" channel="赛程预告">
+  <programme start="20261211080000 +0800" stop="20261211083000 +0800" channel="赛程预告">
     <title>NBA：黄蜂 vs 尼克斯；魔术 vs 公牛；奇才 vs 步行者；76人 vs 活塞</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261211083000 +0800" stop="20261211103000 +0800" channel="赛程预告">
+    <title>NBA：篮网 vs 鹈鹕；热火 vs 骑士</title>
     <category>体育</category>
   </programme>
 </tv>
