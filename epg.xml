@@ -5,6 +5,7 @@
   <channel id="ESPN"><display-name>ESPN</display-name></channel>
   <channel id="NBA TV"><display-name>NBA TV</display-name></channel>
   <channel id="NBC"><display-name>NBC</display-name></channel>
+  <channel id="活塞"><display-name>活塞</display-name></channel>
   <channel id="赛程预告"><display-name>赛程预告</display-name></channel>
   <programme start="20261214020000 +0800" stop="20261214051948 +0800" channel="CBS">
     <title>Atlanta Falcons at Cleveland Browns（NFL）</title>
@@ -44,6 +45,10 @@
   </programme>
   <programme start="20261214092000 +0800" stop="20261214123948 +0800" channel="NBC">
     <title>Buffalo Bills at Green Bay Packers（NFL）</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261211080000 +0800" stop="20261211104012 +0800" channel="活塞">
+    <title>NBA：76人 vs 活塞</title>
     <category>体育</category>
   </programme>
   <programme start="20261209080000 +0800" stop="20261209103000 +0800" channel="赛程预告">
@@ -86,8 +91,12 @@
     <title>赫塔费：赫塔费 vs 莱塞斯卡尔德国际；里加：里加 vs 亚特兰大；弗赖堡：弗赖堡 vs 帕纳辛纳科斯；欧联杯：马赛 vs 塞尔塔；欧联杯：奥莫尼亚 vs 凯尔特人；欧联杯：雷恩 vs 萨格勒布迪纳摩；欧联杯：乔治罗尼亚 vs 水晶宫；欧联杯：贝尔谢巴夏普尔 vs 尤文图斯；欧联杯：采列 vs 奥林匹亚科斯；欧联杯：安德莱赫特 vs 霍芬海姆；欧联杯：亚拉腊-亚美尼亚 vs 奈梅亨；欧联杯：阿尔克马尔 vs 格拉茨风暴</title>
     <category>体育</category>
   </programme>
-  <programme start="20261211040000 +0800" stop="20261211060000 +0800" channel="赛程预告">
+  <programme start="20261211040000 +0800" stop="20261211080000 +0800" channel="赛程预告">
     <title>布莱顿：布莱顿 vs 摩纳哥；本菲卡：本菲卡 vs OFI克里特；欧联杯：勒沃库森 vs 贝西克塔斯；欧联杯：AC米兰 vs 桑德兰；欧联杯：萨尔茨堡红牛 vs 布拉格斯巴达；欧联杯：皇家社会 vs 杜连斯；欧联杯：里昂 vs 圣吉罗斯；欧联杯：索菲亚列夫斯基 vs 利勒斯特罗姆；欧联杯：波兹南莱赫 vs 费伦茨瓦罗斯；欧联杯：伯恩茅斯 vs 比尔森胜利</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261211080000 +0800" stop="20261211100000 +0800" channel="赛程预告">
+    <title>NBA：黄蜂 vs 尼克斯；魔术 vs 公牛；奇才 vs 步行者；76人 vs 活塞</title>
     <category>体育</category>
   </programme>
 </tv>
