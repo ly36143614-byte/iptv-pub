@@ -115,8 +115,12 @@
     <title>欧塞尔：欧塞尔 vs 图卢兹；乌迪内斯：乌迪内斯 vs 弗洛西诺内</title>
     <category>体育</category>
   </programme>
-  <programme start="20261212040000 +0800" stop="20261212060000 +0800" channel="赛程预告">
+  <programme start="20261212040000 +0800" stop="20261212090000 +0800" channel="赛程预告">
     <title>西甲：埃尔切 vs 塞维利亚</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261212090000 +0800" stop="20261212110000 +0800" channel="赛程预告">
+    <title>NBA：凯尔特人 vs 马刺</title>
     <category>体育</category>
   </programme>
 </tv>
