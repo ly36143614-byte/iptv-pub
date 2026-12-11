@@ -103,7 +103,7 @@
     <category>体育</category>
   </programme>
   <programme start="20261212223000 +0800" stop="20261212230000 +0800" channel="赛程预告">
-    <title>德甲：多特蒙德 vs 奥格斯堡；德甲：帕德博恩 vs 埃沃斯堡；德甲：帕德博恩 vs 埃尔沃斯贝格；科隆：科隆 vs RB莱比锡；德甲：斯图加特 vs 柏林联合</title>
+    <title>德甲：多特蒙德 vs 奥格斯堡；德甲：帕德博恩 vs 埃沃斯堡；科隆：科隆 vs RB莱比锡；德甲：帕德博恩 vs 埃尔沃斯贝格；德甲：斯图加特 vs 柏林联合</title>
     <category>体育</category>
   </programme>
   <programme start="20261212230000 +0800" stop="20261212231500 +0800" channel="赛程预告">
@@ -206,8 +206,12 @@
     <title>西甲：马竞 vs 巴伦西亚；马德里竞技 vs 瓦伦西亚</title>
     <category>体育</category>
   </programme>
-  <programme start="20261213213000 +0800" stop="20261213233000 +0800" channel="赛程预告">
+  <programme start="20261213213000 +0800" stop="20261213220000 +0800" channel="赛程预告">
     <title>荷甲：格罗宁根 vs 费耶诺德</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261213220000 +0800" stop="20261214000000 +0800" channel="赛程预告">
+    <title>法甲：洛里昂 vs 里尔；意甲：国际米兰 vs 都灵；布莱顿：布莱顿 vs 埃弗顿；英超：桑德兰 vs 诺丁汉森林；英超：阿森纳 vs 伯恩茅斯</title>
     <category>体育</category>
   </programme>
 </tv>
