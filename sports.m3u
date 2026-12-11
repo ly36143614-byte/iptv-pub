@@ -21,6 +21,8 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-id="山东 vs 上海·咪咕高清·720P" tvg-chno="1103" tvg-name="山东 vs 上海·咪咕高清·720P" tvg-group="篮球" group-title="篮球",山东 vs 上海·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E5%B1%B1%E4%B8%9C%20vs%20%E4%B8%8A%E6%B5%B7%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="广厦 vs 北控·咪咕高清·720P" tvg-chno="1104" tvg-name="广厦 vs 北控·咪咕高清·720P" tvg-group="篮球" group-title="篮球",广厦 vs 北控·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E5%B9%BF%E5%8E%A6%20vs%20%E5%8C%97%E6%8E%A7%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="珀斯光荣 vs 墨尔本城·1080P原声" tvg-chno="1201" tvg-name="珀斯光荣 vs 墨尔本城·1080P原声" tvg-group="足球1080" group-title="足球1080",珀斯光荣 vs 墨尔本城·1080P原声
 http://192.168.5.35:35456/jh/%E7%8F%80%E6%96%AF%E5%85%89%E8%8D%A3%20vs%20%E5%A2%A8%E5%B0%94%E6%9C%AC%E5%9F%8E%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
