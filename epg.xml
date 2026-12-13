@@ -267,8 +267,12 @@
     <title>NBA：凯尔特人 vs 奇才</title>
     <category>体育</category>
   </programme>
-  <programme start="20261215090000 +0800" stop="20261215110000 +0800" channel="赛程预告">
+  <programme start="20261215090000 +0800" stop="20261215093000 +0800" channel="赛程预告">
     <title>NBA：公牛 vs 热火；独行侠 vs 雄鹿；灰熊 vs 勇士</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261215093000 +0800" stop="20261215113000 +0800" channel="赛程预告">
+    <title>NBA：火箭 vs 尼克斯</title>
     <category>体育</category>
   </programme>
 </tv>
