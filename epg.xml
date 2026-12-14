@@ -164,15 +164,19 @@
     <category>体育</category>
   </programme>
   <programme start="20261216040000 +0800" stop="20261216090000 +0800" channel="赛程预告">
-    <title>博洛尼亚：博洛尼亚 vs 巴勒莫；比利亚雷亚尔：安特克拉 vs 比利亚雷亚尔；塞维利亚：卡塔赫纳 vs 塞维利亚；巴塞罗那：萨拉戈萨 vs 巴塞罗那；曼城：曼城 vs 布拉德福德</title>
+    <title>博洛尼亚：博洛尼亚 vs 巴勒莫；塞维利亚：卡塔赫纳 vs 塞维利亚；比利亚雷亚尔：安特克拉 vs 比利亚雷亚尔；巴塞罗那：萨拉戈萨 vs 巴塞罗那；曼城：曼城 vs 布拉德福德</title>
     <category>体育</category>
   </programme>
   <programme start="20261216090000 +0800" stop="20261216120000 +0800" channel="赛程预告">
     <title>NBA：骑士 vs 马刺</title>
     <category>体育</category>
   </programme>
-  <programme start="20261216120000 +0800" stop="20261216140000 +0800" channel="赛程预告">
+  <programme start="20261216120000 +0800" stop="20261216150000 +0800" channel="赛程预告">
     <title>NBA：开拓者 vs 掘金</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261216150000 +0800" stop="20261216170000 +0800" channel="赛程预告">
+    <title>足球：湖北U18 vs 天津U18</title>
     <category>体育</category>
   </programme>
 </tv>
