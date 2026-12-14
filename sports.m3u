@@ -33,11 +33,9 @@ http://192.168.5.35:35456/jh/%E8%BE%BD%E5%AE%81%20vs%20%E5%A4%A9%E6%B4%A5%C2%B7%
 http://192.168.5.35:35456/jh/%E6%B1%9F%E8%8B%8F%20vs%20%E6%B5%99%E6%B1%9F%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
 #EXTINF:-1 tvg-id="江苏 vs 浙江·咪咕高清·720P" tvg-chno="1109" tvg-name="江苏 vs 浙江·咪咕高清·720P" tvg-group="篮球" group-title="篮球",江苏 vs 浙江·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E6%B1%9F%E8%8B%8F%20vs%20%E6%B5%99%E6%B1%9F%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="北京 vs 福建·1080P原声" tvg-chno="1201" tvg-name="北京 vs 福建·1080P原声" tvg-group="足球1080" group-title="足球1080",北京 vs 福建·1080P原声
-http://192.168.5.35:35456/jh/%E5%8C%97%E4%BA%AC%20vs%20%E7%A6%8F%E5%BB%BA%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="北京 vs 福建·咪咕高清·720P" tvg-chno="1202" tvg-name="北京 vs 福建·咪咕高清·720P" tvg-group="足球" group-title="足球",北京 vs 福建·咪咕高清·720P
+#EXTINF:-1 tvg-id="北京 vs 福建·咪咕高清·720P" tvg-chno="1201" tvg-name="北京 vs 福建·咪咕高清·720P" tvg-group="足球" group-title="足球",北京 vs 福建·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E5%8C%97%E4%BA%AC%20vs%20%E7%A6%8F%E5%BB%BA%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="万隆 vs 斯莱曼·1080P原声" tvg-chno="1203" tvg-name="万隆 vs 斯莱曼·1080P原声" tvg-group="足球1080" group-title="足球1080",万隆 vs 斯莱曼·1080P原声
+#EXTINF:-1 tvg-id="万隆 vs 斯莱曼·1080P原声" tvg-chno="1202" tvg-name="万隆 vs 斯莱曼·1080P原声" tvg-group="足球1080" group-title="足球1080",万隆 vs 斯莱曼·1080P原声
 http://192.168.5.35:35456/jh/%E4%B8%87%E9%9A%86%20vs%20%E6%96%AF%E8%8E%B1%E6%9B%BC%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
