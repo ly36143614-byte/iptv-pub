@@ -19,6 +19,10 @@ http://192.168.5.35:35456/team/%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%89
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="ESPN" tvg-chno="1102" tvg-name="ESPN" tvg-group="篮球" group-title="篮球",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+#EXTINF:-1 tvg-id="UC首都女篮 vs 悉尼火焰女篮·1080P原声" tvg-chno="1201" tvg-name="UC首都女篮 vs 悉尼火焰女篮·1080P原声" tvg-group="足球1080" group-title="足球1080",UC首都女篮 vs 悉尼火焰女篮·1080P原声
+http://192.168.5.35:35456/jh/UC%E9%A6%96%E9%83%BD%E5%A5%B3%E7%AF%AE%20vs%20%E6%82%89%E5%B0%BC%E7%81%AB%E7%84%B0%E5%A5%B3%E7%AF%AE%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
+#EXTINF:-1 tvg-id="武里南野马 vs 菲律宾Ola物流·1080P原声" tvg-chno="1202" tvg-name="武里南野马 vs 菲律宾Ola物流·1080P原声" tvg-group="足球1080" group-title="足球1080",武里南野马 vs 菲律宾Ola物流·1080P原声
+http://192.168.5.35:35456/jh/%E6%AD%A6%E9%87%8C%E5%8D%97%E9%87%8E%E9%A9%AC%20vs%20%E8%8F%B2%E5%BE%8B%E5%AE%BEOla%E7%89%A9%E6%B5%81%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NFL·NBC" tvg-chno="1302" tvg-name="NFL·NBC" tvg-group="综合体育" group-title="综合体育",NFL·NBC
