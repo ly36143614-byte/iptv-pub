@@ -54,36 +54,12 @@
     <title>Los Angeles Lakers at Denver Nuggets（NBA）</title>
     <category>体育</category>
   </programme>
-  <programme start="20261216090000 +0800" stop="20261216114012 +0800" channel="NBC">
-    <title>San Antonio Spurs at Cleveland Cavaliers 已结束（NBA）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261216120000 +0800" stop="20261216144012 +0800" channel="NBC">
-    <title>Denver Nuggets at Portland Trail Blazers 已结束（NBA）</title>
-    <category>体育</category>
-  </programme>
   <programme start="20261221092000 +0800" stop="20261221123948 +0800" channel="NBC">
     <title>Detroit Lions at Minnesota Vikings（NFL）</title>
     <category>体育</category>
   </programme>
   <programme start="20261217080000 +0800" stop="20261217104012 +0800" channel="活塞">
     <title>NBA：活塞 vs 太阳</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261217000000 +0800" stop="20261217020000 +0800" channel="赛程预告">
-    <title>杯赛：巴黎圣曼 vs 马姆洛迪；巴黎圣日耳曼：巴黎圣日耳曼 vs 马梅洛迪日落；利雅得胜利：费哈 vs 利雅得胜利</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261217020000 +0800" stop="20261217033000 +0800" channel="赛程预告">
-    <title>皇家社会：雷乌斯 vs 皇家社会；阿拉维斯：赫罗纳 vs 阿拉维斯</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261217033000 +0800" stop="20261217040000 +0800" channel="赛程预告">
-    <title>英联赛杯：水晶宫 vs 桑德兰</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261217040000 +0800" stop="20261217080000 +0800" channel="赛程预告">
-    <title>英联赛杯：利物浦 vs 伯恩茅斯；意大利杯：那不勒斯 vs 佛罗伦萨；荷兰杯：埃因霍温 vs 维迪斯；奥萨苏纳：瑞欧马加达宏达 vs 奥萨苏纳；马德里竞技：阿罗萨 vs 马德里竞技；瓦伦西亚：圣安德鲁 vs 瓦伦西亚；拉科鲁尼亚：米兰德斯 vs 拉科鲁尼亚</title>
     <category>体育</category>
   </programme>
   <programme start="20261217080000 +0800" stop="20261217083000 +0800" channel="赛程预告">
@@ -114,12 +90,20 @@
     <title>利雅得体育：利雅得体育 vs 吉达联合</title>
     <category>体育</category>
   </programme>
-  <programme start="20261218000000 +0800" stop="20261218040000 +0800" channel="赛程预告">
+  <programme start="20261218000000 +0800" stop="20261218030000 +0800" channel="赛程预告">
     <title>足球：利雅得新月 vs 艾卜哈</title>
     <category>体育</category>
   </programme>
-  <programme start="20261218040000 +0800" stop="20261218080000 +0800" channel="赛程预告">
-    <title>布莱顿：帕纳辛纳科斯 vs 布莱顿；赫塔费：阿贾克斯 vs 赫塔费；弗赖堡：考诺萨基列斯 vs 弗赖堡；亚特兰大：亚特兰大 vs 米亚尔比；摩纳哥：摩纳哥 vs 林肯红魔；毕尔巴鄂竞技：格拉纳达 vs 毕尔巴鄂竞技；皇家马德里：皇家阿维拉 vs 皇家马德里；埃弗顿：福利特伍德 vs 埃弗顿</title>
+  <programme start="20261218030000 +0800" stop="20261218040000 +0800" channel="赛程预告">
+    <title>足球：莱里亚 vs 波尔图</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261218040000 +0800" stop="20261218044500 +0800" channel="赛程预告">
+    <title>布莱顿：帕纳辛纳科斯 vs 布莱顿；赫塔费：阿贾克斯 vs 赫塔费；弗赖堡：考诺萨基列斯 vs 弗赖堡；亚特兰大：亚特兰大 vs 米亚尔比；摩纳哥：摩纳哥 vs 林肯红魔；足球：贝尔格莱德红星 vs 特拉布宗；毕尔巴鄂竞技：格拉纳达 vs 毕尔巴鄂竞技；皇家马德里：皇家阿维拉 vs 皇家马德里；埃弗顿：福利特伍德 vs 埃弗顿</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261218044500 +0800" stop="20261218080000 +0800" channel="赛程预告">
+    <title>本菲卡：本菲卡 vs 通德拉</title>
     <category>体育</category>
   </programme>
   <programme start="20261218080000 +0800" stop="20261218100000 +0800" channel="赛程预告">
@@ -130,8 +114,28 @@
     <title>NBA：掘金 vs 老鹰</title>
     <category>体育</category>
   </programme>
-  <programme start="20261218190000 +0800" stop="20261218210000 +0800" channel="赛程预告">
+  <programme start="20261218190000 +0800" stop="20261219010000 +0800" channel="赛程预告">
     <title>足球：辽宁U18 vs 湖北U18</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261219010000 +0800" stop="20261219013000 +0800" channel="赛程预告">
+    <title>尼斯：尼斯 vs 图卢兹</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261219013000 +0800" stop="20261219033000 +0800" channel="赛程预告">
+    <title>弗洛西诺内：弗洛西诺内 vs 拉齐奥</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261219033000 +0800" stop="20261219034500 +0800" channel="赛程预告">
+    <title>德甲：拜仁慕尼黑 vs 不莱梅</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261219034500 +0800" stop="20261219040000 +0800" channel="赛程预告">
+    <title>巴奥尼：巴奥尼 vs 昂热；洛里昂：波德拉斯 vs 洛里昂；意甲：莱切 vs 国际米兰</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261219040000 +0800" stop="20261219060000 +0800" channel="赛程预告">
+    <title>斯特拉斯堡：奥博劳特巴什 vs 斯特拉斯堡</title>
     <category>体育</category>
   </programme>
 </tv>
