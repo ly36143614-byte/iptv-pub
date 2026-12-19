@@ -19,8 +19,12 @@ http://192.168.5.35:35456/team/%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%89
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="ESPN" tvg-chno="1102" tvg-name="ESPN" tvg-group="篮球" group-title="篮球",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+#EXTINF:-1 tvg-id="广东 vs 北控·咪咕高清·720P" tvg-chno="1103" tvg-name="广东 vs 北控·咪咕高清·720P" tvg-group="篮球" group-title="篮球",广东 vs 北控·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E5%B9%BF%E4%B8%9C%20vs%20%E5%8C%97%E6%8E%A7%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="科尼亚 vs 埃于普体育·1080P原声" tvg-chno="1201" tvg-name="科尼亚 vs 埃于普体育·1080P原声" tvg-group="足球1080" group-title="足球1080",科尼亚 vs 埃于普体育·1080P原声
 http://192.168.5.35:35456/jh/%E7%A7%91%E5%B0%BC%E4%BA%9A%20vs%20%E5%9F%83%E4%BA%8E%E6%99%AE%E4%BD%93%E8%82%B2%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
+#EXTINF:-1 tvg-id="福建 vs 浙江·咪咕高清·720P" tvg-chno="1202" tvg-name="福建 vs 浙江·咪咕高清·720P" tvg-group="足球" group-title="足球",福建 vs 浙江·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E7%A6%8F%E5%BB%BA%20vs%20%E6%B5%99%E6%B1%9F%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NFL·NBC" tvg-chno="1302" tvg-name="NFL·NBC" tvg-group="综合体育" group-title="综合体育",NFL·NBC
