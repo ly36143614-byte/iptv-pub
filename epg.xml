@@ -62,10 +62,6 @@
     <title>NBA：凯尔特人 vs 活塞</title>
     <category>体育</category>
   </programme>
-  <programme start="20261219090000 +0800" stop="20261219100000 +0800" channel="赛程预告">
-    <title>NBA：热火 vs 快船；灰熊 vs 火箭；雄鹿 vs 太阳；森林狼 vs 湖人；鹈鹕 vs 国王；马刺 vs 公牛</title>
-    <category>体育</category>
-  </programme>
   <programme start="20261219100000 +0800" stop="20261219130000 +0800" channel="赛程预告">
     <title>MLS：温哥华白浪 vs 新英格兰革命</title>
     <category>体育</category>
@@ -91,7 +87,7 @@
     <category>体育</category>
   </programme>
   <programme start="20261219203000 +0800" stop="20261219210000 +0800" channel="赛程预告">
-    <title>英超：布伦特 vs 纽卡斯尔；布伦特福德 vs 纽卡斯尔联</title>
+    <title>英超：布伦特 vs 纽卡斯尔；英冠：伯明翰 vs 西汉姆联；英超：布伦特福德 vs 纽卡斯尔联</title>
     <category>体育</category>
   </programme>
   <programme start="20261219210000 +0800" stop="20261219220000 +0800" channel="赛程预告">
@@ -183,7 +179,7 @@
     <category>体育</category>
   </programme>
   <programme start="20261220220000 +0800" stop="20261220223000 +0800" channel="赛程预告">
-    <title>英超：桑德兰 vs 水晶宫；意甲：威尼斯 vs 蒙扎；意甲：都灵 vs 卡利亚里；英超：布莱顿 vs 伊普斯维奇；英超：诺丁汉森林 vs 埃弗顿</title>
+    <title>英超：桑德兰 vs 水晶宫；英超：诺丁汉 vs 埃弗顿；意甲：威尼斯 vs 蒙扎；意甲：都灵 vs 卡利亚里；英超：布莱顿 vs 伊普斯维奇；英超：诺丁汉森林 vs 埃弗顿</title>
     <category>体育</category>
   </programme>
   <programme start="20261220223000 +0800" stop="20261220231500 +0800" channel="赛程预告">
@@ -252,6 +248,10 @@
   </programme>
   <programme start="20261221090000 +0800" stop="20261221110000 +0800" channel="赛程预告">
     <title>NBA：凯尔特人 vs 活塞；雄鹿 vs 勇士</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261221110000 +0800" stop="20261221130000 +0800" channel="赛程预告">
+    <title>NBA：快船 vs 步行者</title>
     <category>体育</category>
   </programme>
 </tv>
