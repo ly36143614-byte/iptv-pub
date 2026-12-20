@@ -1,48 +1,54 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="赛程预告" tvg-chno="1" tvg-name="赛程预告" tvg-group="赛程" group-title="赛程",赛程预告
 http://192.168.5.35:35456/sched.m3u8
-#EXTINF:-1 tvg-id="曼联" tvg-chno="1001" tvg-name="曼联" tvg-group="关注" group-title="关注",曼联｜12-21 00:30 阿森纳
+#EXTINF:-1 tvg-id="曼联" tvg-chno="1001" tvg-name="曼联" tvg-group="关注" group-title="关注",曼联
 http://192.168.5.35:35456/team/%E6%9B%BC%E8%81%94
-#EXTINF:-1 tvg-id="曼城" tvg-chno="1002" tvg-name="曼城" tvg-group="关注" group-title="关注",曼城｜12-27 04:00 纽卡斯尔联
+#EXTINF:-1 tvg-id="曼城" tvg-chno="1002" tvg-name="曼城" tvg-group="关注" group-title="关注",曼城
 http://192.168.5.35:35456/team/%E6%9B%BC%E5%9F%8E
-#EXTINF:-1 tvg-id="拜仁" tvg-chno="1003" tvg-name="拜仁" tvg-group="关注" group-title="关注",拜仁｜赛程更新中
+#EXTINF:-1 tvg-id="拜仁" tvg-chno="1003" tvg-name="拜仁" tvg-group="关注" group-title="关注",拜仁
 http://192.168.5.35:35456/team/%E6%8B%9C%E4%BB%81
-#EXTINF:-1 tvg-id="皇马" tvg-chno="1004" tvg-name="皇马" tvg-group="关注" group-title="关注",皇马｜12-21 02:00 萨拉戈萨
+#EXTINF:-1 tvg-id="皇马" tvg-chno="1004" tvg-name="皇马" tvg-group="关注" group-title="关注",皇马
 http://192.168.5.35:35456/team/%E7%9A%87%E9%A9%AC
-#EXTINF:-1 tvg-id="北京首钢" tvg-chno="1005" tvg-name="北京首钢" tvg-group="关注" group-title="关注",北京首钢｜12-22 19:35 江苏
+#EXTINF:-1 tvg-id="北京首钢" tvg-chno="1005" tvg-name="北京首钢" tvg-group="关注" group-title="关注",北京首钢
 http://192.168.5.35:35456/team/%E5%8C%97%E4%BA%AC%E9%A6%96%E9%92%A2
-#EXTINF:-1 tvg-id="活塞" tvg-chno="1006" tvg-name="活塞" tvg-group="关注" group-title="关注",活塞｜12-21 09:00 凯尔特人
+#EXTINF:-1 tvg-id="活塞" tvg-chno="1006" tvg-name="活塞" tvg-group="关注" group-title="关注",活塞
 http://192.168.5.35:35456/team/%E6%B4%BB%E5%A1%9E
-#EXTINF:-1 tvg-id="北京国安" tvg-chno="1007" tvg-name="北京国安" tvg-group="关注" group-title="关注",北京国安｜赛程更新中
+#EXTINF:-1 tvg-id="北京国安" tvg-chno="1007" tvg-name="北京国安" tvg-group="关注" group-title="关注",北京国安
 http://192.168.5.35:35456/team/%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%89
 #EXTINF:-1 tvg-id="NBA TV" tvg-chno="1101" tvg-name="NBA TV" tvg-group="篮球" group-title="篮球",NBA TV
 http://23.237.104.106:8080/USA_NBA/index.m3u8
-#EXTINF:-1 tvg-id="上海 vs 江苏·咪咕高清·720P" tvg-chno="1102" tvg-name="上海 vs 江苏·咪咕高清·720P" tvg-group="篮球" group-title="篮球",上海 vs 江苏·咪咕高清·720P
-http://192.168.5.35:35456/jh/%E4%B8%8A%E6%B5%B7%20vs%20%E6%B1%9F%E8%8B%8F%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="青岛 vs 宁波·咪咕高清·720P" tvg-chno="1103" tvg-name="青岛 vs 宁波·咪咕高清·720P" tvg-group="篮球" group-title="篮球",青岛 vs 宁波·咪咕高清·720P
-http://192.168.5.35:35456/jh/%E9%9D%92%E5%B2%9B%20vs%20%E5%AE%81%E6%B3%A2%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="山东 vs 深圳·咪咕高清·720P" tvg-chno="1104" tvg-name="山东 vs 深圳·咪咕高清·720P" tvg-group="篮球" group-title="篮球",山东 vs 深圳·咪咕高清·720P
-http://192.168.5.35:35456/jh/%E5%B1%B1%E4%B8%9C%20vs%20%E6%B7%B1%E5%9C%B3%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="北京 vs 辽宁·咪咕高清·720P" tvg-chno="1105" tvg-name="北京 vs 辽宁·咪咕高清·720P" tvg-group="篮球" group-title="篮球",北京 vs 辽宁·咪咕高清·720P
-http://192.168.5.35:35456/jh/%E5%8C%97%E4%BA%AC%20vs%20%E8%BE%BD%E5%AE%81%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="天津 vs 吉林·咪咕高清·720P" tvg-chno="1106" tvg-name="天津 vs 吉林·咪咕高清·720P" tvg-group="篮球" group-title="篮球",天津 vs 吉林·咪咕高清·720P
-http://192.168.5.35:35456/jh/%E5%A4%A9%E6%B4%A5%20vs%20%E5%90%89%E6%9E%97%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="佛罗伦萨 vs 博洛尼亚·咪咕高清·720P" tvg-chno="1201" tvg-name="佛罗伦萨 vs 博洛尼亚·咪咕高清·720P" tvg-group="足球" group-title="足球",佛罗伦萨 vs 博洛尼亚·咪咕高清·720P
-http://192.168.5.35:35456/jh/%E4%BD%9B%E7%BD%97%E4%BC%A6%E8%90%A8%20vs%20%E5%8D%9A%E6%B4%9B%E5%B0%BC%E4%BA%9A%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="费耶诺德 vs 特温特·1080P原声" tvg-chno="1202" tvg-name="费耶诺德 vs 特温特·1080P原声" tvg-group="足球1080" group-title="足球1080",费耶诺德 vs 特温特·1080P原声
-http://192.168.5.35:35456/jh/%E8%B4%B9%E8%80%B6%E8%AF%BA%E5%BE%B7%20vs%20%E7%89%B9%E6%B8%A9%E7%89%B9%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="里昂 vs 南锡·1080P原声" tvg-chno="1203" tvg-name="里昂 vs 南锡·1080P原声" tvg-group="足球1080" group-title="足球1080",里昂 vs 南锡·1080P原声
-http://192.168.5.35:35456/jh/%E9%87%8C%E6%98%82%20vs%20%E5%8D%97%E9%94%A1%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="巴列卡诺 vs 马拉加·咪咕高清·720P" tvg-chno="1204" tvg-name="巴列卡诺 vs 马拉加·咪咕高清·720P" tvg-group="足球" group-title="足球",巴列卡诺 vs 马拉加·咪咕高清·720P
-http://192.168.5.35:35456/jh/%E5%B7%B4%E5%88%97%E5%8D%A1%E8%AF%BA%20vs%20%E9%A9%AC%E6%8B%89%E5%8A%A0%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="坎布尔 vs 格罗宁根·1080P原声" tvg-chno="1205" tvg-name="坎布尔 vs 格罗宁根·1080P原声" tvg-group="足球1080" group-title="足球1080",坎布尔 vs 格罗宁根·1080P原声
-http://192.168.5.35:35456/jh/%E5%9D%8E%E5%B8%83%E5%B0%94%20vs%20%E6%A0%BC%E7%BD%97%E5%AE%81%E6%A0%B9%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="威尼斯 vs 蒙扎·1080P原声" tvg-chno="1206" tvg-name="威尼斯 vs 蒙扎·1080P原声" tvg-group="足球1080" group-title="足球1080",威尼斯 vs 蒙扎·1080P原声
-http://192.168.5.35:35456/jh/%E5%A8%81%E5%B0%BC%E6%96%AF%20vs%20%E8%92%99%E6%89%8E%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="威尼斯 vs 蒙扎·咪咕高清·720P" tvg-chno="1207" tvg-name="威尼斯 vs 蒙扎·咪咕高清·720P" tvg-group="足球" group-title="足球",威尼斯 vs 蒙扎·咪咕高清·720P
-http://192.168.5.35:35456/jh/%E5%A8%81%E5%B0%BC%E6%96%AF%20vs%20%E8%92%99%E6%89%8E%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="都灵 vs 卡利亚里·咪咕高清·720P" tvg-chno="1208" tvg-name="都灵 vs 卡利亚里·咪咕高清·720P" tvg-group="足球" group-title="足球",都灵 vs 卡利亚里·咪咕高清·720P
-http://192.168.5.35:35456/jh/%E9%83%BD%E7%81%B5%20vs%20%E5%8D%A1%E5%88%A9%E4%BA%9A%E9%87%8C%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="篮网 vs 奇才·咪咕高清·720P" tvg-chno="1102" tvg-name="篮网 vs 奇才·咪咕高清·720P" tvg-group="篮球" group-title="篮球",篮网 vs 奇才·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E7%AF%AE%E7%BD%91%20vs%20%E5%A5%87%E6%89%8D%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="篮网 vs 奇才·腾讯直播1" tvg-chno="1103" tvg-name="篮网 vs 奇才·腾讯直播1" tvg-group="篮球" group-title="篮球",篮网 vs 奇才·腾讯直播1
+http://192.168.5.35:35456/jh/%E7%AF%AE%E7%BD%91%20vs%20%E5%A5%87%E6%89%8D%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD1.m3u8
+#EXTINF:-1 tvg-id="猛龙 vs 火箭·咪咕高清·720P" tvg-chno="1104" tvg-name="猛龙 vs 火箭·咪咕高清·720P" tvg-group="篮球" group-title="篮球",猛龙 vs 火箭·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E7%8C%9B%E9%BE%99%20vs%20%E7%81%AB%E7%AE%AD%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="猛龙 vs 火箭·腾讯直播1" tvg-chno="1105" tvg-name="猛龙 vs 火箭·腾讯直播1" tvg-group="篮球" group-title="篮球",猛龙 vs 火箭·腾讯直播1
+http://192.168.5.35:35456/jh/%E7%8C%9B%E9%BE%99%20vs%20%E7%81%AB%E7%AE%AD%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD1.m3u8
+#EXTINF:-1 tvg-id="灰熊 vs 太阳·腾讯直播1·720P" tvg-chno="1106" tvg-name="灰熊 vs 太阳·腾讯直播1·720P" tvg-group="篮球" group-title="篮球",灰熊 vs 太阳·腾讯直播1·720P
+http://192.168.5.35:35456/jh/%E7%81%B0%E7%86%8A%20vs%20%E5%A4%AA%E9%98%B3%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD1%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="灰熊 vs 太阳·咪咕高清·720P" tvg-chno="1107" tvg-name="灰熊 vs 太阳·咪咕高清·720P" tvg-group="篮球" group-title="篮球",灰熊 vs 太阳·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E7%81%B0%E7%86%8A%20vs%20%E5%A4%AA%E9%98%B3%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="骑士 vs 爵士·腾讯直播3·1080P" tvg-chno="1108" tvg-name="骑士 vs 爵士·腾讯直播3·1080P" tvg-group="篮球1080" group-title="篮球1080",骑士 vs 爵士·腾讯直播3·1080P
+http://192.168.5.35:35456/jh/%E9%AA%91%E5%A3%AB%20vs%20%E7%88%B5%E5%A3%AB%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD3%C2%B71080P.m3u8
+#EXTINF:-1 tvg-id="骑士 vs 爵士·腾讯直播1·720P" tvg-chno="1109" tvg-name="骑士 vs 爵士·腾讯直播1·720P" tvg-group="篮球" group-title="篮球",骑士 vs 爵士·腾讯直播1·720P
+http://192.168.5.35:35456/jh/%E9%AA%91%E5%A3%AB%20vs%20%E7%88%B5%E5%A3%AB%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD1%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="骑士 vs 爵士·腾讯直播2·720P" tvg-chno="1110" tvg-name="骑士 vs 爵士·腾讯直播2·720P" tvg-group="篮球" group-title="篮球",骑士 vs 爵士·腾讯直播2·720P
+http://192.168.5.35:35456/jh/%E9%AA%91%E5%A3%AB%20vs%20%E7%88%B5%E5%A3%AB%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD2%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="骑士 vs 爵士·咪咕高清·720P" tvg-chno="1111" tvg-name="骑士 vs 爵士·咪咕高清·720P" tvg-group="篮球" group-title="篮球",骑士 vs 爵士·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E9%AA%91%E5%A3%AB%20vs%20%E7%88%B5%E5%A3%AB%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="骑士 vs 爵士·1080P原声" tvg-chno="1112" tvg-name="骑士 vs 爵士·1080P原声" tvg-group="篮球1080" group-title="篮球1080",骑士 vs 爵士·1080P原声
+http://192.168.5.35:35456/jh/%E9%AA%91%E5%A3%AB%20vs%20%E7%88%B5%E5%A3%AB%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
+#EXTINF:-1 tvg-id="热火 vs 国王·1080P原声" tvg-chno="1113" tvg-name="热火 vs 国王·1080P原声" tvg-group="篮球1080" group-title="篮球1080",热火 vs 国王·1080P原声
+http://192.168.5.35:35456/jh/%E7%83%AD%E7%81%AB%20vs%20%E5%9B%BD%E7%8E%8B%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
+#EXTINF:-1 tvg-id="热火 vs 国王·腾讯直播1·720P" tvg-chno="1114" tvg-name="热火 vs 国王·腾讯直播1·720P" tvg-group="篮球" group-title="篮球",热火 vs 国王·腾讯直播1·720P
+http://192.168.5.35:35456/jh/%E7%83%AD%E7%81%AB%20vs%20%E5%9B%BD%E7%8E%8B%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD1%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="热火 vs 国王·咪咕高清·720P" tvg-chno="1115" tvg-name="热火 vs 国王·咪咕高清·720P" tvg-group="篮球" group-title="篮球",热火 vs 国王·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E7%83%AD%E7%81%AB%20vs%20%E5%9B%BD%E7%8E%8B%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="老鹰 vs 雷霆·腾讯直播1" tvg-chno="1116" tvg-name="老鹰 vs 雷霆·腾讯直播1" tvg-group="篮球" group-title="篮球",老鹰 vs 雷霆·腾讯直播1
+http://192.168.5.35:35456/jh/%E8%80%81%E9%B9%B0%20vs%20%E9%9B%B7%E9%9C%86%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD1.m3u8
+#EXTINF:-1 tvg-id="鹈鹕 vs 马刺·腾讯直播1" tvg-chno="1117" tvg-name="鹈鹕 vs 马刺·腾讯直播1" tvg-group="篮球" group-title="篮球",鹈鹕 vs 马刺·腾讯直播1
+http://192.168.5.35:35456/jh/%E9%B9%88%E9%B9%95%20vs%20%E9%A9%AC%E5%88%BA%C2%B7%E8%85%BE%E8%AE%AF%E7%9B%B4%E6%92%AD1.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NFL·NBC" tvg-chno="1302" tvg-name="NFL·NBC" tvg-group="综合体育" group-title="综合体育",NFL·NBC
@@ -61,35 +67,29 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NBC" tvg-chno="1353" tvg-name="NBC" tvg-group="体育综合" group-title="体育综合",NBC
 http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
-#EXTINF:-1 tvg-id="F1·TeleFormula" tvg-chno="1354" tvg-name="F1·TeleFormula" tvg-group="体育综合" group-title="体育综合",F1·TeleFormula
+#EXTINF:-1 tvg-id="F1·Formula" tvg-chno="1354" tvg-name="F1·Formula" tvg-group="体育综合" group-title="体育综合",F1·Formula
+https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
+#EXTINF:-1 tvg-id="F1·TeleFormula" tvg-chno="1355" tvg-name="F1·TeleFormula" tvg-group="体育综合" group-title="体育综合",F1·TeleFormula
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
-#EXTINF:-1 tvg-id="CCTV高尔夫·网球" tvg-chno="1355" tvg-name="CCTV高尔夫·网球" tvg-group="体育综合" group-title="体育综合",CCTV高尔夫·网球
+#EXTINF:-1 tvg-id="CCTV高尔夫·网球" tvg-chno="1356" tvg-name="CCTV高尔夫·网球" tvg-group="体育综合" group-title="体育综合",CCTV高尔夫·网球
 http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1356" tvg-name="Tennis Channel" tvg-group="体育综合" group-title="体育综合",Tennis Channel
+#EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1357" tvg-name="Tennis Channel" tvg-group="体育综合" group-title="体育综合",Tennis Channel
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
-#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1357" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
+#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1358" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 tvg-id="12-20 黄蜂 vs 开拓者" tvg-chno="1501" tvg-name="12-20 黄蜂 vs 开拓者" tvg-group="NBA回放" group-title="NBA回放",12-20 黄蜂 vs 开拓者
 http://192.168.5.35:8098/f/2026-12-20%20%E9%BB%84%E8%9C%82%20vs%20%E5%BC%80%E6%8B%93%E8%80%85.mkv
-#EXTINF:-1 tvg-id="12-20 菲律宾电信TNT vs 公路勇士" tvg-chno="1502" tvg-name="12-20 菲律宾电信TNT vs 公路勇士" tvg-group="NBA回放" group-title="NBA回放",12-20 菲律宾电信TNT vs 公路勇士
+#EXTINF:-1 tvg-id="12-20 阿伯丁 vs 凯尔特人" tvg-chno="1502" tvg-name="12-20 阿伯丁 vs 凯尔特人" tvg-group="NBA回放" group-title="NBA回放",12-20 阿伯丁 vs 凯尔特人
+http://192.168.5.35:8098/f/2026-12-20%20%E9%98%BF%E4%BC%AF%E4%B8%81%20vs%20%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA.mkv
+#EXTINF:-1 tvg-id="12-20 菲律宾电信TNT vs 公路勇士" tvg-chno="1503" tvg-name="12-20 菲律宾电信TNT vs 公路勇士" tvg-group="NBA回放" group-title="NBA回放",12-20 菲律宾电信TNT vs 公路勇士
 http://192.168.5.35:8098/f/2026-12-20%20%E8%8F%B2%E5%BE%8B%E5%AE%BE%E7%94%B5%E4%BF%A1TNT%20vs%20%E5%85%AC%E8%B7%AF%E5%8B%87%E5%A3%AB.mkv
-#EXTINF:-1 tvg-id="12-20 独行侠 vs 公牛" tvg-chno="1503" tvg-name="12-20 独行侠 vs 公牛" tvg-group="NBA回放" group-title="NBA回放",12-20 独行侠 vs 公牛
+#EXTINF:-1 tvg-id="12-20 独行侠 vs 公牛" tvg-chno="1504" tvg-name="12-20 独行侠 vs 公牛" tvg-group="NBA回放" group-title="NBA回放",12-20 独行侠 vs 公牛
 http://192.168.5.35:8098/f/2026-12-20%20%E7%8B%AC%E8%A1%8C%E4%BE%A0%20vs%20%E5%85%AC%E7%89%9B.mkv
-#EXTINF:-1 tvg-id="12-20 掘金 vs 湖人" tvg-chno="1504" tvg-name="12-20 掘金 vs 湖人" tvg-group="NBA回放" group-title="NBA回放",12-20 掘金 vs 湖人
+#EXTINF:-1 tvg-id="12-20 掘金 vs 湖人" tvg-chno="1505" tvg-name="12-20 掘金 vs 湖人" tvg-group="NBA回放" group-title="NBA回放",12-20 掘金 vs 湖人
 http://192.168.5.35:8098/f/2026-12-20%20%E6%8E%98%E9%87%91%20vs%20%E6%B9%96%E4%BA%BA.mkv
-#EXTINF:-1 tvg-id="12-20 广岛蜻蜓 vs 信州勇士" tvg-chno="1505" tvg-name="12-20 广岛蜻蜓 vs 信州勇士" tvg-group="NBA回放" group-title="NBA回放",12-20 广岛蜻蜓 vs 信州勇士
+#EXTINF:-1 tvg-id="12-20 广岛蜻蜓 vs 信州勇士" tvg-chno="1506" tvg-name="12-20 广岛蜻蜓 vs 信州勇士" tvg-group="NBA回放" group-title="NBA回放",12-20 广岛蜻蜓 vs 信州勇士
 http://192.168.5.35:8098/f/2026-12-20%20%E5%B9%BF%E5%B2%9B%E8%9C%BB%E8%9C%93%20vs%20%E4%BF%A1%E5%B7%9E%E5%8B%87%E5%A3%AB.mkv
-#EXTINF:-1 tvg-id="12-20 伊拉瓦拉老鹰 vs 墨尔本联" tvg-chno="1506" tvg-name="12-20 伊拉瓦拉老鹰 vs 墨尔本联" tvg-group="NBA回放" group-title="NBA回放",12-20 伊拉瓦拉老鹰 vs 墨尔本联
+#EXTINF:-1 tvg-id="12-20 伊拉瓦拉老鹰 vs 墨尔本联" tvg-chno="1507" tvg-name="12-20 伊拉瓦拉老鹰 vs 墨尔本联" tvg-group="NBA回放" group-title="NBA回放",12-20 伊拉瓦拉老鹰 vs 墨尔本联
 http://192.168.5.35:8098/f/2026-12-20%20%E4%BC%8A%E6%8B%89%E7%93%A6%E6%8B%89%E8%80%81%E9%B9%B0%20vs%20%E5%A2%A8%E5%B0%94%E6%9C%AC%E8%81%94.mkv
-#EXTINF:-1 tvg-id="12-20 三河海马 vs 岛根魔术" tvg-chno="1507" tvg-name="12-20 三河海马 vs 岛根魔术" tvg-group="NBA回放" group-title="NBA回放",12-20 三河海马 vs 岛根魔术
+#EXTINF:-1 tvg-id="12-20 三河海马 vs 岛根魔术" tvg-chno="1508" tvg-name="12-20 三河海马 vs 岛根魔术" tvg-group="NBA回放" group-title="NBA回放",12-20 三河海马 vs 岛根魔术
 http://192.168.5.35:8098/f/2026-12-20%20%E4%B8%89%E6%B2%B3%E6%B5%B7%E9%A9%AC%20vs%20%E5%B2%9B%E6%A0%B9%E9%AD%94%E6%9C%AF.mkv
-#EXTINF:-1 tvg-id="12-19 福冈黄蜂 vs 清水心跳" tvg-chno="1508" tvg-name="12-19 福冈黄蜂 vs 清水心跳" tvg-group="NBA回放" group-title="NBA回放",12-19 福冈黄蜂 vs 清水心跳
-http://192.168.5.35:8098/f/2026-12-19%20%E7%A6%8F%E5%86%88%E9%BB%84%E8%9C%82%20vs%20%E6%B8%85%E6%B0%B4%E5%BF%83%E8%B7%B3.mkv
-#EXTINF:-1 tvg-id="12-19 灰熊 vs 火箭.part.f30080" tvg-chno="1509" tvg-name="12-19 灰熊 vs 火箭.part.f30080" tvg-group="NBA回放" group-title="NBA回放",12-19 灰熊 vs 火箭.part.f30080
-http://192.168.5.35:8098/f/2026-12-19%20%E7%81%B0%E7%86%8A%20vs%20%E7%81%AB%E7%AE%AD.part.f30080.mp4
-#EXTINF:-1 tvg-id="12-19 森林狼 vs 湖人" tvg-chno="1510" tvg-name="12-19 森林狼 vs 湖人" tvg-group="NBA回放" group-title="NBA回放",12-19 森林狼 vs 湖人
-http://192.168.5.35:8098/f/2026-12-19%20%E6%A3%AE%E6%9E%97%E7%8B%BC%20vs%20%E6%B9%96%E4%BA%BA.mkv
-#EXTINF:-1 tvg-id="12-19 川崎前锋 vs 柏太阳神" tvg-chno="1511" tvg-name="12-19 川崎前锋 vs 柏太阳神" tvg-group="NBA回放" group-title="NBA回放",12-19 川崎前锋 vs 柏太阳神
-http://192.168.5.35:8098/f/2026-12-19%20%E5%B7%9D%E5%B4%8E%E5%89%8D%E9%94%8B%20vs%20%E6%9F%8F%E5%A4%AA%E9%98%B3%E7%A5%9E.mkv
-#EXTINF:-1 tvg-id="12-19 东南墨尔本凤凰 vs 悉尼国王" tvg-chno="1512" tvg-name="12-19 东南墨尔本凤凰 vs 悉尼国王" tvg-group="NBA回放" group-title="NBA回放",12-19 东南墨尔本凤凰 vs 悉尼国王
-http://192.168.5.35:8098/f/2026-12-19%20%E4%B8%9C%E5%8D%97%E5%A2%A8%E5%B0%94%E6%9C%AC%E5%87%A4%E5%87%B0%20vs%20%E6%82%89%E5%B0%BC%E5%9B%BD%E7%8E%8B.mkv
