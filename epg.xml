@@ -221,8 +221,12 @@
     <title>NBA：湖人 vs 步行者</title>
     <category>体育</category>
   </programme>
-  <programme start="20261222113000 +0800" stop="20261222133000 +0800" channel="赛程预告">
+  <programme start="20261222113000 +0800" stop="20261222150000 +0800" channel="赛程预告">
     <title>NBA：快船 vs 掘金</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261222150000 +0800" stop="20261222170000 +0800" channel="赛程预告">
+    <title>足球：U17女足亚洲杯 vs 抽签</title>
     <category>体育</category>
   </programme>
 </tv>
