@@ -69,10 +69,6 @@
     <title>NBA：凯尔特人 vs 活塞</title>
     <category>体育</category>
   </programme>
-  <programme start="20261221060000 +0800" stop="20261221070000 +0800" channel="赛程预告">
-    <title>足球：特维斯好友队 vs 博卡青年传奇队</title>
-    <category>体育</category>
-  </programme>
   <programme start="20261221070000 +0800" stop="20261221080000 +0800" channel="赛程预告">
     <title>NBA：骑士 vs 爵士；热火 vs 国王</title>
     <category>体育</category>
@@ -141,8 +137,12 @@
     <title>国际米兰：国际米兰 vs 拉齐奥</title>
     <category>体育</category>
   </programme>
-  <programme start="20261223044500 +0800" stop="20261223064500 +0800" channel="赛程预告">
+  <programme start="20261223044500 +0800" stop="20261223080000 +0800" channel="赛程预告">
     <title>葡超：葡萄牙体育 vs 埃斯托里尔</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261223080000 +0800" stop="20261223100000 +0800" channel="赛程预告">
+    <title>NBA：奇才 vs 猛龙</title>
     <category>体育</category>
   </programme>
 </tv>
