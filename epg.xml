@@ -5,30 +5,6 @@
   <channel id="NBC"><display-name>NBC</display-name></channel>
   <channel id="活塞"><display-name>活塞</display-name></channel>
   <channel id="赛程预告"><display-name>赛程预告</display-name></channel>
-  <programme start="20261221020000 +0800" stop="20261221051948 +0800" channel="CBS">
-    <title>Indianapolis Colts at Tennessee Titans 已结束（NFL）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261221020000 +0800" stop="20261221051948 +0800" channel="CBS">
-    <title>Cleveland Browns at New York Giants 已结束（NFL）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261221020000 +0800" stop="20261221051948 +0800" channel="CBS">
-    <title>Baltimore Ravens at Pittsburgh Steelers 已结束（NFL）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261221020000 +0800" stop="20261221051948 +0800" channel="CBS">
-    <title>Jacksonville Jaguars at Houston Texans 已结束（NFL）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261221052500 +0800" stop="20261221084448 +0800" channel="CBS">
-    <title>Denver Broncos at Las Vegas Raiders 已结束（NFL）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261221052500 +0800" stop="20261221084448 +0800" channel="CBS">
-    <title>Dallas Cowboys at Los Angeles Rams 已结束（NFL）</title>
-    <category>体育</category>
-  </programme>
   <programme start="20261228020000 +0800" stop="20261228051948 +0800" channel="CBS">
     <title>Tampa Bay Buccaneers at Atlanta Falcons（NFL）</title>
     <category>体育</category>
@@ -49,10 +25,6 @@
     <title>Indiana Pacers at Los Angeles Lakers（NBA）</title>
     <category>体育</category>
   </programme>
-  <programme start="20261221092000 +0800" stop="20261221123948 +0800" channel="NBC">
-    <title>Detroit Lions at Minnesota Vikings 已结束（NFL）</title>
-    <category>体育</category>
-  </programme>
   <programme start="20261223090000 +0800" stop="20261223114012 +0800" channel="NBC">
     <title>Detroit Pistons at Oklahoma City Thunder（NBA）</title>
     <category>体育</category>
@@ -67,26 +39,6 @@
   </programme>
   <programme start="20261223090000 +0800" stop="20261223114012 +0800" channel="活塞">
     <title>NBA：雷霆 vs 活塞</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261221224500 +0800" stop="20261222010000 +0800" channel="赛程预告">
-    <title>足球：利雅得体育 vs 利雅得新月</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261222010000 +0800" stop="20261222024500 +0800" channel="赛程预告">
-    <title>足球：吉达联合 vs 利雅得青年人；特拉布宗 vs 科贾埃利体育</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261222024500 +0800" stop="20261222040000 +0800" channel="赛程预告">
-    <title>葡超：里奥阿维 vs 本菲卡</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261222040000 +0800" stop="20261222044500 +0800" channel="赛程预告">
-    <title>英超：切尔西 vs 维拉；西甲：毕尔巴鄂 vs 贝蒂斯；西甲：毕尔巴鄂竞技 vs 皇家贝蒂斯；英超：切尔西 vs 阿斯顿维拉</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261222044500 +0800" stop="20261222080000 +0800" channel="赛程预告">
-    <title>葡超：法马利康 vs 波尔图</title>
     <category>体育</category>
   </programme>
   <programme start="20261222080000 +0800" stop="20261222083000 +0800" channel="赛程预告">
@@ -129,8 +81,16 @@
     <title>NBA：雷霆 vs 活塞</title>
     <category>体育</category>
   </programme>
-  <programme start="20261223113000 +0800" stop="20261223133000 +0800" channel="赛程预告">
+  <programme start="20261223113000 +0800" stop="20261224010000 +0800" channel="赛程预告">
     <title>NBA：勇士 vs 独行侠</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261224010000 +0800" stop="20261224013000 +0800" channel="赛程预告">
+    <title>利雅得胜利：利雅得胜利 vs 吉达国民</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261224013000 +0800" stop="20261224033000 +0800" channel="赛程预告">
+    <title>足球：加拉塔萨雷 vs 穆什体育</title>
     <category>体育</category>
   </programme>
 </tv>
