@@ -21,8 +21,8 @@
     <title>San Francisco 49ers at Kansas City Chiefs（NFL）</title>
     <category>体育</category>
   </programme>
-  <programme start="20261222110000 +0800" stop="20261222134012 +0800" channel="NBA TV">
-    <title>Indiana Pacers at Los Angeles Lakers 已结束（NBA）</title>
+  <programme start="20261227090000 +0800" stop="20261227114012 +0800" channel="NBA TV">
+    <title>Phoenix Suns at Dallas Mavericks（NBA）</title>
     <category>体育</category>
   </programme>
   <programme start="20261223090000 +0800" stop="20261223114012 +0800" channel="NBC">
@@ -43,18 +43,6 @@
   </programme>
   <programme start="20261224080000 +0800" stop="20261224104012 +0800" channel="活塞">
     <title>NBA：老鹰 vs 活塞</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261223024500 +0800" stop="20261223040000 +0800" channel="赛程预告">
-    <title>葡超：布拉加 vs 维塞乌</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261223040000 +0800" stop="20261223044500 +0800" channel="赛程预告">
-    <title>意超杯：国际米兰 vs 拉齐奥</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261223044500 +0800" stop="20261223080000 +0800" channel="赛程预告">
-    <title>葡超：里斯本 vs 埃斯托里；葡萄牙体育 vs 埃斯托里尔</title>
     <category>体育</category>
   </programme>
   <programme start="20261223080000 +0800" stop="20261223090000 +0800" channel="赛程预告">
@@ -97,8 +85,12 @@
     <title>NBA：湖人 vs 掘金；国王 vs 独行侠</title>
     <category>体育</category>
   </programme>
-  <programme start="20261224113000 +0800" stop="20261224133000 +0800" channel="赛程预告">
+  <programme start="20261224113000 +0800" stop="20261225000000 +0800" channel="赛程预告">
     <title>NBA：快船 vs 勇士</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225020000 +0800" channel="赛程预告">
+    <title>足球：特拉布宗 vs 锡巴特</title>
     <category>体育</category>
   </programme>
 </tv>
