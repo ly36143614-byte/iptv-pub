@@ -97,8 +97,12 @@
     <title>足球：加拉塔萨雷 vs 穆什体育</title>
     <category>体育</category>
   </programme>
-  <programme start="20261224080000 +0800" stop="20261224100000 +0800" channel="赛程预告">
+  <programme start="20261224080000 +0800" stop="20261224083000 +0800" channel="赛程预告">
     <title>NBA：老鹰 vs 活塞；魔术 vs 黄蜂；奇才 vs 骑士</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261224083000 +0800" stop="20261224103000 +0800" channel="赛程预告">
+    <title>NBA：凯尔特人 vs 开拓者；篮网 vs 马刺；热火 vs 公牛；尼克斯 vs 爵士；76人 vs 火箭</title>
     <category>体育</category>
   </programme>
 </tv>
