@@ -45,10 +45,6 @@
     <title>NBA：老鹰 vs 活塞</title>
     <category>体育</category>
   </programme>
-  <programme start="20261222090000 +0800" stop="20261222110000 +0800" channel="赛程预告">
-    <title>NBA：森林狼 vs 太阳；鹈鹕 vs 灰熊；马刺 vs 雄鹿</title>
-    <category>体育</category>
-  </programme>
   <programme start="20261222110000 +0800" stop="20261222113000 +0800" channel="赛程预告">
     <title>NBA：湖人 vs 步行者</title>
     <category>体育</category>
@@ -57,16 +53,20 @@
     <title>NBA：快船 vs 掘金</title>
     <category>体育</category>
   </programme>
-  <programme start="20261222150000 +0800" stop="20261223040000 +0800" channel="赛程预告">
+  <programme start="20261222150000 +0800" stop="20261223024500 +0800" channel="赛程预告">
     <title>足球：U17女足亚洲杯 vs 抽签</title>
     <category>体育</category>
   </programme>
+  <programme start="20261223024500 +0800" stop="20261223040000 +0800" channel="赛程预告">
+    <title>葡超：布拉加 vs 维塞乌</title>
+    <category>体育</category>
+  </programme>
   <programme start="20261223040000 +0800" stop="20261223044500 +0800" channel="赛程预告">
-    <title>国际米兰：国际米兰 vs 拉齐奥</title>
+    <title>意超杯：国际米兰 vs 拉齐奥</title>
     <category>体育</category>
   </programme>
   <programme start="20261223044500 +0800" stop="20261223080000 +0800" channel="赛程预告">
-    <title>葡超：葡萄牙体育 vs 埃斯托里尔</title>
+    <title>葡超：里斯本 vs 埃斯托里；葡萄牙体育 vs 埃斯托里尔</title>
     <category>体育</category>
   </programme>
   <programme start="20261223080000 +0800" stop="20261223090000 +0800" channel="赛程预告">
@@ -101,8 +101,12 @@
     <title>NBA：灰熊 vs 猛龙；雄鹿 vs 森林狼；鹈鹕 vs 雷霆</title>
     <category>体育</category>
   </programme>
-  <programme start="20261224100000 +0800" stop="20261224120000 +0800" channel="赛程预告">
+  <programme start="20261224100000 +0800" stop="20261224110000 +0800" channel="赛程预告">
     <title>NBA：太阳 vs 步行者</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261224110000 +0800" stop="20261224130000 +0800" channel="赛程预告">
+    <title>NBA：湖人 vs 掘金；国王 vs 独行侠</title>
     <category>体育</category>
   </programme>
 </tv>
