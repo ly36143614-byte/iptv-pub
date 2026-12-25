@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="赛程预告" tvg-chno="1" tvg-name="赛程预告" tvg-group="赛程" group-title="赛程",赛程预告
 http://192.168.5.35:35456/sched.m3u8
-#EXTINF:-1 tvg-id="曼联" tvg-chno="1001" tvg-name="曼联" tvg-group="关注" group-title="关注",曼联｜12-28 00:30 诺丁汉森林
+#EXTINF:-1 tvg-id="曼联" tvg-chno="1001" tvg-name="曼联" tvg-group="关注" group-title="关注",曼联｜12-28 00:30 诺丁汉
 http://192.168.5.35:35456/team/%E6%9B%BC%E8%81%94
 #EXTINF:-1 tvg-id="曼城" tvg-chno="1002" tvg-name="曼城" tvg-group="关注" group-title="关注",曼城｜12-27 04:00 纽卡斯尔
 http://192.168.5.35:35456/team/%E6%9B%BC%E5%9F%8E
