@@ -117,8 +117,12 @@
     <title>NBA：爵士 vs 步行者</title>
     <category>体育</category>
   </programme>
-  <programme start="20261227070000 +0800" stop="20261227090000 +0800" channel="赛程预告">
+  <programme start="20261227070000 +0800" stop="20261227080000 +0800" channel="赛程预告">
     <title>NBA：篮网 vs 鹈鹕</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261227080000 +0800" stop="20261227100000 +0800" channel="赛程预告">
+    <title>NBA：魔术 vs 猛龙</title>
     <category>体育</category>
   </programme>
 </tv>
