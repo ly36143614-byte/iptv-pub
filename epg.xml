@@ -25,8 +25,12 @@
     <title>澳超：墨尔本城 vs 奥克兰FC</title>
     <category>体育</category>
   </programme>
-  <programme start="20261227170000 +0800" stop="20261227190000 +0800" channel="赛程预告">
+  <programme start="20261227170000 +0800" stop="20261227220000 +0800" channel="赛程预告">
     <title>澳超：阿德莱德 vs 中央海岸</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261227220000 +0800" stop="20261228000000 +0800" channel="赛程预告">
+    <title>英超：考文垂 vs 切尔西</title>
     <category>体育</category>
   </programme>
 </tv>
