@@ -21,7 +21,9 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-id="宁波 vs 江苏·咪咕高清·720P" tvg-chno="1103" tvg-name="宁波 vs 江苏·咪咕高清·720P" tvg-group="篮球" group-title="篮球",宁波 vs 江苏·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E5%AE%81%E6%B3%A2%20vs%20%E6%B1%9F%E8%8B%8F%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="深圳 vs 广厦·咪咕高清·720P" tvg-chno="1104" tvg-name="深圳 vs 广厦·咪咕高清·720P" tvg-group="篮球" group-title="篮球",深圳 vs 广厦·咪咕高清·720P
+#EXTINF:-1 tvg-id="上海 vs 山东·咪咕高清·720P" tvg-chno="1104" tvg-name="上海 vs 山东·咪咕高清·720P" tvg-group="篮球" group-title="篮球",上海 vs 山东·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E4%B8%8A%E6%B5%B7%20vs%20%E5%B1%B1%E4%B8%9C%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="深圳 vs 广厦·咪咕高清·720P" tvg-chno="1105" tvg-name="深圳 vs 广厦·咪咕高清·720P" tvg-group="篮球" group-title="篮球",深圳 vs 广厦·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E6%B7%B1%E5%9C%B3%20vs%20%E5%B9%BF%E5%8E%A6%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="扎加塔拉 vs 古萨尔·1080P原声" tvg-chno="1201" tvg-name="扎加塔拉 vs 古萨尔·1080P原声" tvg-group="足球1080" group-title="足球1080",扎加塔拉 vs 古萨尔·1080P原声
 http://192.168.5.35:35456/jh/%E6%89%8E%E5%8A%A0%E5%A1%94%E6%8B%89%20vs%20%E5%8F%A4%E8%90%A8%E5%B0%94%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
@@ -53,7 +55,9 @@ http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
 https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
 #EXTINF:-1 tvg-id="F1·TeleFormula" tvg-chno="1356" tvg-name="F1·TeleFormula" tvg-group="体育综合" group-title="体育综合",F1·TeleFormula
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
-#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1357" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
+#EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1357" tvg-name="Tennis Channel" tvg-group="体育综合" group-title="体育综合",Tennis Channel
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
+#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1358" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 tvg-id="12-25 悉尼国王 vs 伊拉瓦拉老鹰" tvg-chno="1501" tvg-name="12-25 悉尼国王 vs 伊拉瓦拉老鹰" tvg-group="NBA回放" group-title="NBA回放",12-25 悉尼国王 vs 伊拉瓦拉老鹰
 http://192.168.5.35:8098/f/2026-12-25%20%E6%82%89%E5%B0%BC%E5%9B%BD%E7%8E%8B%20vs%20%E4%BC%8A%E6%8B%89%E7%93%A6%E6%8B%89%E8%80%81%E9%B9%B0.mkv
