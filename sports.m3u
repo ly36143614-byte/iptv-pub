@@ -19,11 +19,19 @@ http://192.168.5.35:35456/team/%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%89
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="ESPN" tvg-chno="1102" tvg-name="ESPN" tvg-group="篮球" group-title="篮球",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-#EXTINF:-1 tvg-id="宁波 vs 江苏·咪咕高清·720P" tvg-chno="1103" tvg-name="宁波 vs 江苏·咪咕高清·720P" tvg-group="篮球" group-title="篮球",宁波 vs 江苏·咪咕高清·720P
+#EXTINF:-1 tvg-id="北京首钢园女篮 vs 陕西榆林天泽女篮·咪咕高清·720P" tvg-chno="1103" tvg-name="北京首钢园女篮 vs 陕西榆林天泽女篮·咪咕高清·720P" tvg-group="篮球" group-title="篮球",北京首钢园女篮 vs 陕西榆林天泽女篮·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E5%8C%97%E4%BA%AC%E9%A6%96%E9%92%A2%E5%9B%AD%E5%A5%B3%E7%AF%AE%20vs%20%E9%99%95%E8%A5%BF%E6%A6%86%E6%9E%97%E5%A4%A9%E6%B3%BD%E5%A5%B3%E7%AF%AE%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="山东赤水河酒女篮 vs 合肥文旅女篮·咪咕高清·720P" tvg-chno="1104" tvg-name="山东赤水河酒女篮 vs 合肥文旅女篮·咪咕高清·720P" tvg-group="篮球" group-title="篮球",山东赤水河酒女篮 vs 合肥文旅女篮·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E5%B1%B1%E4%B8%9C%E8%B5%A4%E6%B0%B4%E6%B2%B3%E9%85%92%E5%A5%B3%E7%AF%AE%20vs%20%E5%90%88%E8%82%A5%E6%96%87%E6%97%85%E5%A5%B3%E7%AF%AE%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="上海浦发银行女篮 vs 新疆天山女篮·咪咕高清·720P" tvg-chno="1105" tvg-name="上海浦发银行女篮 vs 新疆天山女篮·咪咕高清·720P" tvg-group="篮球" group-title="篮球",上海浦发银行女篮 vs 新疆天山女篮·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E4%B8%8A%E6%B5%B7%E6%B5%A6%E5%8F%91%E9%93%B6%E8%A1%8C%E5%A5%B3%E7%AF%AE%20vs%20%E6%96%B0%E7%96%86%E5%A4%A9%E5%B1%B1%E5%A5%B3%E7%AF%AE%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="同曦 vs 浙江·咪咕高清·720P" tvg-chno="1106" tvg-name="同曦 vs 浙江·咪咕高清·720P" tvg-group="篮球" group-title="篮球",同曦 vs 浙江·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E5%90%8C%E6%9B%A6%20vs%20%E6%B5%99%E6%B1%9F%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="宁波 vs 江苏·咪咕高清·720P" tvg-chno="1107" tvg-name="宁波 vs 江苏·咪咕高清·720P" tvg-group="篮球" group-title="篮球",宁波 vs 江苏·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E5%AE%81%E6%B3%A2%20vs%20%E6%B1%9F%E8%8B%8F%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="上海 vs 山东·咪咕高清·720P" tvg-chno="1104" tvg-name="上海 vs 山东·咪咕高清·720P" tvg-group="篮球" group-title="篮球",上海 vs 山东·咪咕高清·720P
+#EXTINF:-1 tvg-id="上海 vs 山东·咪咕高清·720P" tvg-chno="1108" tvg-name="上海 vs 山东·咪咕高清·720P" tvg-group="篮球" group-title="篮球",上海 vs 山东·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E4%B8%8A%E6%B5%B7%20vs%20%E5%B1%B1%E4%B8%9C%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
-#EXTINF:-1 tvg-id="深圳 vs 广厦·咪咕高清·720P" tvg-chno="1105" tvg-name="深圳 vs 广厦·咪咕高清·720P" tvg-group="篮球" group-title="篮球",深圳 vs 广厦·咪咕高清·720P
+#EXTINF:-1 tvg-id="深圳 vs 广厦·咪咕高清·720P" tvg-chno="1109" tvg-name="深圳 vs 广厦·咪咕高清·720P" tvg-group="篮球" group-title="篮球",深圳 vs 广厦·咪咕高清·720P
 http://192.168.5.35:35456/jh/%E6%B7%B1%E5%9C%B3%20vs%20%E5%B9%BF%E5%8E%A6%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="扎加塔拉 vs 古萨尔·1080P原声" tvg-chno="1201" tvg-name="扎加塔拉 vs 古萨尔·1080P原声" tvg-group="足球1080" group-title="足球1080",扎加塔拉 vs 古萨尔·1080P原声
 http://192.168.5.35:35456/jh/%E6%89%8E%E5%8A%A0%E5%A1%94%E6%8B%89%20vs%20%E5%8F%A4%E8%90%A8%E5%B0%94%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
@@ -31,6 +39,10 @@ http://192.168.5.35:35456/jh/%E6%89%8E%E5%8A%A0%E5%A1%94%E6%8B%89%20vs%20%E5%8F%
 http://192.168.5.35:35456/jh/%E5%8C%97%E6%B5%B7%E9%81%93%E9%A3%8E%E7%A5%9E%20vs%20%E7%BE%A4%E9%A9%AC%E9%9B%B7%E9%B9%A4%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
 #EXTINF:-1 tvg-id="台啤永丰云豹 vs 新北中信特攻·1080P原声" tvg-chno="1203" tvg-name="台啤永丰云豹 vs 新北中信特攻·1080P原声" tvg-group="足球1080" group-title="足球1080",台啤永丰云豹 vs 新北中信特攻·1080P原声
 http://192.168.5.35:35456/jh/%E5%8F%B0%E5%95%A4%E6%B0%B8%E4%B8%B0%E4%BA%91%E8%B1%B9%20vs%20%E6%96%B0%E5%8C%97%E4%B8%AD%E4%BF%A1%E7%89%B9%E6%94%BB%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
+#EXTINF:-1 tvg-id="贵州三力女篮 vs 福建金篮女篮·咪咕高清·720P" tvg-chno="1204" tvg-name="贵州三力女篮 vs 福建金篮女篮·咪咕高清·720P" tvg-group="足球" group-title="足球",贵州三力女篮 vs 福建金篮女篮·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E8%B4%B5%E5%B7%9E%E4%B8%89%E5%8A%9B%E5%A5%B3%E7%AF%AE%20vs%20%E7%A6%8F%E5%BB%BA%E9%87%91%E7%AF%AE%E5%A5%B3%E7%AF%AE%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
+#EXTINF:-1 tvg-id="四川 vs 广州·咪咕高清·720P" tvg-chno="1205" tvg-name="四川 vs 广州·咪咕高清·720P" tvg-group="足球" group-title="足球",四川 vs 广州·咪咕高清·720P
+http://192.168.5.35:35456/jh/%E5%9B%9B%E5%B7%9D%20vs%20%E5%B9%BF%E5%B7%9E%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NFL·NBC" tvg-chno="1302" tvg-name="NFL·NBC" tvg-group="综合体育" group-title="综合体育",NFL·NBC
@@ -53,11 +65,9 @@ http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
 #EXTINF:-1 tvg-id="F1·Formula" tvg-chno="1355" tvg-name="F1·Formula" tvg-group="体育综合" group-title="体育综合",F1·Formula
 https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
-#EXTINF:-1 tvg-id="F1·TeleFormula" tvg-chno="1356" tvg-name="F1·TeleFormula" tvg-group="体育综合" group-title="体育综合",F1·TeleFormula
-https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
-#EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1357" tvg-name="Tennis Channel" tvg-group="体育综合" group-title="体育综合",Tennis Channel
+#EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1356" tvg-name="Tennis Channel" tvg-group="体育综合" group-title="体育综合",Tennis Channel
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
-#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1358" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
+#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1357" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 tvg-id="12-25 悉尼国王 vs 伊拉瓦拉老鹰" tvg-chno="1501" tvg-name="12-25 悉尼国王 vs 伊拉瓦拉老鹰" tvg-group="NBA回放" group-title="NBA回放",12-25 悉尼国王 vs 伊拉瓦拉老鹰
 http://192.168.5.35:8098/f/2026-12-25%20%E6%82%89%E5%B0%BC%E5%9B%BD%E7%8E%8B%20vs%20%E4%BC%8A%E6%8B%89%E7%93%A6%E6%8B%89%E8%80%81%E9%B9%B0.mkv
