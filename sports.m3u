@@ -19,13 +19,11 @@ http://192.168.5.35:35456/team/%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%89
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="ESPN" tvg-chno="1102" tvg-name="ESPN" tvg-group="篮球" group-title="篮球",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-#EXTINF:-1 tvg-id="BNK釜山萨姆女篮 vs 友利银行女篮·1080P原声" tvg-chno="1201" tvg-name="BNK釜山萨姆女篮 vs 友利银行女篮·1080P原声" tvg-group="足球1080" group-title="足球1080",BNK釜山萨姆女篮 vs 友利银行女篮·1080P原声
-http://192.168.5.35:35456/jh/BNK%E9%87%9C%E5%B1%B1%E8%90%A8%E5%A7%86%E5%A5%B3%E7%AF%AE%20vs%20%E5%8F%8B%E5%88%A9%E9%93%B6%E8%A1%8C%E5%A5%B3%E7%AF%AE%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="京都创荣 vs 琉球黄金帝王·1080P原声" tvg-chno="1202" tvg-name="京都创荣 vs 琉球黄金帝王·1080P原声" tvg-group="足球1080" group-title="足球1080",京都创荣 vs 琉球黄金帝王·1080P原声
+#EXTINF:-1 tvg-id="京都创荣 vs 琉球黄金帝王·1080P原声" tvg-chno="1201" tvg-name="京都创荣 vs 琉球黄金帝王·1080P原声" tvg-group="足球1080" group-title="足球1080",京都创荣 vs 琉球黄金帝王·1080P原声
 http://192.168.5.35:35456/jh/%E4%BA%AC%E9%83%BD%E5%88%9B%E8%8D%A3%20vs%20%E7%90%89%E7%90%83%E9%BB%84%E9%87%91%E5%B8%9D%E7%8E%8B%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="水原KT音速弹 vs 釜山宙斯盾·1080P原声" tvg-chno="1203" tvg-name="水原KT音速弹 vs 釜山宙斯盾·1080P原声" tvg-group="足球1080" group-title="足球1080",水原KT音速弹 vs 釜山宙斯盾·1080P原声
+#EXTINF:-1 tvg-id="水原KT音速弹 vs 釜山宙斯盾·1080P原声" tvg-chno="1202" tvg-name="水原KT音速弹 vs 釜山宙斯盾·1080P原声" tvg-group="足球1080" group-title="足球1080",水原KT音速弹 vs 釜山宙斯盾·1080P原声
 http://192.168.5.35:35456/jh/%E6%B0%B4%E5%8E%9FKT%E9%9F%B3%E9%80%9F%E5%BC%B9%20vs%20%E9%87%9C%E5%B1%B1%E5%AE%99%E6%96%AF%E7%9B%BE%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="塔斯马尼亚跳伞蚁 vs 东南墨尔本凤凰·1080P原声" tvg-chno="1204" tvg-name="塔斯马尼亚跳伞蚁 vs 东南墨尔本凤凰·1080P原声" tvg-group="足球1080" group-title="足球1080",塔斯马尼亚跳伞蚁 vs 东南墨尔本凤凰·1080P原声
+#EXTINF:-1 tvg-id="塔斯马尼亚跳伞蚁 vs 东南墨尔本凤凰·1080P原声" tvg-chno="1203" tvg-name="塔斯马尼亚跳伞蚁 vs 东南墨尔本凤凰·1080P原声" tvg-group="足球1080" group-title="足球1080",塔斯马尼亚跳伞蚁 vs 东南墨尔本凤凰·1080P原声
 http://192.168.5.35:35456/jh/%E5%A1%94%E6%96%AF%E9%A9%AC%E5%B0%BC%E4%BA%9A%E8%B7%B3%E4%BC%9E%E8%9A%81%20vs%20%E4%B8%9C%E5%8D%97%E5%A2%A8%E5%B0%94%E6%9C%AC%E5%87%A4%E5%87%B0%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
