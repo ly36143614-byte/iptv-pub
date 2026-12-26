@@ -1,27 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="wb-epg">
-  <channel id="CBS"><display-name>CBS</display-name></channel>
   <channel id="ESPN"><display-name>ESPN</display-name></channel>
-  <channel id="NBA TV"><display-name>NBA TV</display-name></channel>
-  <channel id="NBC"><display-name>NBC</display-name></channel>
-  <channel id="活塞"><display-name>活塞</display-name></channel>
   <channel id="赛程预告"><display-name>赛程预告</display-name></channel>
-  <programme start="20261228020000 +0800" stop="20261228051948 +0800" channel="CBS">
-    <title>Tampa Bay Buccaneers at Atlanta Falcons（NFL）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261228020000 +0800" stop="20261228051948 +0800" channel="CBS">
-    <title>New England Patriots at New York Jets（NFL）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261228020000 +0800" stop="20261228051948 +0800" channel="CBS">
-    <title>Cleveland Browns at Baltimore Ravens（NFL）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261228052500 +0800" stop="20261228084448 +0800" channel="CBS">
-    <title>San Francisco 49ers at Kansas City Chiefs（NFL）</title>
-    <category>体育</category>
-  </programme>
   <programme start="20261226010000 +0800" stop="20261226034012 +0800" channel="ESPN">
     <title>San Antonio Spurs at New York Knicks 已结束（NBA）</title>
     <category>体育</category>
@@ -42,50 +22,6 @@
     <title>Denver Nuggets at Golden State Warriors 已结束（NBA）</title>
     <category>体育</category>
   </programme>
-  <programme start="20261229091500 +0800" stop="20261229123448 +0800" channel="ESPN">
-    <title>New York Giants at Detroit Lions（NFL）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261227090000 +0800" stop="20261227114012 +0800" channel="NBA TV">
-    <title>Phoenix Suns at Dallas Mavericks（NBA）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261228100000 +0800" stop="20261228124012 +0800" channel="NBA TV">
-    <title>Memphis Grizzlies at Los Angeles Lakers（NBA）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261228092000 +0800" stop="20261228123948 +0800" channel="NBC">
-    <title>Jacksonville Jaguars at Dallas Cowboys（NFL）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261229090000 +0800" stop="20261229114012 +0800" channel="NBC">
-    <title>Cleveland Cavaliers at Boston Celtics（NBA）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261229113000 +0800" stop="20261229141012 +0800" channel="NBC">
-    <title>Minnesota Timberwolves at Denver Nuggets（NBA）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261230090000 +0800" stop="20261230114012 +0800" channel="NBC">
-    <title>Miami Heat at Dallas Mavericks（NBA）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261230113000 +0800" stop="20261230141012 +0800" channel="NBC">
-    <title>Houston Rockets at Los Angeles Lakers（NBA）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20270103053000 +0800" stop="20270103084948 +0800" channel="NBC">
-    <title>Washington Commanders at Jacksonville Jaguars（NFL）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261227090000 +0800" stop="20261227114012 +0800" channel="活塞">
-    <title>NBA：公牛 vs 活塞</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261228080000 +0800" stop="20261228104012 +0800" channel="活塞">
-    <title>NBA：活塞 vs 开拓者</title>
-    <category>体育</category>
-  </programme>
   <programme start="20261226203000 +0800" stop="20261226230000 +0800" channel="赛程预告">
     <title>英超：阿斯顿维拉 vs 利兹联</title>
     <category>体育</category>
@@ -94,40 +30,12 @@
     <title>英超：埃弗顿 vs 桑德兰；英超：热刺 vs 伯恩茅斯；英超：伊普斯 vs 布伦特；英冠：普雷斯顿 vs 德比郡；英冠：斯托克城 vs 雷克斯；英冠：西汉姆联 vs 诺维奇；英冠：伍尔弗 vs 斯旺西；英冠：加的夫城 vs 米尔沃尔；英冠：布莱克本 vs 伯明翰；英冠：林肯城 vs 西布罗姆；英冠：查尔顿 vs 南安普敦；英超：伊普斯维奇 vs 布伦特福德；英超：富勒姆 vs 布莱顿</title>
     <category>体育</category>
   </programme>
-  <programme start="20261227013000 +0800" stop="20261227020000 +0800" channel="赛程预告">
+  <programme start="20261227013000 +0800" stop="20261227040000 +0800" channel="赛程预告">
     <title>英超：赫尔城 vs 利物浦</title>
     <category>体育</category>
   </programme>
-  <programme start="20261227020000 +0800" stop="20261227040000 +0800" channel="赛程预告">
-    <title>NBA：奇才 vs 开拓者</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261227040000 +0800" stop="20261227043000 +0800" channel="赛程预告">
+  <programme start="20261227040000 +0800" stop="20261227150000 +0800" channel="赛程预告">
     <title>英超：纽卡斯尔 vs 曼城；纽卡斯尔联 vs 曼城</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261227043000 +0800" stop="20261227060000 +0800" channel="赛程预告">
-    <title>NBA：老鹰 vs 黄蜂</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261227060000 +0800" stop="20261227070000 +0800" channel="赛程预告">
-    <title>NBA：爵士 vs 步行者</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261227070000 +0800" stop="20261227080000 +0800" channel="赛程预告">
-    <title>NBA：篮网 vs 鹈鹕</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261227080000 +0800" stop="20261227090000 +0800" channel="赛程预告">
-    <title>NBA：魔术 vs 猛龙</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261227090000 +0800" stop="20261227113000 +0800" channel="赛程预告">
-    <title>NBA：公牛 vs 活塞；独行侠 vs 太阳</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261227113000 +0800" stop="20261227150000 +0800" channel="赛程预告">
-    <title>NBA：快船 vs 灰熊</title>
     <category>体育</category>
   </programme>
   <programme start="20261227150000 +0800" stop="20261227170000 +0800" channel="赛程预告">
@@ -154,32 +62,8 @@
     <title>英超：曼联 vs 诺丁汉；曼联 vs 诺丁汉森林</title>
     <category>体育</category>
   </programme>
-  <programme start="20261228030000 +0800" stop="20261228043000 +0800" channel="赛程预告">
+  <programme start="20261228030000 +0800" stop="20261228160000 +0800" channel="赛程预告">
     <title>英超：水晶宫 vs 阿森纳</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261228043000 +0800" stop="20261228070000 +0800" channel="赛程预告">
-    <title>NBA：火箭 vs 雷霆</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261228070000 +0800" stop="20261228080000 +0800" channel="赛程预告">
-    <title>NBA：骑士 vs 奇才；热火 vs 黄蜂；尼克斯 vs 篮网；魔术 vs 雄鹿；国王 vs 爵士</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261228080000 +0800" stop="20261228090000 +0800" channel="赛程预告">
-    <title>NBA：活塞 vs 开拓者；马刺 vs 老鹰</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261228090000 +0800" stop="20261228093000 +0800" channel="赛程预告">
-    <title>NBA：掘金 vs 步行者</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261228093000 +0800" stop="20261228100000 +0800" channel="赛程预告">
-    <title>NBA：勇士 vs 森林狼</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261228100000 +0800" stop="20261228160000 +0800" channel="赛程预告">
-    <title>NBA：快船 vs 76人；湖人 vs 灰熊</title>
     <category>体育</category>
   </programme>
   <programme start="20261228160000 +0800" stop="20261228180000 +0800" channel="赛程预告">
