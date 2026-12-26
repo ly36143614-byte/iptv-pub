@@ -1,27 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="wb-epg">
-  <channel id="ESPN"><display-name>ESPN</display-name></channel>
   <channel id="赛程预告"><display-name>赛程预告</display-name></channel>
-  <programme start="20261226010000 +0800" stop="20261226034012 +0800" channel="ESPN">
-    <title>San Antonio Spurs at New York Knicks 已结束（NBA）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261226033000 +0800" stop="20261226061012 +0800" channel="ESPN">
-    <title>Miami Heat at Boston Celtics 已结束（NBA）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261226060000 +0800" stop="20261226084012 +0800" channel="ESPN">
-    <title>Philadelphia 76ers at Los Angeles Lakers 已结束（NBA）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261226090000 +0800" stop="20261226114012 +0800" channel="ESPN">
-    <title>Oklahoma City Thunder at Minnesota Timberwolves 已结束（NBA）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261226113000 +0800" stop="20261226141012 +0800" channel="ESPN">
-    <title>Denver Nuggets at Golden State Warriors 已结束（NBA）</title>
-    <category>体育</category>
-  </programme>
   <programme start="20261226203000 +0800" stop="20261226230000 +0800" channel="赛程预告">
     <title>英超：阿斯顿维拉 vs 利兹联</title>
     <category>体育</category>
