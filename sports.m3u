@@ -19,15 +19,13 @@ http://192.168.5.35:35456/team/%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%89
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="ESPN" tvg-chno="1102" tvg-name="ESPN" tvg-group="篮球" group-title="篮球",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-#EXTINF:-1 tvg-id="高雄海神 vs 新竹攻城狮·1080P原声" tvg-chno="1201" tvg-name="高雄海神 vs 新竹攻城狮·1080P原声" tvg-group="足球1080" group-title="足球1080",高雄海神 vs 新竹攻城狮·1080P原声
-http://192.168.5.35:35456/jh/%E9%AB%98%E9%9B%84%E6%B5%B7%E7%A5%9E%20vs%20%E6%96%B0%E7%AB%B9%E6%94%BB%E5%9F%8E%E7%8B%AE%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="BNK釜山萨姆女篮 vs 友利银行女篮·1080P原声" tvg-chno="1202" tvg-name="BNK釜山萨姆女篮 vs 友利银行女篮·1080P原声" tvg-group="足球1080" group-title="足球1080",BNK釜山萨姆女篮 vs 友利银行女篮·1080P原声
+#EXTINF:-1 tvg-id="BNK釜山萨姆女篮 vs 友利银行女篮·1080P原声" tvg-chno="1201" tvg-name="BNK釜山萨姆女篮 vs 友利银行女篮·1080P原声" tvg-group="足球1080" group-title="足球1080",BNK釜山萨姆女篮 vs 友利银行女篮·1080P原声
 http://192.168.5.35:35456/jh/BNK%E9%87%9C%E5%B1%B1%E8%90%A8%E5%A7%86%E5%A5%B3%E7%AF%AE%20vs%20%E5%8F%8B%E5%88%A9%E9%93%B6%E8%A1%8C%E5%A5%B3%E7%AF%AE%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="京都创荣 vs 琉球黄金帝王·1080P原声" tvg-chno="1203" tvg-name="京都创荣 vs 琉球黄金帝王·1080P原声" tvg-group="足球1080" group-title="足球1080",京都创荣 vs 琉球黄金帝王·1080P原声
+#EXTINF:-1 tvg-id="京都创荣 vs 琉球黄金帝王·1080P原声" tvg-chno="1202" tvg-name="京都创荣 vs 琉球黄金帝王·1080P原声" tvg-group="足球1080" group-title="足球1080",京都创荣 vs 琉球黄金帝王·1080P原声
 http://192.168.5.35:35456/jh/%E4%BA%AC%E9%83%BD%E5%88%9B%E8%8D%A3%20vs%20%E7%90%89%E7%90%83%E9%BB%84%E9%87%91%E5%B8%9D%E7%8E%8B%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="水原KT音速弹 vs 釜山宙斯盾·1080P原声" tvg-chno="1204" tvg-name="水原KT音速弹 vs 釜山宙斯盾·1080P原声" tvg-group="足球1080" group-title="足球1080",水原KT音速弹 vs 釜山宙斯盾·1080P原声
+#EXTINF:-1 tvg-id="水原KT音速弹 vs 釜山宙斯盾·1080P原声" tvg-chno="1203" tvg-name="水原KT音速弹 vs 釜山宙斯盾·1080P原声" tvg-group="足球1080" group-title="足球1080",水原KT音速弹 vs 釜山宙斯盾·1080P原声
 http://192.168.5.35:35456/jh/%E6%B0%B4%E5%8E%9FKT%E9%9F%B3%E9%80%9F%E5%BC%B9%20vs%20%E9%87%9C%E5%B1%B1%E5%AE%99%E6%96%AF%E7%9B%BE%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="塔斯马尼亚跳伞蚁 vs 东南墨尔本凤凰·1080P原声" tvg-chno="1205" tvg-name="塔斯马尼亚跳伞蚁 vs 东南墨尔本凤凰·1080P原声" tvg-group="足球1080" group-title="足球1080",塔斯马尼亚跳伞蚁 vs 东南墨尔本凤凰·1080P原声
+#EXTINF:-1 tvg-id="塔斯马尼亚跳伞蚁 vs 东南墨尔本凤凰·1080P原声" tvg-chno="1204" tvg-name="塔斯马尼亚跳伞蚁 vs 东南墨尔本凤凰·1080P原声" tvg-group="足球1080" group-title="足球1080",塔斯马尼亚跳伞蚁 vs 东南墨尔本凤凰·1080P原声
 http://192.168.5.35:35456/jh/%E5%A1%94%E6%96%AF%E9%A9%AC%E5%B0%BC%E4%BA%9A%E8%B7%B3%E4%BC%9E%E8%9A%81%20vs%20%E4%B8%9C%E5%8D%97%E5%A2%A8%E5%B0%94%E6%9C%AC%E5%87%A4%E5%87%B0%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
@@ -35,13 +33,11 @@ http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
 #EXTINF:-1 tvg-id="ESPN" tvg-chno="1303" tvg-name="ESPN" tvg-group="综合体育" group-title="综合体育",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-#EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1304" tvg-name="Tennis Channel" tvg-group="综合体育" group-title="综合体育",Tennis Channel
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
-#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1305" tvg-name="Tennis Channel 2" tvg-group="综合体育" group-title="综合体育",Tennis Channel 2
+#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1304" tvg-name="Tennis Channel 2" tvg-group="综合体育" group-title="综合体育",Tennis Channel 2
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
-#EXTINF:-1 tvg-id="CCTV高尔夫·网球" tvg-chno="1306" tvg-name="CCTV高尔夫·网球" tvg-group="综合体育" group-title="综合体育",CCTV高尔夫·网球
+#EXTINF:-1 tvg-id="CCTV高尔夫·网球" tvg-chno="1305" tvg-name="CCTV高尔夫·网球" tvg-group="综合体育" group-title="综合体育",CCTV高尔夫·网球
 http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTV16" tvg-chno="1307" tvg-name="CCTV16" tvg-group="综合体育" group-title="综合体育",CCTV16
+#EXTINF:-1 tvg-id="CCTV16" tvg-chno="1306" tvg-name="CCTV16" tvg-group="综合体育" group-title="综合体育",CCTV16
 http://cdn5.163189.xyz/163189/cctv16-2
 #EXTINF:-1 tvg-id="NBA TV" tvg-chno="1351" tvg-name="NBA TV" tvg-group="体育综合" group-title="体育综合",NBA TV
 http://23.237.104.106:8080/USA_NBA/index.m3u8
@@ -51,13 +47,11 @@ http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NBC" tvg-chno="1354" tvg-name="NBC" tvg-group="体育综合" group-title="体育综合",NBC
 http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
-#EXTINF:-1 tvg-id="F1·TeleFormula" tvg-chno="1355" tvg-name="F1·TeleFormula" tvg-group="体育综合" group-title="体育综合",F1·TeleFormula
+#EXTINF:-1 tvg-id="F1·Formula" tvg-chno="1355" tvg-name="F1·Formula" tvg-group="体育综合" group-title="体育综合",F1·Formula
+https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
+#EXTINF:-1 tvg-id="F1·TeleFormula" tvg-chno="1356" tvg-name="F1·TeleFormula" tvg-group="体育综合" group-title="体育综合",F1·TeleFormula
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
-#EXTINF:-1 tvg-id="CCTV高尔夫·网球" tvg-chno="1356" tvg-name="CCTV高尔夫·网球" tvg-group="体育综合" group-title="体育综合",CCTV高尔夫·网球
-http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1357" tvg-name="Tennis Channel" tvg-group="体育综合" group-title="体育综合",Tennis Channel
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
-#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1358" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
+#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1357" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 tvg-id="12-26 岛根魔术 vs 佐贺气球人" tvg-chno="1501" tvg-name="12-26 岛根魔术 vs 佐贺气球人" tvg-group="NBA回放" group-title="NBA回放",12-26 岛根魔术 vs 佐贺气球人
 http://192.168.5.35:8098/f/2026-12-26%20%E5%B2%9B%E6%A0%B9%E9%AD%94%E6%9C%AF%20vs%20%E4%BD%90%E8%B4%BA%E6%B0%94%E7%90%83%E4%BA%BA.mkv
