@@ -1,20 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="wb-epg">
+  <channel id="NBA TV"><display-name>NBA TV</display-name></channel>
+  <channel id="活塞"><display-name>活塞</display-name></channel>
   <channel id="赛程预告"><display-name>赛程预告</display-name></channel>
-  <programme start="20261226203000 +0800" stop="20261226230000 +0800" channel="赛程预告">
-    <title>英超：阿斯顿维拉 vs 利兹联</title>
+  <programme start="20261227090000 +0800" stop="20261227114012 +0800" channel="NBA TV">
+    <title>Phoenix Suns at Dallas Mavericks（NBA）</title>
     <category>体育</category>
   </programme>
-  <programme start="20261226230000 +0800" stop="20261227013000 +0800" channel="赛程预告">
-    <title>英超：埃弗顿 vs 桑德兰；英超：热刺 vs 伯恩茅斯；英超：伊普斯 vs 布伦特；英冠：普雷斯顿 vs 德比郡；英冠：斯托克城 vs 雷克斯；英冠：西汉姆联 vs 诺维奇；英冠：伍尔弗 vs 斯旺西；英冠：加的夫城 vs 米尔沃尔；英冠：布莱克本 vs 伯明翰；英冠：林肯城 vs 西布罗姆；英冠：查尔顿 vs 南安普敦；英超：伊普斯维奇 vs 布伦特福德；英超：富勒姆 vs 布莱顿</title>
+  <programme start="20261227090000 +0800" stop="20261227114012 +0800" channel="活塞">
+    <title>NBA：公牛 vs 活塞</title>
     <category>体育</category>
   </programme>
-  <programme start="20261227013000 +0800" stop="20261227040000 +0800" channel="赛程预告">
-    <title>英超：赫尔城 vs 利物浦</title>
+  <programme start="20261227060000 +0800" stop="20261227070000 +0800" channel="赛程预告">
+    <title>NBA：爵士 vs 步行者</title>
     <category>体育</category>
   </programme>
-  <programme start="20261227040000 +0800" stop="20261227150000 +0800" channel="赛程预告">
-    <title>英超：纽卡斯尔 vs 曼城；纽卡斯尔联 vs 曼城</title>
+  <programme start="20261227070000 +0800" stop="20261227080000 +0800" channel="赛程预告">
+    <title>NBA：篮网 vs 鹈鹕</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261227080000 +0800" stop="20261227090000 +0800" channel="赛程预告">
+    <title>NBA：魔术 vs 猛龙</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261227090000 +0800" stop="20261227113000 +0800" channel="赛程预告">
+    <title>NBA：公牛 vs 活塞；独行侠 vs 太阳</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261227113000 +0800" stop="20261227150000 +0800" channel="赛程预告">
+    <title>NBA：快船 vs 灰熊</title>
     <category>体育</category>
   </programme>
   <programme start="20261227150000 +0800" stop="20261227170000 +0800" channel="赛程预告">
@@ -45,8 +59,20 @@
     <title>英超：水晶宫 vs 阿森纳</title>
     <category>体育</category>
   </programme>
-  <programme start="20261228160000 +0800" stop="20261228180000 +0800" channel="赛程预告">
+  <programme start="20261228160000 +0800" stop="20261229020000 +0800" channel="赛程预告">
     <title>澳超：悉尼FC vs 麦克阿瑟</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261229020000 +0800" stop="20261229024500 +0800" channel="赛程预告">
+    <title>葡超：马里迪莫 vs 布拉加</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261229024500 +0800" stop="20261229044500 +0800" channel="赛程预告">
+    <title>葡超：吉维森特 vs 阿罗卡</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261229044500 +0800" stop="20261229064500 +0800" channel="赛程预告">
+    <title>葡超：波尔图 vs 葡国民</title>
     <category>体育</category>
   </programme>
 </tv>
