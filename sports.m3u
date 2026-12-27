@@ -43,9 +43,11 @@ http://192.168.5.35:35456/jh/%E4%B8%8A%E6%B5%B7%20vs%20%E6%96%B0%E7%96%86%C2%B71
 http://192.168.5.35:35456/jh/%E4%B8%8A%E6%B5%B7%20vs%20%E6%96%B0%E7%96%86%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="尤文图特 vs 曼雷萨·1080P原声" tvg-chno="1201" tvg-name="尤文图特 vs 曼雷萨·1080P原声" tvg-group="足球1080" group-title="足球1080",尤文图特 vs 曼雷萨·1080P原声
 http://192.168.5.35:35456/jh/%E5%B0%A4%E6%96%87%E5%9B%BE%E7%89%B9%20vs%20%E6%9B%BC%E9%9B%B7%E8%90%A8%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="春武里 vs 素可泰·1080P原声" tvg-chno="1202" tvg-name="春武里 vs 素可泰·1080P原声" tvg-group="足球1080" group-title="足球1080",春武里 vs 素可泰·1080P原声
+#EXTINF:-1 tvg-id="查维斯 vs 托伦斯·1080P原声" tvg-chno="1202" tvg-name="查维斯 vs 托伦斯·1080P原声" tvg-group="足球1080" group-title="足球1080",查维斯 vs 托伦斯·1080P原声
+http://192.168.5.35:35456/jh/%E6%9F%A5%E7%BB%B4%E6%96%AF%20vs%20%E6%89%98%E4%BC%A6%E6%96%AF%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
+#EXTINF:-1 tvg-id="春武里 vs 素可泰·1080P原声" tvg-chno="1203" tvg-name="春武里 vs 素可泰·1080P原声" tvg-group="足球1080" group-title="足球1080",春武里 vs 素可泰·1080P原声
 http://192.168.5.35:35456/jh/%E6%98%A5%E6%AD%A6%E9%87%8C%20vs%20%E7%B4%A0%E5%8F%AF%E6%B3%B0%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="四色菊联 vs 北大年府·1080P原声" tvg-chno="1203" tvg-name="四色菊联 vs 北大年府·1080P原声" tvg-group="足球1080" group-title="足球1080",四色菊联 vs 北大年府·1080P原声
+#EXTINF:-1 tvg-id="四色菊联 vs 北大年府·1080P原声" tvg-chno="1204" tvg-name="四色菊联 vs 北大年府·1080P原声" tvg-group="足球1080" group-title="足球1080",四色菊联 vs 北大年府·1080P原声
 http://192.168.5.35:35456/jh/%E5%9B%9B%E8%89%B2%E8%8F%8A%E8%81%94%20vs%20%E5%8C%97%E5%A4%A7%E5%B9%B4%E5%BA%9C%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
@@ -71,11 +73,7 @@ http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
 https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
 #EXTINF:-1 tvg-id="F1·TeleFormula" tvg-chno="1356" tvg-name="F1·TeleFormula" tvg-group="体育综合" group-title="体育综合",F1·TeleFormula
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
-#EXTINF:-1 tvg-id="CCTV高尔夫·网球" tvg-chno="1357" tvg-name="CCTV高尔夫·网球" tvg-group="体育综合" group-title="体育综合",CCTV高尔夫·网球
-http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1358" tvg-name="Tennis Channel" tvg-group="体育综合" group-title="体育综合",Tennis Channel
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
-#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1359" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
+#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1357" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 tvg-id="12-27 独行侠 vs 太阳" tvg-chno="1501" tvg-name="12-27 独行侠 vs 太阳" tvg-group="NBA回放" group-title="NBA回放",12-27 独行侠 vs 太阳
 http://192.168.5.35:8098/f/2026-12-27%20%E7%8B%AC%E8%A1%8C%E4%BE%A0%20vs%20%E5%A4%AA%E9%98%B3.mkv
