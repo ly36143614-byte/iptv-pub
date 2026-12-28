@@ -102,10 +102,6 @@
     <title>NBA：活塞 vs 开拓者</title>
     <category>体育</category>
   </programme>
-  <programme start="20261228070000 +0800" stop="20261228080000 +0800" channel="赛程预告">
-    <title>NBA：骑士 vs 奇才；热火 vs 黄蜂；尼克斯 vs 篮网；魔术 vs 雄鹿；国王 vs 爵士</title>
-    <category>体育</category>
-  </programme>
   <programme start="20261228080000 +0800" stop="20261228090000 +0800" channel="赛程预告">
     <title>NBA：活塞 vs 开拓者；马刺 vs 老鹰</title>
     <category>体育</category>
@@ -170,8 +166,12 @@
     <title>本菲卡：本菲卡 vs 葡萄牙体育</title>
     <category>体育</category>
   </programme>
-  <programme start="20261230080000 +0800" stop="20261230100000 +0800" channel="赛程预告">
+  <programme start="20261230080000 +0800" stop="20261230090000 +0800" channel="赛程预告">
     <title>NBA：老鹰 vs 公牛；黄蜂 vs 魔术；步行者 vs 快船</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20261230090000 +0800" stop="20261230110000 +0800" channel="赛程预告">
+    <title>NBA：独行侠 vs 热火；灰熊 vs 马刺；雷霆 vs 雄鹿</title>
     <category>体育</category>
   </programme>
 </tv>
