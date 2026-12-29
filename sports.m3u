@@ -21,6 +21,8 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-id="悉尼国王 vs 墨尔本联·1080P原声" tvg-chno="1103" tvg-name="悉尼国王 vs 墨尔本联·1080P原声" tvg-group="篮球1080" group-title="篮球1080",悉尼国王 vs 墨尔本联·1080P原声
 http://192.168.5.35:35456/jh/%E6%82%89%E5%B0%BC%E5%9B%BD%E7%8E%8B%20vs%20%E5%A2%A8%E5%B0%94%E6%9C%AC%E8%81%94%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
+#EXTINF:-1 tvg-id="安养赤红火箭 vs 昌原LG猎隼·1080P原声" tvg-chno="1104" tvg-name="安养赤红火箭 vs 昌原LG猎隼·1080P原声" tvg-group="篮球1080" group-title="篮球1080",安养赤红火箭 vs 昌原LG猎隼·1080P原声
+http://192.168.5.35:35456/jh/%E5%AE%89%E5%85%BB%E8%B5%A4%E7%BA%A2%E7%81%AB%E7%AE%AD%20vs%20%E6%98%8C%E5%8E%9FLG%E7%8C%8E%E9%9A%BC%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NFL·NBC" tvg-chno="1302" tvg-name="NFL·NBC" tvg-group="综合体育" group-title="综合体育",NFL·NBC
