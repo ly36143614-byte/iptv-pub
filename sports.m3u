@@ -29,8 +29,6 @@ http://192.168.5.35:35456/jh/%E6%B1%9F%E8%8B%8F%20vs%20%E6%96%B0%E7%96%86%C2%B71
 http://192.168.5.35:35456/jh/%E6%B1%9F%E8%8B%8F%20vs%20%E6%96%B0%E7%96%86%C2%B7%E5%92%AA%E5%92%95%E9%AB%98%E6%B8%85%C2%B7720P.m3u8
 #EXTINF:-1 tvg-id="重庆苏科雄狮 vs 上海玄鸟·1080P原声" tvg-chno="1201" tvg-name="重庆苏科雄狮 vs 上海玄鸟·1080P原声" tvg-group="足球1080" group-title="足球1080",重庆苏科雄狮 vs 上海玄鸟·1080P原声
 http://192.168.5.35:35456/jh/%E9%87%8D%E5%BA%86%E8%8B%8F%E7%A7%91%E9%9B%84%E7%8B%AE%20vs%20%E4%B8%8A%E6%B5%B7%E7%8E%84%E9%B8%9F%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="阿科多 vs 塞卡凯阿拉伯·1080P原声" tvg-chno="1202" tvg-name="阿科多 vs 塞卡凯阿拉伯·1080P原声" tvg-group="足球1080" group-title="足球1080",阿科多 vs 塞卡凯阿拉伯·1080P原声
-http://192.168.5.35:35456/jh/%E9%98%BF%E7%A7%91%E5%A4%9A%20vs%20%E5%A1%9E%E5%8D%A1%E5%87%AF%E9%98%BF%E6%8B%89%E4%BC%AF%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NFL·NBC" tvg-chno="1302" tvg-name="NFL·NBC" tvg-group="综合体育" group-title="综合体育",NFL·NBC
@@ -53,8 +51,8 @@ http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NBC" tvg-chno="1354" tvg-name="NBC" tvg-group="体育综合" group-title="体育综合",NBC
 http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
-#EXTINF:-1 tvg-id="F1·Formula" tvg-chno="1355" tvg-name="F1·Formula" tvg-group="体育综合" group-title="体育综合",F1·Formula
-https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
+#EXTINF:-1 tvg-id="F1·TeleFormula" tvg-chno="1355" tvg-name="F1·TeleFormula" tvg-group="体育综合" group-title="体育综合",F1·TeleFormula
+https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 #EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1356" tvg-name="Tennis Channel" tvg-group="体育综合" group-title="体育综合",Tennis Channel
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
 #EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1357" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
