@@ -66,12 +66,8 @@
     <title>Boston Celtics at Portland Trail Blazers（NBA）</title>
     <category>体育</category>
   </programme>
-  <programme start="20261230090000 +0800" stop="20261230114012 +0800" channel="NBC">
-    <title>Miami Heat at Dallas Mavericks 已结束（NBA）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261230113000 +0800" stop="20261230141012 +0800" channel="NBC">
-    <title>Houston Rockets at Los Angeles Lakers 已结束（NBA）</title>
+  <programme start="20270104080000 +0800" stop="20270104104012 +0800" channel="NBA TV">
+    <title>San Antonio Spurs at Minnesota Timberwolves（NBA）</title>
     <category>体育</category>
   </programme>
   <programme start="20270103053000 +0800" stop="20270103084948 +0800" channel="NBC">
@@ -84,14 +80,6 @@
   </programme>
   <programme start="20261231080000 +0800" stop="20261231104012 +0800" channel="活塞">
     <title>NBA：活塞 vs 鹈鹕</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261231033000 +0800" stop="20261231041500 +0800" channel="赛程预告">
-    <title>英超：曼联 vs 桑德兰；英超：考文垂 vs 布伦特；英超：水晶宫 vs 伯恩茅斯；英超：纽卡斯尔 vs 诺丁汉；英超：富勒姆 vs 阿森纳；考文垂：考文垂 vs 布伦特福德；英超：纽卡斯尔联 vs 诺丁汉森林</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261231041500 +0800" stop="20261231080000 +0800" channel="赛程预告">
-    <title>英超：维拉 vs 利物浦；英超：伊普斯 vs 切尔西；葡超：埃斯托里 vs 阿尔维卡；英超：阿斯顿维拉 vs 利物浦；英超：伊普斯维奇 vs 切尔西</title>
     <category>体育</category>
   </programme>
   <programme start="20261231080000 +0800" stop="20261231083000 +0800" channel="赛程预告">
@@ -142,8 +130,24 @@
     <title>NBA：鹈鹕 vs 湖人；雷霆 vs 热火</title>
     <category>体育</category>
   </programme>
-  <programme start="20270101100000 +0800" stop="20270101120000 +0800" channel="赛程预告">
+  <programme start="20270101100000 +0800" stop="20270101220000 +0800" channel="赛程预告">
     <title>NBA：太阳 vs 尼克斯</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20270101220000 +0800" stop="20270102003000 +0800" channel="赛程预告">
+    <title>新未来城体育：新未来城体育 vs 吉达国民</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20270102003000 +0800" stop="20270102040000 +0800" channel="赛程预告">
+    <title>利雅得胜利：利雅得胜利 vs 利雅得新月</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20270102040000 +0800" stop="20270102060000 +0800" channel="赛程预告">
+    <title>利兹联：利兹联 vs 埃弗顿</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20270102060000 +0800" stop="20270102080000 +0800" channel="赛程预告">
+    <title>NBA：奇才 vs 马刺</title>
     <category>体育</category>
   </programme>
 </tv>
