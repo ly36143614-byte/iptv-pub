@@ -30,16 +30,8 @@
     <title>Houston Texans at Green Bay Packers（NFL）</title>
     <category>体育</category>
   </programme>
-  <programme start="20261231083000 +0800" stop="20261231111012 +0800" channel="NBA TV">
-    <title>Washington Wizards at Toronto Raptors 已结束（NBA）</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20261231110000 +0800" stop="20261231134012 +0800" channel="NBA TV">
-    <title>Houston Rockets at Golden State Warriors 已结束（NBA）</title>
-    <category>体育</category>
-  </programme>
   <programme start="20270101020000 +0800" stop="20270101044012 +0800" channel="NBA TV">
-    <title>San Antonio Spurs at Charlotte Hornets（NBA）</title>
+    <title>San Antonio Spurs at Charlotte Hornets 已结束（NBA）</title>
     <category>体育</category>
   </programme>
   <programme start="20270101100000 +0800" stop="20270101124012 +0800" channel="NBA TV">
@@ -80,22 +72,6 @@
   </programme>
   <programme start="20270102083000 +0800" stop="20270102111012 +0800" channel="活塞">
     <title>NBA：活塞 vs 魔术</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20270101010000 +0800" stop="20270101020000 +0800" channel="赛程预告">
-    <title>吉达联合：吉达联合 vs 布赖代合作</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20270101020000 +0800" stop="20270101040000 +0800" channel="赛程预告">
-    <title>NBA：黄蜂 vs 马刺</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20270101040000 +0800" stop="20270101050000 +0800" channel="赛程预告">
-    <title>NBA：老鹰 vs 雄鹿；骑士 vs 快船；步行者 vs 魔术</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20270101050000 +0800" stop="20270101070000 +0800" channel="赛程预告">
-    <title>NBA：森林狼 vs 掘金</title>
     <category>体育</category>
   </programme>
   <programme start="20270101070000 +0800" stop="20270101090000 +0800" channel="赛程预告">
@@ -159,15 +135,55 @@
     <category>体育</category>
   </programme>
   <programme start="20270102193000 +0800" stop="20270102203000 +0800" channel="赛程预告">
-    <title>卡利亚里：卡利亚里 vs 热那亚</title>
+    <title>意甲：卡利亚里 vs 热那亚</title>
     <category>体育</category>
   </programme>
   <programme start="20270102203000 +0800" stop="20270102210000 +0800" channel="赛程预告">
     <title>英超：布莱顿 vs 曼联</title>
     <category>体育</category>
   </programme>
-  <programme start="20270102210000 +0800" stop="20270102230000 +0800" channel="赛程预告">
+  <programme start="20270102210000 +0800" stop="20270102220000 +0800" channel="赛程预告">
     <title>西甲：巴列卡诺 vs 马德里竞技</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20270102220000 +0800" stop="20270102230000 +0800" channel="赛程预告">
+    <title>意甲：都灵 vs 威尼斯；佛罗伦萨 vs 拉齐奥</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20270102230000 +0800" stop="20270102231500 +0800" channel="赛程预告">
+    <title>英超：阿森纳 vs 伊普斯维奇；布伦特福德：布伦特福德 vs 水晶宫；英超：利物浦 vs 考文垂；诺丁汉森林：诺丁汉森林 vs 富勒姆；英超：桑德兰 vs 赫尔城</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20270102231500 +0800" stop="20270103000000 +0800" channel="赛程预告">
+    <title>西甲：莱万特 vs 瓦伦西亚</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20270103000000 +0800" stop="20270103010000 +0800" channel="赛程预告">
+    <title>法甲：布雷斯特 vs 马赛</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20270103010000 +0800" stop="20270103013000 +0800" channel="赛程预告">
+    <title>罗马：罗马 vs 弗洛西诺内</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20270103013000 +0800" stop="20270103020000 +0800" channel="赛程预告">
+    <title>西甲：皇家社会 vs 奥萨苏纳；英超：伯恩茅斯 vs 阿斯顿维拉</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20270103020000 +0800" stop="20270103034500 +0800" channel="赛程预告">
+    <title>NBA：黄蜂 vs 骑士</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20270103034500 +0800" stop="20270103040000 +0800" channel="赛程预告">
+    <title>意甲：蒙扎 vs AC米兰</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20270103040000 +0800" stop="20270103060000 +0800" channel="赛程预告">
+    <title>法甲：特鲁瓦 vs 雷恩；法甲：摩纳哥 vs 尼斯；法甲：图卢兹 vs 昂热；法甲：洛里昂 vs 欧塞尔；西甲：西班牙人 vs 巴塞罗那</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20270103060000 +0800" stop="20270103080000 +0800" channel="赛程预告">
+    <title>NBA：掘金 vs 尼克斯</title>
     <category>体育</category>
   </programme>
 </tv>
