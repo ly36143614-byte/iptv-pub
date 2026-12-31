@@ -19,20 +19,20 @@ http://192.168.5.35:35456/team/%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%89
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="ESPN" tvg-chno="1102" tvg-name="ESPN" tvg-group="篮球" group-title="篮球",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-#EXTINF:-1 tvg-id="汤斯维尔火力女篮 vs 本迪高精灵女篮·1080P原声" tvg-chno="1201" tvg-name="汤斯维尔火力女篮 vs 本迪高精灵女篮·1080P原声" tvg-group="足球1080" group-title="足球1080",汤斯维尔火力女篮 vs 本迪高精灵女篮·1080P原声
-http://192.168.5.35:35456/jh/%E6%B1%A4%E6%96%AF%E7%BB%B4%E5%B0%94%E7%81%AB%E5%8A%9B%E5%A5%B3%E7%AF%AE%20vs%20%E6%9C%AC%E8%BF%AA%E9%AB%98%E7%B2%BE%E7%81%B5%E5%A5%B3%E7%AF%AE%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="凯恩斯太攀蛇 vs 新西兰破坏者·1080P原声" tvg-chno="1202" tvg-name="凯恩斯太攀蛇 vs 新西兰破坏者·1080P原声" tvg-group="足球1080" group-title="足球1080",凯恩斯太攀蛇 vs 新西兰破坏者·1080P原声
+#EXTINF:-1 tvg-id="凯恩斯太攀蛇 vs 新西兰破坏者·1080P原声" tvg-chno="1201" tvg-name="凯恩斯太攀蛇 vs 新西兰破坏者·1080P原声" tvg-group="足球1080" group-title="足球1080",凯恩斯太攀蛇 vs 新西兰破坏者·1080P原声
 http://192.168.5.35:35456/jh/%E5%87%AF%E6%81%A9%E6%96%AF%E5%A4%AA%E6%94%80%E8%9B%87%20vs%20%E6%96%B0%E8%A5%BF%E5%85%B0%E7%A0%B4%E5%9D%8F%E8%80%85%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
-#EXTINF:-1 tvg-id="水原KT音速弹 vs 高阳索诺天枪·1080P原声" tvg-chno="1203" tvg-name="水原KT音速弹 vs 高阳索诺天枪·1080P原声" tvg-group="足球1080" group-title="足球1080",水原KT音速弹 vs 高阳索诺天枪·1080P原声
+#EXTINF:-1 tvg-id="水原KT音速弹 vs 高阳索诺天枪·1080P原声" tvg-chno="1202" tvg-name="水原KT音速弹 vs 高阳索诺天枪·1080P原声" tvg-group="足球1080" group-title="足球1080",水原KT音速弹 vs 高阳索诺天枪·1080P原声
 http://192.168.5.35:35456/jh/%E6%B0%B4%E5%8E%9FKT%E9%9F%B3%E9%80%9F%E5%BC%B9%20vs%20%E9%AB%98%E9%98%B3%E7%B4%A2%E8%AF%BA%E5%A4%A9%E6%9E%AA%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
+#EXTINF:-1 tvg-id="费尔格拉斯 vs 阿马多拉之星·1080P原声" tvg-chno="1203" tvg-name="费尔格拉斯 vs 阿马多拉之星·1080P原声" tvg-group="足球1080" group-title="足球1080",费尔格拉斯 vs 阿马多拉之星·1080P原声
+http://192.168.5.35:35456/jh/%E8%B4%B9%E5%B0%94%E6%A0%BC%E6%8B%89%E6%96%AF%20vs%20%E9%98%BF%E9%A9%AC%E5%A4%9A%E6%8B%89%E4%B9%8B%E6%98%9F%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NFL·NBC" tvg-chno="1302" tvg-name="NFL·NBC" tvg-group="综合体育" group-title="综合体育",NFL·NBC
 http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
 #EXTINF:-1 tvg-id="ESPN" tvg-chno="1303" tvg-name="ESPN" tvg-group="综合体育" group-title="综合体育",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-#EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1304" tvg-name="Tennis Channel" tvg-group="综合体育" group-title="综合体育",Tennis Channel
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
+#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1304" tvg-name="Tennis Channel 2" tvg-group="综合体育" group-title="综合体育",Tennis Channel 2
+https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 tvg-id="CCTV高尔夫·网球" tvg-chno="1305" tvg-name="CCTV高尔夫·网球" tvg-group="综合体育" group-title="综合体育",CCTV高尔夫·网球
 http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTV16" tvg-chno="1306" tvg-name="CCTV16" tvg-group="综合体育" group-title="综合体育",CCTV16
@@ -51,8 +51,8 @@ https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 #EXTINF:-1 tvg-id="CCTV高尔夫·网球" tvg-chno="1357" tvg-name="CCTV高尔夫·网球" tvg-group="体育综合" group-title="体育综合",CCTV高尔夫·网球
 http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1358" tvg-name="Tennis Channel" tvg-group="体育综合" group-title="体育综合",Tennis Channel
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
+#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1358" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
+https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 tvg-id="12-31 太阳 vs 76人" tvg-chno="1501" tvg-name="12-31 太阳 vs 76人" tvg-group="NBA回放" group-title="NBA回放",12-31 太阳 vs 76人
 http://192.168.5.35:8098/f/2026-12-31%20%E5%A4%AA%E9%98%B3%20vs%2076%E4%BA%BA.mkv
 #EXTINF:-1 tvg-id="12-31 伊拉瓦拉老鹰 vs 东南墨尔本凤凰" tvg-chno="1502" tvg-name="12-31 伊拉瓦拉老鹰 vs 东南墨尔本凤凰" tvg-group="NBA回放" group-title="NBA回放",12-31 伊拉瓦拉老鹰 vs 东南墨尔本凤凰
