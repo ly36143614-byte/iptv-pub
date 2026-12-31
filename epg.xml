@@ -154,8 +154,12 @@
     <title>NBA：火箭 vs 独行侠</title>
     <category>体育</category>
   </programme>
-  <programme start="20270102103000 +0800" stop="20270102123000 +0800" channel="赛程预告">
+  <programme start="20270102103000 +0800" stop="20270102193000 +0800" channel="赛程预告">
     <title>NBA：爵士 vs 凯尔特人</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20270102193000 +0800" stop="20270102213000 +0800" channel="赛程预告">
+    <title>卡利亚里：卡利亚里 vs 热那亚</title>
     <category>体育</category>
   </programme>
 </tv>
