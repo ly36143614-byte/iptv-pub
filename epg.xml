@@ -74,10 +74,6 @@
     <title>NBA：活塞 vs 魔术</title>
     <category>体育</category>
   </programme>
-  <programme start="20270101070000 +0800" stop="20270101090000 +0800" channel="赛程预告">
-    <title>NBA：国王 vs 篮网</title>
-    <category>体育</category>
-  </programme>
   <programme start="20270101090000 +0800" stop="20270101100000 +0800" channel="赛程预告">
     <title>NBA：鹈鹕 vs 湖人；雷霆 vs 热火</title>
     <category>体育</category>
@@ -190,8 +186,12 @@
     <title>NBA：步行者 vs 森林狼；鹈鹕 vs 热火</title>
     <category>体育</category>
   </programme>
-  <programme start="20270103083000 +0800" stop="20270103103000 +0800" channel="赛程预告">
+  <programme start="20270103083000 +0800" stop="20270103090000 +0800" channel="赛程预告">
     <title>NBA：老鹰 vs 独行侠</title>
+    <category>体育</category>
+  </programme>
+  <programme start="20270103090000 +0800" stop="20270103110000 +0800" channel="赛程预告">
+    <title>NBA：公牛 vs 湖人；雷霆 vs 爵士</title>
     <category>体育</category>
   </programme>
 </tv>
