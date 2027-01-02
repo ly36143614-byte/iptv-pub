@@ -83,7 +83,7 @@
     <category>体育</category>
   </programme>
   <programme start="20270102210000 +0800" stop="20270102220000 +0800" channel="赛程预告">
-    <title>西甲：巴列卡诺 vs 马竞；巴列卡诺 vs 马德里竞技</title>
+    <title>西甲：巴列卡诺 vs 马德里竞技</title>
     <category>体育</category>
   </programme>
   <programme start="20270102220000 +0800" stop="20270102230000 +0800" channel="赛程预告">
@@ -91,11 +91,11 @@
     <category>体育</category>
   </programme>
   <programme start="20270102230000 +0800" stop="20270102231500 +0800" channel="赛程预告">
-    <title>英超：阿森纳 vs 伊普斯；英超：布伦特 vs 水晶宫；英超：桑德兰 vs 赫尔城；英超：利物浦 vs 考文垂；英超：诺丁汉 vs 富勒姆；英超：阿森纳 vs 伊普斯维奇；布伦特福德：布伦特福德 vs 水晶宫；诺丁汉森林：诺丁汉森林 vs 富勒姆</title>
+    <title>英超：利物浦 vs 考文垂；英超：阿森纳 vs 伊普斯维奇；布伦特福德：布伦特福德 vs 水晶宫；诺丁汉森林：诺丁汉森林 vs 富勒姆；英超：桑德兰 vs 赫尔城</title>
     <category>体育</category>
   </programme>
   <programme start="20270102231500 +0800" stop="20270103000000 +0800" channel="赛程预告">
-    <title>西甲：莱万特 vs 巴伦西亚；莱万特 vs 瓦伦西亚</title>
+    <title>西甲：莱万特 vs 瓦伦西亚</title>
     <category>体育</category>
   </programme>
   <programme start="20270103000000 +0800" stop="20270103010000 +0800" channel="赛程预告">
@@ -103,11 +103,11 @@
     <category>体育</category>
   </programme>
   <programme start="20270103010000 +0800" stop="20270103013000 +0800" channel="赛程预告">
-    <title>意甲：罗马 vs 弗洛西诺；罗马：罗马 vs 弗洛西诺内</title>
+    <title>罗马：罗马 vs 弗洛西诺内</title>
     <category>体育</category>
   </programme>
   <programme start="20270103013000 +0800" stop="20270103020000 +0800" channel="赛程预告">
-    <title>英超：伯恩茅斯 vs 维拉；西甲：皇家社会 vs 奥萨苏纳；英超：伯恩茅斯 vs 阿斯顿维拉</title>
+    <title>西甲：皇家社会 vs 奥萨苏纳；英超：伯恩茅斯 vs 阿斯顿维拉</title>
     <category>体育</category>
   </programme>
   <programme start="20270103020000 +0800" stop="20270103034500 +0800" channel="赛程预告">
@@ -119,11 +119,11 @@
     <category>体育</category>
   </programme>
   <programme start="20270103040000 +0800" stop="20270103043000 +0800" channel="赛程预告">
-    <title>西甲：西班牙人 vs 巴萨；法甲：图卢兹 vs 昂热；法甲：特鲁瓦 vs 雷恩；法甲：洛里昂 vs 欧塞尔；法甲：摩纳哥 vs 尼斯；西甲：西班牙人 vs 巴塞罗那</title>
+    <title>西甲：西班牙人 vs 巴塞罗那；法甲：特鲁瓦 vs 雷恩；法甲：洛里昂 vs 欧塞尔；法甲：图卢兹 vs 昂热；法甲：摩纳哥 vs 尼斯</title>
     <category>体育</category>
   </programme>
   <programme start="20270103043000 +0800" stop="20270103060000 +0800" channel="赛程预告">
-    <title>葡超：里斯本 vs 圣克拉拉；葡萄牙体育 vs 圣克拉拉</title>
+    <title>葡超：葡萄牙体育 vs 圣克拉拉</title>
     <category>体育</category>
   </programme>
   <programme start="20270103060000 +0800" stop="20270103080000 +0800" channel="赛程预告">
@@ -150,12 +150,8 @@
     <title>NBA：太阳 vs 国王</title>
     <category>体育</category>
   </programme>
-  <programme start="20270103110000 +0800" stop="20270103140000 +0800" channel="赛程预告">
+  <programme start="20270103110000 +0800" stop="20270103193000 +0800" channel="赛程预告">
     <title>NBA：开拓者 vs 凯尔特人</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20270103140000 +0800" stop="20270103193000 +0800" channel="赛程预告">
-    <title>澳超：墨胜利 vs 珀斯</title>
     <category>体育</category>
   </programme>
   <programme start="20270103193000 +0800" stop="20270103200000 +0800" channel="赛程预告">
@@ -167,23 +163,19 @@
     <category>体育</category>
   </programme>
   <programme start="20270103210000 +0800" stop="20270103220000 +0800" channel="赛程预告">
-    <title>西甲：比利亚雷 vs 塞维利亚；比利亚雷亚尔 vs 塞维利亚</title>
+    <title>西甲：比利亚雷亚尔 vs 塞维利亚</title>
     <category>体育</category>
   </programme>
   <programme start="20270103220000 +0800" stop="20270103231500 +0800" channel="赛程预告">
-    <title>英超：切尔西 vs 纽卡斯尔；意甲：乌迪内斯 vs 亚特兰大；意甲：科莫 vs 莱切；法甲：勒芒 vs 里昂；英超：切尔西 vs 纽卡斯尔联</title>
+    <title>英超：切尔西 vs 纽卡斯尔联；法甲：勒芒 vs 里昂；意甲：乌迪内斯 vs 亚特兰大；意甲：科莫 vs 莱切</title>
     <category>体育</category>
   </programme>
-  <programme start="20270103231500 +0800" stop="20270103233000 +0800" channel="赛程预告">
+  <programme start="20270103231500 +0800" stop="20270104001500 +0800" channel="赛程预告">
     <title>西甲：皇家马德里 vs 赫塔费</title>
     <category>体育</category>
   </programme>
-  <programme start="20270103233000 +0800" stop="20270104001500 +0800" channel="赛程预告">
-    <title>葡超：摩雷伦斯 vs 维塞乌</title>
-    <category>体育</category>
-  </programme>
   <programme start="20270104001500 +0800" stop="20270104003000 +0800" channel="赛程预告">
-    <title>法甲：巴黎FC vs 勒阿弗尔；里尔 vs 斯特拉斯；里尔 vs 斯特拉斯堡</title>
+    <title>法甲：巴黎FC vs 勒阿弗尔；里尔 vs 斯特拉斯堡</title>
     <category>体育</category>
   </programme>
   <programme start="20270104003000 +0800" stop="20270104010000 +0800" channel="赛程预告">
@@ -191,23 +183,19 @@
     <category>体育</category>
   </programme>
   <programme start="20270104010000 +0800" stop="20270104013000 +0800" channel="赛程预告">
-    <title>意甲：帕尔马 vs 那不勒斯</title>
+    <title>帕尔马：帕尔马 vs 那不勒斯</title>
     <category>体育</category>
   </programme>
   <programme start="20270104013000 +0800" stop="20270104034500 +0800" channel="赛程预告">
-    <title>西甲：桑坦德 vs 毕尔巴鄂；马拉加 vs 埃尔切；桑坦德竞技 vs 毕尔巴鄂竞技</title>
+    <title>西甲：马拉加 vs 埃尔切；桑坦德竞技 vs 毕尔巴鄂竞技</title>
     <category>体育</category>
   </programme>
   <programme start="20270104034500 +0800" stop="20270104040000 +0800" channel="赛程预告">
-    <title>意甲：博洛尼亚 vs 尤文图斯；法甲：朗斯 vs 巴黎圣曼；法甲：朗斯 vs 巴黎圣日耳曼</title>
+    <title>法甲：朗斯 vs 巴黎圣日耳曼；意甲：博洛尼亚 vs 尤文图斯</title>
     <category>体育</category>
   </programme>
-  <programme start="20270104040000 +0800" stop="20270104043000 +0800" channel="赛程预告">
-    <title>西甲：塞尔塔 vs 拉科；塞尔塔 vs 拉科鲁尼亚</title>
-    <category>体育</category>
-  </programme>
-  <programme start="20270104043000 +0800" stop="20270104060000 +0800" channel="赛程预告">
-    <title>葡超：吉马良斯 vs 里奥阿维</title>
+  <programme start="20270104040000 +0800" stop="20270104060000 +0800" channel="赛程预告">
+    <title>西甲：塞尔塔 vs 拉科鲁尼亚</title>
     <category>体育</category>
   </programme>
   <programme start="20270104060000 +0800" stop="20270104063000 +0800" channel="赛程预告">
