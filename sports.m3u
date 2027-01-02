@@ -23,6 +23,8 @@ http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 http://192.168.5.35:35456/jh/%E8%A5%BF%E6%82%89%E5%B0%BC%E6%B5%81%E6%B5%AA%E8%80%85%E5%A5%B3%E8%B6%B3%20vs%20%E9%98%BF%E5%BE%B7%E8%8E%B1%E5%BE%B7%E8%81%94%E5%A5%B3%E8%B6%B3%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
 #EXTINF:-1 tvg-id="吉朗毒液女篮 vs 本迪高精灵女篮·1080P原声" tvg-chno="1202" tvg-name="吉朗毒液女篮 vs 本迪高精灵女篮·1080P原声" tvg-group="足球1080" group-title="足球1080",吉朗毒液女篮 vs 本迪高精灵女篮·1080P原声
 http://192.168.5.35:35456/jh/%E5%90%89%E6%9C%97%E6%AF%92%E6%B6%B2%E5%A5%B3%E7%AF%AE%20vs%20%E6%9C%AC%E8%BF%AA%E9%AB%98%E7%B2%BE%E7%81%B5%E5%A5%B3%E7%AF%AE%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
+#EXTINF:-1 tvg-id="阿德莱德36人 vs 东南墨尔本凤凰·1080P原声" tvg-chno="1203" tvg-name="阿德莱德36人 vs 东南墨尔本凤凰·1080P原声" tvg-group="足球1080" group-title="足球1080",阿德莱德36人 vs 东南墨尔本凤凰·1080P原声
+http://192.168.5.35:35456/jh/%E9%98%BF%E5%BE%B7%E8%8E%B1%E5%BE%B736%E4%BA%BA%20vs%20%E4%B8%9C%E5%8D%97%E5%A2%A8%E5%B0%94%E6%9C%AC%E5%87%A4%E5%87%B0%C2%B71080P%E5%8E%9F%E5%A3%B0.m3u8
 #EXTINF:-1 tvg-id="NFL·CBS" tvg-chno="1301" tvg-name="NFL·CBS" tvg-group="综合体育" group-title="综合体育",NFL·CBS
 http://85.237.89.160:9590/usa-s/CBS/index.m3u8
 #EXTINF:-1 tvg-id="NFL·NBC" tvg-chno="1302" tvg-name="NFL·NBC" tvg-group="综合体育" group-title="综合体育",NFL·NBC
@@ -49,9 +51,7 @@ https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 #EXTINF:-1 tvg-id="CCTV高尔夫·网球" tvg-chno="1357" tvg-name="CCTV高尔夫·网球" tvg-group="体育综合" group-title="体育综合",CCTV高尔夫·网球
 http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="Tennis Channel" tvg-chno="1358" tvg-name="Tennis Channel" tvg-group="体育综合" group-title="体育综合",Tennis Channel
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
-#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1359" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
+#EXTINF:-1 tvg-id="Tennis Channel 2" tvg-chno="1358" tvg-name="Tennis Channel 2" tvg-group="体育综合" group-title="体育综合",Tennis Channel 2
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 tvg-id="01-02 岛根魔术 vs 茨城机器人" tvg-chno="1501" tvg-name="01-02 岛根魔术 vs 茨城机器人" tvg-group="NBA回放" group-title="NBA回放",01-02 岛根魔术 vs 茨城机器人
 http://192.168.5.35:8098/f/2027-01-02%20%E5%B2%9B%E6%A0%B9%E9%AD%94%E6%9C%AF%20vs%20%E8%8C%A8%E5%9F%8E%E6%9C%BA%E5%99%A8%E4%BA%BA.mkv
